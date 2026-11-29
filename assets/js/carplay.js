@@ -1,4 +1,7 @@
 (() => {
+  // Free CARTO basemaps key (carto.com/basemaps/apikey). It is public in the page source,
+  // so it is restricted to bkraft.fr in the CARTO dashboard.
+  const CARTO_KEY = 'cb1_5i6q_1_ef767b53adc23cc285d4361d';
   // Demo-only masking: for a public site, filter in the pipeline instead.
   const PRIVATE_ZONES = [{label: 'Zone privée', lat: 49.27596, lon: 6.20335, radius: 300}];
   const MASK = true;
@@ -52,8 +55,8 @@
   // Map
   const map = L.map('cp-map', {zoomControl: true});
   const dark = matchMedia('(prefers-color-scheme: dark)').matches;
-  L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark ? 'dark_all' : 'light_all'}/{z}/{x}/{y}{r}.png`,
-    {maxZoom: 19, attribution: '© OpenStreetMap © CARTO'}).addTo(map);
+  L.tileLayer(`https://{s}.basemaps.cartocdn.com/${dark ? 'dark_all' : 'light_all'}/{z}/{x}/{y}{r}.png?key=${CARTO_KEY}`,
+    {maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, © <a href="https://carto.com/attribution/">CARTO</a>'}).addTo(map);
   const icon = L.divIcon({className: '', html: '<span class="cp-dot"></span>', iconSize: [14, 14]});
   let layers = [];
 
