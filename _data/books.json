@@ -498,6 +498,8 @@
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb455160162",
     "lookupSource": "bnf",
-    "pageCount": 56
+    "pageCount": 56,
+    "slug": "le-voyage-de-largo",
+    "cover_local": "/books/le-voyage-de-largo/cover.jpg"
   }
 ]
