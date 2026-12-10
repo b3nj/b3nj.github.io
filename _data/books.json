@@ -352,5 +352,27 @@
     "description": "Olympe. La guerre contre les Titans vient de s'achever. Mais l'euphorie de la victoire laisse vite place à l'ennui, et les dieux ont besoin de se trouver une nouvelle occupation. Aussi Zeus a l'idée d'une source de divertissement infinie, en constante évolution : la vie ! Il charge le Titan Prométhée de sa conception en créant l'harmonie sur ce nouveau monde à sa disposition. Mais très vite, Prométhée imagine une espèce qui dépasserait toutes les autres. Une espèce à qui il donnerait un pouvoir rivalisant avec celui des dieux. Quitte à s'attirer les foudres de Zeus...Symbole de l'apport de la connaissance aux hommes, Prométhée est l'un des mythes fondateurs de la civilisation européenne, et probablement celui dont on retrouve le plus de versions équivalentes chez les autres peuples. Il semblait inévitable qu'il inaugure cette collection des grands mythes grecs en bande dessinée.",
     "slug": "prométhée-et-la-boîte-de-pandore",
     "cover_local": "/books/prométhée-et-la-boîte-de-pandore/cover.jpg"
+  },
+  {
+    "title": "Oedipe",
+    "authors": [
+      "Clotilde Bruneau"
+    ],
+    "publisher": "Glénat",
+    "publishedDate": "2018",
+    "pageCount": 56,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782344012222"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2344012222"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb45516006r",
+    "lookupSource": "bnf"
   }
 ]
