@@ -327,5 +327,28 @@
     "description": "Au royaume de Trézène, le jeune, beau et brillant Thésée apprend qu'il n'est pas que le fils de Poséidon, mais aussi celui d'Égée, souverain d'Athènes. Alors qu'il se rend à pied à la cité mythique, il terrasse en chemin une multitude de monstres, devenant une légende avant même d'atteindre son but. Mais lorsqu'il rencontre enfin son père, il découvre que celui-ci est la proie d'un odieux chantage. Tous les neuf ans, Minos, roi de Crète, exige d'Égée un sacrifice pour lui épargner la colère de Zeus : sept jeunes hommes et sept jeunes filles doivent être jetés en pâture au Minotaure au cœur du Labyrinthe. Pour y mettre un terme, Thésée est prêt à affronter la redoutable créature. Son plus grand défi l'attend...",
     "slug": "thésée-et-le-minotaure",
     "cover_local": "/books/thésée-et-le-minotaure/cover.jpg"
+  },
+  {
+    "title": "Prométhée et la boîte de Pandore",
+    "authors": [
+      "Clotilde Bruneau"
+    ],
+    "publisher": "Glénat",
+    "publishedDate": "2016",
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782344001646"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2344001646"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb451203504",
+    "lookupSource": "bnf",
+    "pageCount": 56,
+    "description": "Olympe. La guerre contre les Titans vient de s'achever. Mais l'euphorie de la victoire laisse vite place à l'ennui, et les dieux ont besoin de se trouver une nouvelle occupation. Aussi Zeus a l'idée d'une source de divertissement infinie, en constante évolution : la vie ! Il charge le Titan Prométhée de sa conception en créant l'harmonie sur ce nouveau monde à sa disposition. Mais très vite, Prométhée imagine une espèce qui dépasserait toutes les autres. Une espèce à qui il donnerait un pouvoir rivalisant avec celui des dieux. Quitte à s'attirer les foudres de Zeus...Symbole de l'apport de la connaissance aux hommes, Prométhée est l'un des mythes fondateurs de la civilisation européenne, et probablement celui dont on retrouve le plus de versions équivalentes chez les autres peuples. Il semblait inévitable qu'il inaugure cette collection des grands mythes grecs en bande dessinée."
   }
 ]
