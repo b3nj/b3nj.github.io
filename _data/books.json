@@ -225,5 +225,30 @@
     ],
     "slug": "la-pomme-de-discorde",
     "cover_local": "/books/la-pomme-de-discorde/cover.jpg"
+  },
+  {
+    "title": "La guerre des dieux",
+    "authors": [
+      "Clotilde Bruneau"
+    ],
+    "publisher": "Glénat",
+    "publishedDate": "2017",
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782344011935"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2344011935"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb45357092w",
+    "lookupSource": "bnf",
+    "description": "\"Pour mettre un terme aux combats qui s'éternisent, grecs et troyens décident d'envoyer chacun leur champion respectif : Ajax et Hector. Mais les deux héros, de force égale, n'arrivent pas à se départager. L'issue de la guerre de Troie semble bien incertaine, surtout qu'Achille refuse toujours d'aller se battre... et que les dieux n'ont pas fini de venir y régler leurs querelles personnelles.\"--Éditeur.",
+    "categories": [
+      "Mythology, Greek"
+    ]
   }
 ]
