@@ -98,5 +98,29 @@
     "description": "Voler, à s'en brûler les ailes Quelque temps après avoir été couronné roi de Crète, Minos ordonne à Dédale de construire le Labyrinthe pour y enfermer le monstre à qui sa femme a donné le jour. Mais lorsqu'il apprend que l'architecte l'a trahi en permettant la fuite de sa fille Arianne, il décide de l'enfermer dans sa propre création en compagnie de son fils, Icare, condamnés à errer jusqu'à la mort dans la prison la plus élaborée jamais conçue. L'ingénieux Dédale a pourtant une idée géniale : s'envoler à l'aide de plumes collées sur leur dos. Mais avant cela, il met en garde Icare : ne pas voler trop près du soleil, sous peine de se brûler les ailes...",
     "slug": "dédale-et-icare",
     "cover_local": "/books/dédale-et-icare/cover.jpg"
+  },
+  {
+    "title": "Tantale",
+    "subtitle": "et autres mythes de l'orgueil",
+    "authors": [
+      "Clotilde Bruneau"
+    ],
+    "publisher": "Glénat",
+    "publishedDate": "2019",
+    "pageCount": 48,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782344014233"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2344014233"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb45712719d",
+    "lookupSource": "bnf",
+    "description": "Tantale, roi de Phrygie, est un être humain exceptionnel. A tel point qu'il est régulièrement invité à festoyer sur l'Olympe, un honneur dont peu de mortels peuvent se vanter. Tantale finit par se persuader qu'il est l'égal des dieux, jusqu'à se comporter comme l'un d'entre eux, cédant ainsi à cet orgueil démesuré qui lui attirera la colère de Zeus... Le même péché emportera Ixion, parricide, parjure et même séducteur d'Héra, mais aussi Niobé, la fille de Tantale, qui défia la mère d'Artémis et Apollon, ou encore Phaéton, qui voulut prendre la place de son père, Hélios, aux commandes du char du dieu-Soleil..."
   }
 ]
