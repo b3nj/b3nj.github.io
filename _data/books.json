@@ -373,6 +373,8 @@
       }
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb45516006r",
-    "lookupSource": "bnf"
+    "lookupSource": "bnf",
+    "slug": "oedipe",
+    "cover_local": "/books/oedipe/cover.jpg"
   }
 ]
