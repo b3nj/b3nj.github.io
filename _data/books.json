@@ -376,5 +376,28 @@
     "lookupSource": "bnf",
     "slug": "oedipe",
     "cover_local": "/books/oedipe/cover.jpg"
+  },
+  {
+    "title": "Antigone",
+    "authors": [
+      "Clotilde Bruneau"
+    ],
+    "publisher": "Glénat",
+    "publishedDate": "2017",
+    "pageCount": 47,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782344012598"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2344012591"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb45393331c",
+    "lookupSource": "bnf",
+    "description": "\"Ô malheureuse enfant d'un père malheureux !\" Bravant l'interdit du roi de Thèbes, Antigone, fille d'OEdipe, choisit d'enterrer son frère rebelle, s'exposant ainsi à la peine de mort. Il n'y a pour elle aucune alternative : elle ne fait qu'accomplir son devoir et prouve ainsi sa loyauté envers son parent et les dieux. Mais le roi Créon, son propre oncle, n'a lui pas l'intention de bafouer la loi des hommes, et condamne de fait sa nièce... La collection \"La Sagesse des mythes\" accueille ce texte fondateur de la philosophie qui illustre, selon le mot de Hegel, le conflit inéluctable et tragique de deux personnages \"unilatéraux\", c'est-à-dire légitimes dans leurs vues mais incapables de comprendre, ou en tout cas d'accepter, le point de vue de l'autre."
   }
 ]
