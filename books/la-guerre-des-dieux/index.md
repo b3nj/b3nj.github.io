@@ -1,0 +1,22 @@
+---
+layout: book
+title: La guerre des dieux
+subtitle: ''
+authors:
+- Clotilde Bruneau
+publisher: Glénat
+published: '2017'
+pages: null
+description: '"Pour mettre un terme aux combats qui s''éternisent, grecs et troyens
+  décident d''envoyer chacun leur champion respectif : Ajax et Hector. Mais les deux
+  héros, de force égale, n''arrivent pas à se départager. L''issue de la guerre de
+  Troie semble bien incertaine, surtout qu''Achille refuse toujours d''aller se battre...
+  et que les dieux n''ont pas fini de venir y régler leurs querelles personnelles."--Éditeur.'
+language: fr
+categories:
+- Mythology, Greek
+isbn: '9782344011935'
+canonical: http://catalogue.bnf.fr/ark:/12148/cb45357092w
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344011935-M.jpg
+slug: la-guerre-des-dieux
+---
