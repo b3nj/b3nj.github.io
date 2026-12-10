@@ -73,5 +73,28 @@
     "description": "Enfin débarrassés des Titans qui régnaient auparavant sur Terre, Zeus, Poséidon et Hadès s'apprêtent à se partager le monde. L'un héritera du ciel, l'autre des mers et le dernier du royaume sous terre. Mais c'était sans compter sur la velléité des Géants, ces êtres primordiaux bien déterminés à venger leurs frères et à régner sur l'Olympe. Leur victoire semble assurée et d'autant plus lorsque Gaïa décide de leur prodiguer l'invulnérabilité... Épaulé par son fils Héraclès, l'inébranlable Dieu du ciel devra engager sa toute-puissance dans la bataille pour sauvegarder l'équilibre du cosmos. (sanctuary.fr).",
     "slug": "les-guerres-de-zeus",
     "cover_local": "/books/les-guerres-de-zeus/cover.jpg"
+  },
+  {
+    "title": "Dédale et Icare",
+    "authors": [
+      "Clotilde Bruneau"
+    ],
+    "publisher": "Glénat",
+    "publishedDate": "2018",
+    "pageCount": 46,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782344014196"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2344014195"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb45580893q",
+    "lookupSource": "bnf",
+    "description": "Voler, à s'en brûler les ailes Quelque temps après avoir été couronné roi de Crète, Minos ordonne à Dédale de construire le Labyrinthe pour y enfermer le monstre à qui sa femme a donné le jour. Mais lorsqu'il apprend que l'architecte l'a trahi en permettant la fuite de sa fille Arianne, il décide de l'enfermer dans sa propre création en compagnie de son fils, Icare, condamnés à errer jusqu'à la mort dans la prison la plus élaborée jamais conçue. L'ingénieux Dédale a pourtant une idée géniale : s'envoler à l'aide de plumes collées sur leur dos. Mais avant cela, il met en garde Icare : ne pas voler trop près du soleil, sous peine de se brûler les ailes..."
   }
 ]
