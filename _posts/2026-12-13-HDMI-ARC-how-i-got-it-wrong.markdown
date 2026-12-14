@@ -12,7 +12,7 @@ I wanted better sound and picture from a simple living-room setup: Apple TV, PS5
 
 The Playbar only has an **optical** input. My TV has no optical output. So I had built a chain of boxes: both sources into an HDMI hub, then an HDMI/optical splitter, which fed the TV over HDMI and the Playbar over optical.
 
-![Original setup](/assets/images/arc-01-original-setup.svg)
+![Original setup](/assets/images/hdmi-arc/arc-01-original-setup.svg)
 
 It worked, but I wanted to know if it could be better.
 
@@ -52,7 +52,7 @@ The culprit was step 1. I had plugged the TV into the converter's **HDMI IN**, w
 
 I had just plugged the TV into the port labelled **OUT**, to get audio that comes out of the **optical** port. My mental model was "IN, box, OUT", with arrows only going one way:
 
-![Naive mental model](/assets/images/arc-02-naive-model.svg)
+![Naive mental model](/assets/images/hdmi-arc/arc-02-naive-model.svg)
 
 Audio coming *into* a port named OUT? That looked backwards.
 
@@ -62,7 +62,7 @@ HDMI port names describe the direction of the **video**. "OUT" means "video leav
 
 **ARC** stands for **Audio Return Channel**. It sends audio in the *opposite* direction on that same cable, from the TV back to the device. The TV treats the converter like a soundbar or AV receiver. The converter then takes that returned audio and puts it on the optical port.
 
-![ARC explained](/assets/images/arc-03-arc-explained.svg)
+![ARC explained](/assets/images/hdmi-arc/arc-03-arc-explained.svg)
 
 So one cable, two directions:
 
@@ -75,7 +75,7 @@ The converter's HDMI IN is only for a video source you want to pass through to t
 
 ## Final setup
 
-![Final setup](/assets/images/arc-04-final-setup.svg)
+![Final setup](/assets/images/hdmi-arc/arc-04-final-setup.svg)
 
 - Apple TV in HDMI2, PS5 in HDMI3: the TV switches, the PS5 gets full HDMI 2.1 features.
 - TV HDMI1 (eARC) to the converter's OUT port.
