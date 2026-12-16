@@ -6,33 +6,33 @@ category: hackers
 tags: [hacker-news, digest]
 ---
 
-1. [Rtings discovers TV firmware mentioning their name, used to cheat during testing \[video\]](https://www.youtube.com/watch?v=1Lka-hNXP74)  
-   ⬆ 194 · [40 comments](https://news.ycombinator.com/item?id=50912948)
+1. [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)  
+   ⬆ 280 · [137 comments](https://news.ycombinator.com/item?id=50921547)
 
-2. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)  
-   ⬆ 1820 · [940 comments](https://news.ycombinator.com/item?id=50906571)
+2. [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)  
+   ⬆ 131 · [65 comments](https://news.ycombinator.com/item?id=50921788)
 
-3. [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)  
-   ⬆ 337 · [99 comments](https://news.ycombinator.com/item?id=50910525)
+3. [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)  
+   ⬆ 213 · [79 comments](https://news.ycombinator.com/item?id=50920167)
 
-4. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)  
-   ⬆ 621 · [234 comments](https://news.ycombinator.com/item?id=50909348)
+4. [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)  
+   ⬆ 158 · [52 comments](https://news.ycombinator.com/item?id=50920909)
 
-5. [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)  
-   ⬆ 216 · [74 comments](https://news.ycombinator.com/item?id=50911482)
+5. [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)  
+   ⬆ 228 · [61 comments](https://news.ycombinator.com/item?id=50921426)
 
-6. [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)  
-   ⬆ 322 · [150 comments](https://news.ycombinator.com/item?id=50913048)
+6. [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)  
+   ⬆ 135 · [44 comments](https://news.ycombinator.com/item?id=50919789)
 
-7. [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)  
-   ⬆ 341 · [117 comments](https://news.ycombinator.com/item?id=50905666)
+7. [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)  
+   ⬆ 197 · [76 comments](https://news.ycombinator.com/item?id=50918356)
 
-8. [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)  
-   ⬆ 535 · [352 comments](https://news.ycombinator.com/item?id=50903585)
+8. [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)  
+   ⬆ 360 · [73 comments](https://news.ycombinator.com/item?id=50917360)
 
-9. [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)  
-   ⬆ 170 · [104 comments](https://news.ycombinator.com/item?id=50906767)
+9. [Rtings discovers TV firmware mentioning their name, used to cheat during testing \[video\]](https://www.youtube.com/watch?v=1Lka-hNXP74)  
+   ⬆ 943 · [292 comments](https://news.ycombinator.com/item?id=50912948)
 
-10. [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby)  
-   ⬆ 209 · [38 comments](https://news.ycombinator.com/item?id=50906148)
+10. [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)  
+   ⬆ 419 · [254 comments](https://news.ycombinator.com/item?id=50914441)
 
