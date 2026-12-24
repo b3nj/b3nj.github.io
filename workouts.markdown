@@ -1,0 +1,2355 @@
+---
+layout: page
+title: "Workouts"
+permalink: /workouts/
+---
+
+3046 sessions over 2176 days, 3148 h 35 in total, from 2020-11-18 to 2026-12-23.
+
+## By sport
+
+|  | Sessions | Time | km | kcal |
+|---|---|---|---|---|
+| Badminton | 1239 | 1874 h 22 | 2683.9 | 982508 |
+| Mixed Cardio | 433 | 431 h 38 | 327.0 | 148051 |
+| Elliptical | 671 | 272 h 01 | – | 186011 |
+| Walking | 185 | 240 h 03 | 666.1 | 70002 |
+| Cycling | 253 | 146 h 56 | 2473.2 | 71221 |
+| Tennis | 33 | 40 h 30 | 70.7 | 16597 |
+| Squash | 35 | 35 h 15 | 72.2 | 26878 |
+| Cooldown | 36 | 32 h 11 | – | 13762 |
+| Downhill Skiing | 10 | 26 h 49 | 145.7 | 16691 |
+| Swimming | 49 | 15 h 48 | 2.2 | 7659 |
+| Water Sports | 9 | 8 h 31 | – | 3873 |
+| Running | 12 | 7 h 15 | 92.1 | 3731 |
+| Rowing | 23 | 5 h 51 | – | 2853 |
+| Functional Strength Training | 6 | 4 h 04 | – | 1781 |
+| Core Training | 14 | 3 h 09 | – | 1296 |
+| Underwater Diving | 34 | 1 h 56 | – | – |
+| Soccer | 3 | 1 h 46 | 2.1 | 475 |
+| Traditional Strength Training | 1 | 30 min | – | 150 |
+
+## Trend
+
+|  | Sessions | Time | km | kcal |
+|---|---|---|---|---|
+| Last 28 days | 40 | 51 h 09 | 57.8 | 22685 |
+| Previous 28 days | 43 | 50 h 18 | 55.7 | 21974 |
+
+## Year to date
+
+|  | Sessions | Time | km | kcal |
+|---|---|---|---|---|
+| 2026 | 499 | 687 h 30 | 978.5 | 306306 |
+| 2025 | 538 | 665 h 53 | 1002.4 | 308590 |
+
+## Intensity
+
+| Sport | Avg session | Avg HR | Peak HR |
+|---|---|---|---|
+| Badminton | 1 h 31 | 122 | 210 |
+| Cooldown | 54 min | 99 | 138 |
+| Core Training | 14 min | 96 | 135 |
+| Cycling | 35 min | 112 | 209 |
+| Downhill Skiing | 2 h 41 | 120 | 171 |
+| Elliptical | 24 min | 130 | 210 |
+| Functional Strength Training | 41 min | 102 | 159 |
+| Mixed Cardio | 1 h 00 | 89 | 176 |
+| Rowing | 15 min | 115 | 147 |
+| Running | 36 min | 106 | 169 |
+| Soccer | 35 min | 94 | 116 |
+| Squash | 1 h 00 | 139 | 210 |
+| Swimming | 19 min | 105 | 149 |
+| Tennis | 1 h 14 | 109 | 194 |
+| Traditional Strength Training | 30 min | 70 | 72 |
+| Underwater Diving | 3 min | 99 | 108 |
+| Walking | 1 h 18 | 98 | 192 |
+| Water Sports | 57 min | 104 | 164 |
+
+## By weekday
+
+|  | Sessions | Time | km | kcal |
+|---|---|---|---|---|
+| Monday | 386 | 412 h 01 | 898.5 | 215873 |
+| Tuesday | 419 | 566 h 31 | 902.3 | 265273 |
+| Wednesday | 386 | 331 h 13 | 662.1 | 154614 |
+| Thursday | 410 | 519 h 46 | 876.0 | 259690 |
+| Friday | 418 | 434 h 20 | 781.0 | 213643 |
+| Saturday | 529 | 367 h 22 | 1104.8 | 170919 |
+| Sunday | 498 | 517 h 21 | 1310.4 | 273529 |
+
+## By year
+
+|  | Sessions | Time | km | kcal |
+|---|---|---|---|---|
+| 2026 | 499 | 687 h 30 | 978.5 | 306306 |
+| 2025 | 549 | 678 h 37 | 1030.3 | 313618 |
+| 2024 | 523 | 534 h 29 | 1153.7 | 248264 |
+| 2023 | 483 | 450 h 43 | 966.2 | 260628 |
+| 2022 | 480 | 448 h 04 | 1154.8 | 243019 |
+| 2021 | 432 | 327 h 07 | 1221.9 | 170400 |
+| 2020 | 80 | 22 h 05 | 29.7 | 11306 |
+
+## By month
+
+| Month | Time |  |
+|---|---|---|
+| 2026-12 | 43 h 37 | ████████████ |
+| 2026-11 | 54 h 48 | ████████████████ |
+| 2026-10 | 68 h 50 | ████████████████████ |
+| 2026-09 | 54 h 44 | ████████████████ |
+| 2026-08 | 69 h 55 | ████████████████████ |
+| 2026-07 | 60 h 19 | █████████████████ |
+| 2026-06 | 53 h 36 | ███████████████ |
+| 2026-05 | 54 h 30 | ████████████████ |
+| 2026-04 | 53 h 42 | ███████████████ |
+| 2026-03 | 54 h 11 | ███████████████ |
+| 2026-02 | 61 h 48 | ██████████████████ |
+| 2026-01 | 57 h 32 | ████████████████ |
+| 2025-12 | 51 h 34 | ███████████████ |
+| 2025-11 | 49 h 39 | ██████████████ |
+| 2025-10 | 58 h 13 | █████████████████ |
+| 2025-09 | 52 h 19 | ███████████████ |
+| 2025-08 | 61 h 15 | ██████████████████ |
+| 2025-07 | 69 h 34 | ████████████████████ |
+| 2025-06 | 52 h 38 | ███████████████ |
+| 2025-05 | 57 h 03 | ████████████████ |
+| 2025-04 | 54 h 47 | ████████████████ |
+| 2025-03 | 57 h 12 | ████████████████ |
+| 2025-02 | 57 h 14 | ████████████████ |
+| 2025-01 | 57 h 09 | ████████████████ |
+| 2024-12 | 56 h 09 | ████████████████ |
+| 2024-11 | 47 h 08 | █████████████ |
+| 2024-10 | 47 h 42 | ██████████████ |
+| 2024-09 | 48 h 34 | ██████████████ |
+| 2024-08 | 37 h 54 | ███████████ |
+| 2024-07 | 49 h 35 | ██████████████ |
+| 2024-06 | 41 h 51 | ████████████ |
+| 2024-05 | 45 h 53 | █████████████ |
+| 2024-04 | 38 h 12 | ███████████ |
+| 2024-03 | 35 h 04 | ██████████ |
+| 2024-02 | 44 h 10 | █████████████ |
+| 2024-01 | 42 h 16 | ████████████ |
+| 2023-12 | 43 h 13 | ████████████ |
+| 2023-11 | 34 h 22 | ██████████ |
+| 2023-10 | 33 h 40 | ██████████ |
+| 2023-09 | 41 h 41 | ████████████ |
+| 2023-08 | 27 h 33 | ████████ |
+| 2023-07 | 38 h 18 | ███████████ |
+| 2023-06 | 35 h 26 | ██████████ |
+| 2023-05 | 42 h 43 | ████████████ |
+| 2023-04 | 39 h 04 | ███████████ |
+| 2023-03 | 40 h 20 | ████████████ |
+| 2023-02 | 31 h 29 | █████████ |
+| 2023-01 | 42 h 54 | ████████████ |
+| 2022-12 | 34 h 17 | ██████████ |
+| 2022-11 | 32 h 34 | █████████ |
+| 2022-10 | 41 h 51 | ████████████ |
+| 2022-09 | 35 h 02 | ██████████ |
+| 2022-08 | 35 h 21 | ██████████ |
+| 2022-07 | 34 h 21 | ██████████ |
+| 2022-06 | 38 h 34 | ███████████ |
+| 2022-05 | 43 h 50 | █████████████ |
+| 2022-04 | 39 h 25 | ███████████ |
+| 2022-03 | 40 h 23 | ████████████ |
+| 2022-02 | 29 h 47 | █████████ |
+| 2022-01 | 42 h 37 | ████████████ |
+| 2021-12 | 33 h 33 | ██████████ |
+| 2021-11 | 30 h 42 | █████████ |
+| 2021-10 | 43 h 54 | █████████████ |
+| 2021-09 | 32 h 46 | █████████ |
+| 2021-08 | 28 h 57 | ████████ |
+| 2021-07 | 42 h 56 | ████████████ |
+| 2021-06 | 31 h 21 | █████████ |
+| 2021-05 | 19 h 38 | ██████ |
+| 2021-04 | 10 h 27 | ███ |
+| 2021-03 | 12 h 59 | ████ |
+| 2021-02 | 21 h 39 | ██████ |
+| 2021-01 | 18 h 15 | █████ |
+| 2020-12 | 16 h 14 | █████ |
+| 2020-11 | 5 h 50 | ██ |
+
+## Records
+
+- Longest session: Downhill Skiing, 7 h 24, [2025-02-12](/workouts/2025-02-12/)
+- Longest distance: Cycling, 50.0 km, [2022-10-10](/workouts/2022-10-10/)
+- Longest streak: 298 consecutive active weeks
+
+## Daily log
+
+- [2026-12-23](/workouts/2026-12-23/): Mixed Cardio
+- [2026-12-22](/workouts/2026-12-22/): Badminton
+- [2026-12-21](/workouts/2026-12-21/): Badminton
+- [2026-12-20](/workouts/2026-12-20/): Badminton, Tennis
+- [2026-12-19](/workouts/2026-12-19/): Mixed Cardio, Mixed Cardio
+- [2026-12-18](/workouts/2026-12-18/): Mixed Cardio
+- [2026-12-17](/workouts/2026-12-17/): Badminton, Badminton, Badminton, Badminton
+- [2026-12-16](/workouts/2026-12-16/): Mixed Cardio, Mixed Cardio
+- [2026-12-15](/workouts/2026-12-15/): Mixed Cardio
+- [2026-12-14](/workouts/2026-12-14/): Badminton
+- [2026-12-13](/workouts/2026-12-13/): Badminton
+- [2026-12-12](/workouts/2026-12-12/): Mixed Cardio
+- [2026-12-11](/workouts/2026-12-11/): Mixed Cardio
+- [2026-12-10](/workouts/2026-12-10/): Badminton
+- [2026-12-09](/workouts/2026-12-09/): Mixed Cardio
+- [2026-12-08](/workouts/2026-12-08/): Badminton
+- [2026-12-07](/workouts/2026-12-07/): Badminton
+- [2026-12-06](/workouts/2026-12-06/): Badminton
+- [2026-12-05](/workouts/2026-12-05/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2026-12-04](/workouts/2026-12-04/): Mixed Cardio
+- [2026-12-03](/workouts/2026-12-03/): Badminton
+- [2026-12-02](/workouts/2026-12-02/): Tennis
+- [2026-12-01](/workouts/2026-12-01/): Badminton
+- [2026-11-30](/workouts/2026-11-30/): Badminton
+- [2026-11-29](/workouts/2026-11-29/): Badminton
+- [2026-11-28](/workouts/2026-11-28/): Mixed Cardio, Mixed Cardio
+- [2026-11-27](/workouts/2026-11-27/): Cycling, Cycling, Mixed Cardio
+- [2026-11-26](/workouts/2026-11-26/): Mixed Cardio, Mixed Cardio
+- [2026-11-25](/workouts/2026-11-25/): Mixed Cardio, Mixed Cardio
+- [2026-11-24](/workouts/2026-11-24/): Mixed Cardio, Badminton
+- [2026-11-23](/workouts/2026-11-23/): Badminton
+- [2026-11-22](/workouts/2026-11-22/): Badminton
+- [2026-11-21](/workouts/2026-11-21/): Badminton, Badminton, Badminton, Badminton
+- [2026-11-20](/workouts/2026-11-20/): Mixed Cardio
+- [2026-11-19](/workouts/2026-11-19/): Mixed Cardio, Mixed Cardio
+- [2026-11-18](/workouts/2026-11-18/): Tennis
+- [2026-11-17](/workouts/2026-11-17/): Mixed Cardio
+- [2026-11-16](/workouts/2026-11-16/): Badminton
+- [2026-11-15](/workouts/2026-11-15/): Badminton
+- [2026-11-14](/workouts/2026-11-14/): Mixed Cardio
+- [2026-11-13](/workouts/2026-11-13/): Mixed Cardio
+- [2026-11-12](/workouts/2026-11-12/): Badminton
+- [2026-11-11](/workouts/2026-11-11/): Mixed Cardio, Badminton
+- [2026-11-10](/workouts/2026-11-10/): Badminton
+- [2026-11-09](/workouts/2026-11-09/): Badminton
+- [2026-11-08](/workouts/2026-11-08/): Badminton, Tennis
+- [2026-11-07](/workouts/2026-11-07/): Mixed Cardio, Mixed Cardio
+- [2026-11-06](/workouts/2026-11-06/): Mixed Cardio
+- [2026-11-05](/workouts/2026-11-05/): Badminton
+- [2026-11-04](/workouts/2026-11-04/): Tennis
+- [2026-11-03](/workouts/2026-11-03/): Badminton
+- [2026-11-02](/workouts/2026-11-02/): Badminton
+- [2026-11-01](/workouts/2026-11-01/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2026-10-31](/workouts/2026-10-31/): Mixed Cardio, Mixed Cardio
+- [2026-10-30](/workouts/2026-10-30/): Badminton
+- [2026-10-29](/workouts/2026-10-29/): Mixed Cardio, Mixed Cardio, Badminton
+- [2026-10-28](/workouts/2026-10-28/): Badminton
+- [2026-10-27](/workouts/2026-10-27/): Badminton
+- [2026-10-26](/workouts/2026-10-26/): Badminton
+- [2026-10-25](/workouts/2026-10-25/): Badminton, Tennis
+- [2026-10-24](/workouts/2026-10-24/): Mixed Cardio
+- [2026-10-23](/workouts/2026-10-23/): Mixed Cardio
+- [2026-10-22](/workouts/2026-10-22/): Walking, Walking
+- [2026-10-21](/workouts/2026-10-21/): Walking, Walking
+- [2026-10-20](/workouts/2026-10-20/): Mixed Cardio, Mixed Cardio
+- [2026-10-19](/workouts/2026-10-19/): Walking
+- [2026-10-18](/workouts/2026-10-18/): Mixed Cardio
+- [2026-10-17](/workouts/2026-10-17/): Mixed Cardio
+- [2026-10-16](/workouts/2026-10-16/): Tennis
+- [2026-10-15](/workouts/2026-10-15/): Badminton
+- [2026-10-14](/workouts/2026-10-14/): Mixed Cardio
+- [2026-10-13](/workouts/2026-10-13/): Badminton, Badminton
+- [2026-10-12](/workouts/2026-10-12/): Badminton
+- [2026-10-11](/workouts/2026-10-11/): Badminton, Tennis
+- [2026-10-10](/workouts/2026-10-10/): Mixed Cardio
+- [2026-10-09](/workouts/2026-10-09/): Mixed Cardio
+- [2026-10-08](/workouts/2026-10-08/): Badminton
+- [2026-10-07](/workouts/2026-10-07/): Mixed Cardio
+- [2026-10-06](/workouts/2026-10-06/): Badminton
+- [2026-10-05](/workouts/2026-10-05/): Badminton
+- [2026-10-04](/workouts/2026-10-04/): Badminton, Badminton, Badminton, Badminton
+- [2026-10-03](/workouts/2026-10-03/): Mixed Cardio, Walking
+- [2026-10-02](/workouts/2026-10-02/): Mixed Cardio, Tennis
+- [2026-10-01](/workouts/2026-10-01/): Badminton
+- [2026-09-30](/workouts/2026-09-30/): Mixed Cardio
+- [2026-09-29](/workouts/2026-09-29/): Tennis
+- [2026-09-28](/workouts/2026-09-28/): Badminton
+- [2026-09-27](/workouts/2026-09-27/): Badminton, Tennis
+- [2026-09-26](/workouts/2026-09-26/): Mixed Cardio, Mixed Cardio
+- [2026-09-25](/workouts/2026-09-25/): Tennis
+- [2026-09-24](/workouts/2026-09-24/): Badminton
+- [2026-09-23](/workouts/2026-09-23/): Badminton
+- [2026-09-22](/workouts/2026-09-22/): Badminton
+- [2026-09-21](/workouts/2026-09-21/): Badminton
+- [2026-09-20](/workouts/2026-09-20/): Badminton
+- [2026-09-19](/workouts/2026-09-19/): Tennis
+- [2026-09-18](/workouts/2026-09-18/): Badminton
+- [2026-09-17](/workouts/2026-09-17/): Badminton
+- [2026-09-16](/workouts/2026-09-16/): Badminton
+- [2026-09-15](/workouts/2026-09-15/): Badminton
+- [2026-09-14](/workouts/2026-09-14/): Badminton
+- [2026-09-13](/workouts/2026-09-13/): Badminton
+- [2026-09-12](/workouts/2026-09-12/): Mixed Cardio
+- [2026-09-11](/workouts/2026-09-11/): Mixed Cardio
+- [2026-09-10](/workouts/2026-09-10/): Badminton, Badminton
+- [2026-09-09](/workouts/2026-09-09/): Mixed Cardio
+- [2026-09-08](/workouts/2026-09-08/): Badminton
+- [2026-09-07](/workouts/2026-09-07/): Badminton, Badminton
+- [2026-09-06](/workouts/2026-09-06/): Badminton
+- [2026-09-05](/workouts/2026-09-05/): Mixed Cardio
+- [2026-09-04](/workouts/2026-09-04/): Badminton
+- [2026-09-03](/workouts/2026-09-03/): Badminton
+- [2026-09-02](/workouts/2026-09-02/): Badminton
+- [2026-09-01](/workouts/2026-09-01/): Badminton
+- [2026-08-31](/workouts/2026-08-31/): Badminton
+- [2026-08-30](/workouts/2026-08-30/): Badminton
+- [2026-08-29](/workouts/2026-08-29/): Mixed Cardio
+- [2026-08-28](/workouts/2026-08-28/): Mixed Cardio
+- [2026-08-27](/workouts/2026-08-27/): Badminton
+- [2026-08-26](/workouts/2026-08-26/): Mixed Cardio
+- [2026-08-25](/workouts/2026-08-25/): Badminton
+- [2026-08-24](/workouts/2026-08-24/): Badminton
+- [2026-08-23](/workouts/2026-08-23/): Mixed Cardio
+- [2026-08-22](/workouts/2026-08-22/): Underwater Diving, Underwater Diving, Underwater Diving, Tennis
+- [2026-08-21](/workouts/2026-08-21/): Swimming, Tennis
+- [2026-08-20](/workouts/2026-08-20/): Mixed Cardio, Underwater Diving, Tennis
+- [2026-08-19](/workouts/2026-08-19/): Swimming, Mixed Cardio, Underwater Diving, Underwater Diving, Tennis
+- [2026-08-18](/workouts/2026-08-18/): Walking, Walking, Walking
+- [2026-08-17](/workouts/2026-08-17/): Tennis, Underwater Diving, Underwater Diving
+- [2026-08-16](/workouts/2026-08-16/): Swimming, Mixed Cardio
+- [2026-08-15](/workouts/2026-08-15/): Mixed Cardio
+- [2026-08-14](/workouts/2026-08-14/): Cycling
+- [2026-08-13](/workouts/2026-08-13/): Badminton, Badminton
+- [2026-08-12](/workouts/2026-08-12/): Walking
+- [2026-08-11](/workouts/2026-08-11/): Walking, Walking, Walking
+- [2026-08-10](/workouts/2026-08-10/): Walking, Walking
+- [2026-08-09](/workouts/2026-08-09/): Badminton
+- [2026-08-08](/workouts/2026-08-08/): Mixed Cardio
+- [2026-08-07](/workouts/2026-08-07/): Mixed Cardio
+- [2026-08-06](/workouts/2026-08-06/): Badminton, Badminton
+- [2026-08-05](/workouts/2026-08-05/): Badminton
+- [2026-08-04](/workouts/2026-08-04/): Badminton
+- [2026-08-03](/workouts/2026-08-03/): Badminton
+- [2026-08-02](/workouts/2026-08-02/): Badminton
+- [2026-08-01](/workouts/2026-08-01/): Mixed Cardio, Mixed Cardio
+- [2026-07-31](/workouts/2026-07-31/): Badminton
+- [2026-07-30](/workouts/2026-07-30/): Cycling
+- [2026-07-29](/workouts/2026-07-29/): Mixed Cardio
+- [2026-07-28](/workouts/2026-07-28/): Mixed Cardio, Cycling
+- [2026-07-27](/workouts/2026-07-27/): Badminton
+- [2026-07-26](/workouts/2026-07-26/): Badminton
+- [2026-07-25](/workouts/2026-07-25/): Mixed Cardio, Cycling
+- [2026-07-24](/workouts/2026-07-24/): Cycling
+- [2026-07-23](/workouts/2026-07-23/): Walking
+- [2026-07-22](/workouts/2026-07-22/): Mixed Cardio
+- [2026-07-21](/workouts/2026-07-21/): Mixed Cardio, Walking
+- [2026-07-20](/workouts/2026-07-20/): Walking
+- [2026-07-19](/workouts/2026-07-19/): Cycling, Mixed Cardio
+- [2026-07-18](/workouts/2026-07-18/): Mixed Cardio
+- [2026-07-17](/workouts/2026-07-17/): Mixed Cardio
+- [2026-07-16](/workouts/2026-07-16/): Badminton
+- [2026-07-15](/workouts/2026-07-15/): Badminton
+- [2026-07-14](/workouts/2026-07-14/): Mixed Cardio
+- [2026-07-13](/workouts/2026-07-13/): Badminton
+- [2026-07-12](/workouts/2026-07-12/): Mixed Cardio
+- [2026-07-11](/workouts/2026-07-11/): Walking, Swimming, Swimming, Mixed Cardio
+- [2026-07-10](/workouts/2026-07-10/): Mixed Cardio, Walking
+- [2026-07-09](/workouts/2026-07-09/): Walking, Walking, Walking
+- [2026-07-08](/workouts/2026-07-08/): Mixed Cardio, Walking, Walking
+- [2026-07-07](/workouts/2026-07-07/): Mixed Cardio
+- [2026-07-06](/workouts/2026-07-06/): Badminton
+- [2026-07-05](/workouts/2026-07-05/): Badminton
+- [2026-07-04](/workouts/2026-07-04/): Badminton, Badminton
+- [2026-07-03](/workouts/2026-07-03/): Mixed Cardio
+- [2026-07-02](/workouts/2026-07-02/): Badminton
+- [2026-07-01](/workouts/2026-07-01/): Badminton
+- [2026-06-30](/workouts/2026-06-30/): Badminton
+- [2026-06-29](/workouts/2026-06-29/): Badminton
+- [2026-06-28](/workouts/2026-06-28/): Mixed Cardio, Mixed Cardio
+- [2026-06-27](/workouts/2026-06-27/): Mixed Cardio
+- [2026-06-26](/workouts/2026-06-26/): Mixed Cardio
+- [2026-06-25](/workouts/2026-06-25/): Mixed Cardio
+- [2026-06-24](/workouts/2026-06-24/): Mixed Cardio
+- [2026-06-23](/workouts/2026-06-23/): Badminton
+- [2026-06-22](/workouts/2026-06-22/): Badminton
+- [2026-06-21](/workouts/2026-06-21/): Badminton
+- [2026-06-20](/workouts/2026-06-20/): Mixed Cardio
+- [2026-06-19](/workouts/2026-06-19/): Mixed Cardio
+- [2026-06-18](/workouts/2026-06-18/): Badminton
+- [2026-06-17](/workouts/2026-06-17/): Mixed Cardio, Mixed Cardio
+- [2026-06-16](/workouts/2026-06-16/): Badminton
+- [2026-06-15](/workouts/2026-06-15/): Badminton
+- [2026-06-14](/workouts/2026-06-14/): Badminton
+- [2026-06-13](/workouts/2026-06-13/): Mixed Cardio, Mixed Cardio, Mixed Cardio
+- [2026-06-12](/workouts/2026-06-12/): Mixed Cardio
+- [2026-06-11](/workouts/2026-06-11/): Badminton
+- [2026-06-10](/workouts/2026-06-10/): Mixed Cardio
+- [2026-06-09](/workouts/2026-06-09/): Badminton
+- [2026-06-08](/workouts/2026-06-08/): Badminton
+- [2026-06-07](/workouts/2026-06-07/): Badminton
+- [2026-06-06](/workouts/2026-06-06/): Mixed Cardio
+- [2026-06-05](/workouts/2026-06-05/): Mixed Cardio
+- [2026-06-04](/workouts/2026-06-04/): Badminton
+- [2026-06-03](/workouts/2026-06-03/): Badminton
+- [2026-06-02](/workouts/2026-06-02/): Badminton
+- [2026-06-01](/workouts/2026-06-01/): Badminton
+- [2026-05-31](/workouts/2026-05-31/): Badminton
+- [2026-05-30](/workouts/2026-05-30/): Mixed Cardio, Mixed Cardio
+- [2026-05-29](/workouts/2026-05-29/): Mixed Cardio, Badminton, Badminton
+- [2026-05-28](/workouts/2026-05-28/): Badminton
+- [2026-05-27](/workouts/2026-05-27/): Mixed Cardio
+- [2026-05-26](/workouts/2026-05-26/): Badminton
+- [2026-05-25](/workouts/2026-05-25/): Mixed Cardio, Badminton, Badminton
+- [2026-05-24](/workouts/2026-05-24/): Badminton
+- [2026-05-23](/workouts/2026-05-23/): Mixed Cardio, Mixed Cardio
+- [2026-05-22](/workouts/2026-05-22/): Mixed Cardio
+- [2026-05-21](/workouts/2026-05-21/): Badminton
+- [2026-05-20](/workouts/2026-05-20/): Mixed Cardio
+- [2026-05-19](/workouts/2026-05-19/): Badminton
+- [2026-05-18](/workouts/2026-05-18/): Badminton
+- [2026-05-17](/workouts/2026-05-17/): Badminton
+- [2026-05-16](/workouts/2026-05-16/): Badminton, Badminton, Badminton
+- [2026-05-15](/workouts/2026-05-15/): Badminton, Mixed Cardio
+- [2026-05-14](/workouts/2026-05-14/): Badminton
+- [2026-05-13](/workouts/2026-05-13/): Mixed Cardio, Mixed Cardio
+- [2026-05-12](/workouts/2026-05-12/): Badminton
+- [2026-05-11](/workouts/2026-05-11/): Badminton, Badminton, Badminton
+- [2026-05-10](/workouts/2026-05-10/): Badminton
+- [2026-05-09](/workouts/2026-05-09/): Mixed Cardio
+- [2026-05-08](/workouts/2026-05-08/): Mixed Cardio, Mixed Cardio
+- [2026-05-07](/workouts/2026-05-07/): Badminton
+- [2026-05-06](/workouts/2026-05-06/): Mixed Cardio
+- [2026-05-05](/workouts/2026-05-05/): Badminton
+- [2026-05-04](/workouts/2026-05-04/): Badminton
+- [2026-05-03](/workouts/2026-05-03/): Badminton
+- [2026-05-02](/workouts/2026-05-02/): Badminton, Badminton, Badminton
+- [2026-05-01](/workouts/2026-05-01/): Badminton, Badminton
+- [2026-04-30](/workouts/2026-04-30/): Badminton
+- [2026-04-29](/workouts/2026-04-29/): Mixed Cardio
+- [2026-04-28](/workouts/2026-04-28/): Badminton, Badminton
+- [2026-04-27](/workouts/2026-04-27/): Badminton
+- [2026-04-26](/workouts/2026-04-26/): Badminton
+- [2026-04-25](/workouts/2026-04-25/): Mixed Cardio
+- [2026-04-24](/workouts/2026-04-24/): Badminton
+- [2026-04-23](/workouts/2026-04-23/): Tennis, Badminton
+- [2026-04-22](/workouts/2026-04-22/): Badminton, Badminton, Badminton, Badminton
+- [2026-04-21](/workouts/2026-04-21/): Badminton
+- [2026-04-20](/workouts/2026-04-20/): Badminton, Badminton
+- [2026-04-19](/workouts/2026-04-19/): Badminton
+- [2026-04-18](/workouts/2026-04-18/): Badminton, Badminton, Badminton, Badminton
+- [2026-04-17](/workouts/2026-04-17/): Mixed Cardio
+- [2026-04-16](/workouts/2026-04-16/): Badminton
+- [2026-04-15](/workouts/2026-04-15/): Mixed Cardio
+- [2026-04-14](/workouts/2026-04-14/): Badminton
+- [2026-04-13](/workouts/2026-04-13/): Badminton
+- [2026-04-12](/workouts/2026-04-12/): Badminton, Badminton, Badminton, Badminton
+- [2026-04-11](/workouts/2026-04-11/): Mixed Cardio
+- [2026-04-10](/workouts/2026-04-10/): Mixed Cardio
+- [2026-04-09](/workouts/2026-04-09/): Badminton
+- [2026-04-08](/workouts/2026-04-08/): Mixed Cardio
+- [2026-04-07](/workouts/2026-04-07/): Badminton
+- [2026-04-06](/workouts/2026-04-06/): Badminton
+- [2026-04-05](/workouts/2026-04-05/): Badminton
+- [2026-04-04](/workouts/2026-04-04/): Mixed Cardio
+- [2026-04-03](/workouts/2026-04-03/): Mixed Cardio
+- [2026-04-02](/workouts/2026-04-02/): Badminton
+- [2026-04-01](/workouts/2026-04-01/): Mixed Cardio
+- [2026-03-31](/workouts/2026-03-31/): Badminton
+- [2026-03-30](/workouts/2026-03-30/): Badminton
+- [2026-03-29](/workouts/2026-03-29/): Badminton
+- [2026-03-28](/workouts/2026-03-28/): Mixed Cardio
+- [2026-03-27](/workouts/2026-03-27/): Badminton
+- [2026-03-26](/workouts/2026-03-26/): Mixed Cardio
+- [2026-03-25](/workouts/2026-03-25/): Mixed Cardio
+- [2026-03-24](/workouts/2026-03-24/): Badminton
+- [2026-03-23](/workouts/2026-03-23/): Badminton
+- [2026-03-22](/workouts/2026-03-22/): Badminton
+- [2026-03-21](/workouts/2026-03-21/): Mixed Cardio, Mixed Cardio
+- [2026-03-20](/workouts/2026-03-20/): Badminton, Badminton
+- [2026-03-19](/workouts/2026-03-19/): Badminton
+- [2026-03-18](/workouts/2026-03-18/): Mixed Cardio
+- [2026-03-17](/workouts/2026-03-17/): Badminton
+- [2026-03-16](/workouts/2026-03-16/): Badminton
+- [2026-03-15](/workouts/2026-03-15/): Badminton, Badminton, Badminton, Badminton
+- [2026-03-14](/workouts/2026-03-14/): Mixed Cardio
+- [2026-03-13](/workouts/2026-03-13/): Mixed Cardio
+- [2026-03-12](/workouts/2026-03-12/): Badminton
+- [2026-03-11](/workouts/2026-03-11/): Mixed Cardio
+- [2026-03-10](/workouts/2026-03-10/): Badminton
+- [2026-03-09](/workouts/2026-03-09/): Badminton, Badminton
+- [2026-03-08](/workouts/2026-03-08/): Badminton
+- [2026-03-07](/workouts/2026-03-07/): Badminton, Badminton, Badminton, Badminton, Badminton, Badminton
+- [2026-03-06](/workouts/2026-03-06/): Mixed Cardio
+- [2026-03-05](/workouts/2026-03-05/): Badminton
+- [2026-03-04](/workouts/2026-03-04/): Mixed Cardio
+- [2026-03-03](/workouts/2026-03-03/): Badminton
+- [2026-03-02](/workouts/2026-03-02/): Badminton
+- [2026-03-01](/workouts/2026-03-01/): Badminton
+- [2026-02-28](/workouts/2026-02-28/): Mixed Cardio
+- [2026-02-27](/workouts/2026-02-27/): Mixed Cardio, Mixed Cardio
+- [2026-02-26](/workouts/2026-02-26/): Badminton
+- [2026-02-25](/workouts/2026-02-25/): Badminton
+- [2026-02-24](/workouts/2026-02-24/): Badminton
+- [2026-02-23](/workouts/2026-02-23/): Badminton
+- [2026-02-22](/workouts/2026-02-22/): Badminton
+- [2026-02-21](/workouts/2026-02-21/): Mixed Cardio, Mixed Cardio
+- [2026-02-20](/workouts/2026-02-20/): Badminton
+- [2026-02-19](/workouts/2026-02-19/): Badminton
+- [2026-02-18](/workouts/2026-02-18/): Badminton
+- [2026-02-17](/workouts/2026-02-17/): Mixed Cardio, Badminton, Badminton
+- [2026-02-16](/workouts/2026-02-16/): Badminton
+- [2026-02-15](/workouts/2026-02-15/): Badminton, Badminton
+- [2026-02-14](/workouts/2026-02-14/): Mixed Cardio
+- [2026-02-13](/workouts/2026-02-13/): Mixed Cardio
+- [2026-02-12](/workouts/2026-02-12/): Badminton
+- [2026-02-11](/workouts/2026-02-11/): Badminton
+- [2026-02-10](/workouts/2026-02-10/): Badminton
+- [2026-02-09](/workouts/2026-02-09/): Badminton
+- [2026-02-08](/workouts/2026-02-08/): Badminton
+- [2026-02-07](/workouts/2026-02-07/): Mixed Cardio
+- [2026-02-06](/workouts/2026-02-06/): Badminton, Badminton
+- [2026-02-05](/workouts/2026-02-05/): Badminton
+- [2026-02-04](/workouts/2026-02-04/): Badminton
+- [2026-02-03](/workouts/2026-02-03/): Mixed Cardio
+- [2026-02-02](/workouts/2026-02-02/): Mixed Cardio
+- [2026-02-01](/workouts/2026-02-01/): Badminton
+- [2026-01-31](/workouts/2026-01-31/): Badminton, Badminton, Badminton, Badminton, Badminton, Badminton
+- [2026-01-30](/workouts/2026-01-30/): Mixed Cardio
+- [2026-01-29](/workouts/2026-01-29/): Badminton
+- [2026-01-28](/workouts/2026-01-28/): Badminton
+- [2026-01-27](/workouts/2026-01-27/): Badminton
+- [2026-01-26](/workouts/2026-01-26/): Badminton
+- [2026-01-25](/workouts/2026-01-25/): Badminton
+- [2026-01-24](/workouts/2026-01-24/): Badminton, Badminton, Badminton
+- [2026-01-23](/workouts/2026-01-23/): Badminton
+- [2026-01-22](/workouts/2026-01-22/): Badminton
+- [2026-01-21](/workouts/2026-01-21/): Mixed Cardio, Mixed Cardio
+- [2026-01-20](/workouts/2026-01-20/): Badminton
+- [2026-01-19](/workouts/2026-01-19/): Badminton
+- [2026-01-18](/workouts/2026-01-18/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2026-01-17](/workouts/2026-01-17/): Mixed Cardio, Mixed Cardio
+- [2026-01-16](/workouts/2026-01-16/): Mixed Cardio
+- [2026-01-15](/workouts/2026-01-15/): Badminton
+- [2026-01-14](/workouts/2026-01-14/): Badminton
+- [2026-01-13](/workouts/2026-01-13/): Badminton
+- [2026-01-12](/workouts/2026-01-12/): Badminton
+- [2026-01-11](/workouts/2026-01-11/): Badminton
+- [2026-01-10](/workouts/2026-01-10/): Mixed Cardio
+- [2026-01-09](/workouts/2026-01-09/): Badminton, Badminton
+- [2026-01-08](/workouts/2026-01-08/): Badminton
+- [2026-01-07](/workouts/2026-01-07/): Badminton
+- [2026-01-06](/workouts/2026-01-06/): Badminton
+- [2026-01-05](/workouts/2026-01-05/): Badminton
+- [2026-01-04](/workouts/2026-01-04/): Badminton
+- [2026-01-03](/workouts/2026-01-03/): Mixed Cardio
+- [2026-01-02](/workouts/2026-01-02/): Mixed Cardio
+- [2026-01-01](/workouts/2026-01-01/): Badminton
+- [2025-12-31](/workouts/2025-12-31/): Mixed Cardio, Walking, Mixed Cardio
+- [2025-12-30](/workouts/2025-12-30/): Mixed Cardio
+- [2025-12-29](/workouts/2025-12-29/): Badminton
+- [2025-12-28](/workouts/2025-12-28/): Badminton
+- [2025-12-27](/workouts/2025-12-27/): Mixed Cardio, Cycling, Walking
+- [2025-12-26](/workouts/2025-12-26/): Mixed Cardio
+- [2025-12-25](/workouts/2025-12-25/): Mixed Cardio
+- [2025-12-24](/workouts/2025-12-24/): Mixed Cardio
+- [2025-12-23](/workouts/2025-12-23/): Badminton
+- [2025-12-22](/workouts/2025-12-22/): Badminton
+- [2025-12-21](/workouts/2025-12-21/): Badminton
+- [2025-12-20](/workouts/2025-12-20/): Mixed Cardio
+- [2025-12-19](/workouts/2025-12-19/): Badminton
+- [2025-12-18](/workouts/2025-12-18/): Badminton, Badminton
+- [2025-12-17](/workouts/2025-12-17/): Mixed Cardio
+- [2025-12-16](/workouts/2025-12-16/): Badminton, Badminton
+- [2025-12-15](/workouts/2025-12-15/): Badminton
+- [2025-12-14](/workouts/2025-12-14/): Badminton
+- [2025-12-13](/workouts/2025-12-13/): Mixed Cardio
+- [2025-12-12](/workouts/2025-12-12/): Badminton
+- [2025-12-11](/workouts/2025-12-11/): Tennis, Badminton
+- [2025-12-10](/workouts/2025-12-10/): Badminton
+- [2025-12-09](/workouts/2025-12-09/): Badminton
+- [2025-12-08](/workouts/2025-12-08/): Badminton
+- [2025-12-07](/workouts/2025-12-07/): Mixed Cardio
+- [2025-12-06](/workouts/2025-12-06/): Mixed Cardio
+- [2025-12-05](/workouts/2025-12-05/): Badminton
+- [2025-12-04](/workouts/2025-12-04/): Mixed Cardio
+- [2025-12-03](/workouts/2025-12-03/): Badminton
+- [2025-12-02](/workouts/2025-12-02/): Badminton, Badminton, Badminton
+- [2025-12-01](/workouts/2025-12-01/): Badminton
+- [2025-11-30](/workouts/2025-11-30/): Badminton, Badminton
+- [2025-11-29](/workouts/2025-11-29/): Badminton, Badminton, Badminton
+- [2025-11-28](/workouts/2025-11-28/): Mixed Cardio
+- [2025-11-27](/workouts/2025-11-27/): Badminton
+- [2025-11-26](/workouts/2025-11-26/): Badminton
+- [2025-11-25](/workouts/2025-11-25/): Badminton
+- [2025-11-24](/workouts/2025-11-24/): Badminton
+- [2025-11-23](/workouts/2025-11-23/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2025-11-22](/workouts/2025-11-22/): Mixed Cardio, Mixed Cardio, Mixed Cardio, Mixed Cardio
+- [2025-11-21](/workouts/2025-11-21/): Mixed Cardio, Mixed Cardio
+- [2025-11-20](/workouts/2025-11-20/): Badminton
+- [2025-11-19](/workouts/2025-11-19/): Mixed Cardio
+- [2025-11-18](/workouts/2025-11-18/): Badminton
+- [2025-11-17](/workouts/2025-11-17/): Badminton
+- [2025-11-16](/workouts/2025-11-16/): Badminton
+- [2025-11-15](/workouts/2025-11-15/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2025-11-14](/workouts/2025-11-14/): Mixed Cardio
+- [2025-11-13](/workouts/2025-11-13/): Badminton
+- [2025-11-12](/workouts/2025-11-12/): Badminton
+- [2025-11-11](/workouts/2025-11-11/): Badminton, Badminton, Badminton, Badminton
+- [2025-11-10](/workouts/2025-11-10/): Mixed Cardio
+- [2025-11-09](/workouts/2025-11-09/): Badminton
+- [2025-11-08](/workouts/2025-11-08/): Mixed Cardio
+- [2025-11-07](/workouts/2025-11-07/): Mixed Cardio, Mixed Cardio, Badminton
+- [2025-11-06](/workouts/2025-11-06/): Badminton
+- [2025-11-05](/workouts/2025-11-05/): Badminton
+- [2025-11-04](/workouts/2025-11-04/): Badminton
+- [2025-11-03](/workouts/2025-11-03/): Badminton
+- [2025-11-02](/workouts/2025-11-02/): Mixed Cardio, Mixed Cardio
+- [2025-11-01](/workouts/2025-11-01/): Mixed Cardio
+- [2025-10-31](/workouts/2025-10-31/): Walking, Mixed Cardio
+- [2025-10-30](/workouts/2025-10-30/): Mixed Cardio
+- [2025-10-29](/workouts/2025-10-29/): Badminton
+- [2025-10-28](/workouts/2025-10-28/): Badminton
+- [2025-10-27](/workouts/2025-10-27/): Badminton
+- [2025-10-26](/workouts/2025-10-26/): Mixed Cardio
+- [2025-10-25](/workouts/2025-10-25/): Walking, Mixed Cardio, Mixed Cardio
+- [2025-10-24](/workouts/2025-10-24/): Walking
+- [2025-10-23](/workouts/2025-10-23/): Walking, Mixed Cardio
+- [2025-10-22](/workouts/2025-10-22/): Walking
+- [2025-10-21](/workouts/2025-10-21/): Badminton
+- [2025-10-20](/workouts/2025-10-20/): Badminton
+- [2025-10-19](/workouts/2025-10-19/): Badminton, Badminton, Badminton, Badminton
+- [2025-10-18](/workouts/2025-10-18/): Mixed Cardio
+- [2025-10-17](/workouts/2025-10-17/): Running, Badminton
+- [2025-10-16](/workouts/2025-10-16/): Badminton
+- [2025-10-15](/workouts/2025-10-15/): Mixed Cardio, Badminton
+- [2025-10-14](/workouts/2025-10-14/): Badminton
+- [2025-10-13](/workouts/2025-10-13/): Badminton
+- [2025-10-12](/workouts/2025-10-12/): Badminton
+- [2025-10-11](/workouts/2025-10-11/): Mixed Cardio
+- [2025-10-10](/workouts/2025-10-10/): Mixed Cardio
+- [2025-10-09](/workouts/2025-10-09/): Tennis, Badminton, Badminton
+- [2025-10-08](/workouts/2025-10-08/): Badminton, Badminton, Badminton
+- [2025-10-07](/workouts/2025-10-07/): Badminton
+- [2025-10-06](/workouts/2025-10-06/): Badminton
+- [2025-10-05](/workouts/2025-10-05/): Badminton
+- [2025-10-04](/workouts/2025-10-04/): Mixed Cardio, Mixed Cardio
+- [2025-10-03](/workouts/2025-10-03/): Mixed Cardio
+- [2025-10-02](/workouts/2025-10-02/): Badminton
+- [2025-10-01](/workouts/2025-10-01/): Mixed Cardio
+- [2025-09-30](/workouts/2025-09-30/): Badminton
+- [2025-09-29](/workouts/2025-09-29/): Badminton
+- [2025-09-28](/workouts/2025-09-28/): Mixed Cardio, Mixed Cardio
+- [2025-09-27](/workouts/2025-09-27/): Mixed Cardio
+- [2025-09-26](/workouts/2025-09-26/): Mixed Cardio, Running
+- [2025-09-25](/workouts/2025-09-25/): Tennis, Badminton
+- [2025-09-24](/workouts/2025-09-24/): Badminton
+- [2025-09-23](/workouts/2025-09-23/): Squash, Badminton
+- [2025-09-22](/workouts/2025-09-22/): Badminton
+- [2025-09-21](/workouts/2025-09-21/): Badminton
+- [2025-09-20](/workouts/2025-09-20/): Cycling
+- [2025-09-19](/workouts/2025-09-19/): Mixed Cardio
+- [2025-09-18](/workouts/2025-09-18/): Badminton
+- [2025-09-17](/workouts/2025-09-17/): Badminton
+- [2025-09-16](/workouts/2025-09-16/): Tennis, Badminton
+- [2025-09-15](/workouts/2025-09-15/): Badminton
+- [2025-09-14](/workouts/2025-09-14/): Badminton, Badminton
+- [2025-09-13](/workouts/2025-09-13/): Mixed Cardio
+- [2025-09-12](/workouts/2025-09-12/): Mixed Cardio, Mixed Cardio
+- [2025-09-11](/workouts/2025-09-11/): Badminton
+- [2025-09-10](/workouts/2025-09-10/): Badminton
+- [2025-09-09](/workouts/2025-09-09/): Badminton
+- [2025-09-08](/workouts/2025-09-08/): Mixed Cardio, Mixed Cardio
+- [2025-09-07](/workouts/2025-09-07/): Badminton, Badminton, Badminton, Badminton, Badminton, Badminton
+- [2025-09-06](/workouts/2025-09-06/): Mixed Cardio
+- [2025-09-05](/workouts/2025-09-05/): Badminton
+- [2025-09-04](/workouts/2025-09-04/): Mixed Cardio
+- [2025-09-03](/workouts/2025-09-03/): Mixed Cardio
+- [2025-09-02](/workouts/2025-09-02/): Badminton, Badminton
+- [2025-09-01](/workouts/2025-09-01/): Badminton
+- [2025-08-31](/workouts/2025-08-31/): Badminton
+- [2025-08-30](/workouts/2025-08-30/): Mixed Cardio
+- [2025-08-29](/workouts/2025-08-29/): Mixed Cardio
+- [2025-08-28](/workouts/2025-08-28/): Badminton, Badminton, Badminton
+- [2025-08-27](/workouts/2025-08-27/): Badminton
+- [2025-08-26](/workouts/2025-08-26/): Swimming
+- [2025-08-25](/workouts/2025-08-25/): Walking, Swimming, Walking, Underwater Diving
+- [2025-08-24](/workouts/2025-08-24/): Walking, Swimming, Swimming, Walking, Underwater Diving
+- [2025-08-23](/workouts/2025-08-23/): Walking
+- [2025-08-22](/workouts/2025-08-22/): Walking, Walking, Walking
+- [2025-08-21](/workouts/2025-08-21/): Walking, Underwater Diving
+- [2025-08-20](/workouts/2025-08-20/): Walking, Swimming, Swimming, Swimming, Underwater Diving, Underwater Diving, Walking, Swimming
+- [2025-08-19](/workouts/2025-08-19/): Mixed Cardio, Mixed Cardio
+- [2025-08-18](/workouts/2025-08-18/): Badminton
+- [2025-08-17](/workouts/2025-08-17/): Badminton, Badminton
+- [2025-08-16](/workouts/2025-08-16/): Mixed Cardio
+- [2025-08-15](/workouts/2025-08-15/): Cycling
+- [2025-08-14](/workouts/2025-08-14/): Badminton
+- [2025-08-13](/workouts/2025-08-13/): Mixed Cardio
+- [2025-08-12](/workouts/2025-08-12/): Underwater Diving, Mixed Cardio, Swimming, Underwater Diving
+- [2025-08-11](/workouts/2025-08-11/): Mixed Cardio, Walking
+- [2025-08-10](/workouts/2025-08-10/): Underwater Diving, Underwater Diving, Mixed Cardio, Swimming
+- [2025-08-09](/workouts/2025-08-09/): Underwater Diving, Mixed Cardio, Swimming
+- [2025-08-08](/workouts/2025-08-08/): Underwater Diving, Mixed Cardio, Swimming, Underwater Diving
+- [2025-08-07](/workouts/2025-08-07/): Mixed Cardio, Swimming
+- [2025-08-06](/workouts/2025-08-06/): Mixed Cardio
+- [2025-08-05](/workouts/2025-08-05/): Mixed Cardio
+- [2025-08-04](/workouts/2025-08-04/): Badminton
+- [2025-08-03](/workouts/2025-08-03/): Badminton
+- [2025-08-02](/workouts/2025-08-02/): Mixed Cardio, Mixed Cardio
+- [2025-08-01](/workouts/2025-08-01/): Mixed Cardio
+- [2025-07-31](/workouts/2025-07-31/): Badminton
+- [2025-07-30](/workouts/2025-07-30/): Mixed Cardio
+- [2025-07-29](/workouts/2025-07-29/): Tennis, Cycling
+- [2025-07-28](/workouts/2025-07-28/): Badminton
+- [2025-07-27](/workouts/2025-07-27/): Badminton
+- [2025-07-26](/workouts/2025-07-26/): Cycling, Cycling
+- [2025-07-25](/workouts/2025-07-25/): Mixed Cardio
+- [2025-07-24](/workouts/2025-07-24/): Badminton, Badminton
+- [2025-07-23](/workouts/2025-07-23/): Mixed Cardio
+- [2025-07-22](/workouts/2025-07-22/): Mixed Cardio, Mixed Cardio
+- [2025-07-21](/workouts/2025-07-21/): Badminton, Badminton
+- [2025-07-20](/workouts/2025-07-20/): Badminton
+- [2025-07-19](/workouts/2025-07-19/): Mixed Cardio
+- [2025-07-18](/workouts/2025-07-18/): Mixed Cardio
+- [2025-07-17](/workouts/2025-07-17/): Badminton
+- [2025-07-16](/workouts/2025-07-16/): Mixed Cardio
+- [2025-07-15](/workouts/2025-07-15/): Badminton
+- [2025-07-14](/workouts/2025-07-14/): Tennis, Badminton
+- [2025-07-13](/workouts/2025-07-13/): Badminton
+- [2025-07-12](/workouts/2025-07-12/): Walking, Mixed Cardio
+- [2025-07-11](/workouts/2025-07-11/): Mixed Cardio
+- [2025-07-10](/workouts/2025-07-10/): Badminton
+- [2025-07-09](/workouts/2025-07-09/): Mixed Cardio, Mixed Cardio
+- [2025-07-08](/workouts/2025-07-08/): Tennis, Badminton
+- [2025-07-07](/workouts/2025-07-07/): Badminton
+- [2025-07-06](/workouts/2025-07-06/): Badminton
+- [2025-07-05](/workouts/2025-07-05/): Mixed Cardio
+- [2025-07-04](/workouts/2025-07-04/): Mixed Cardio, Mixed Cardio
+- [2025-07-03](/workouts/2025-07-03/): Tennis, Badminton
+- [2025-07-02](/workouts/2025-07-02/): Mixed Cardio
+- [2025-07-01](/workouts/2025-07-01/): Mixed Cardio
+- [2025-06-30](/workouts/2025-06-30/): Badminton
+- [2025-06-28](/workouts/2025-06-28/): Mixed Cardio
+- [2025-06-27](/workouts/2025-06-27/): Badminton
+- [2025-06-26](/workouts/2025-06-26/): Mixed Cardio
+- [2025-06-25](/workouts/2025-06-25/): Mixed Cardio
+- [2025-06-24](/workouts/2025-06-24/): Badminton
+- [2025-06-23](/workouts/2025-06-23/): Walking, Mixed Cardio
+- [2025-06-22](/workouts/2025-06-22/): Tennis
+- [2025-06-21](/workouts/2025-06-21/): Mixed Cardio, Mixed Cardio
+- [2025-06-20](/workouts/2025-06-20/): Tennis
+- [2025-06-19](/workouts/2025-06-19/): Badminton, Badminton
+- [2025-06-18](/workouts/2025-06-18/): Mixed Cardio
+- [2025-06-17](/workouts/2025-06-17/): Badminton, Badminton
+- [2025-06-16](/workouts/2025-06-16/): Badminton
+- [2025-06-15](/workouts/2025-06-15/): Badminton
+- [2025-06-14](/workouts/2025-06-14/): Elliptical, Mixed Cardio
+- [2025-06-13](/workouts/2025-06-13/): Tennis, Badminton, Badminton, Badminton, Badminton, Badminton
+- [2025-06-12](/workouts/2025-06-12/): Mixed Cardio
+- [2025-06-11](/workouts/2025-06-11/): Mixed Cardio
+- [2025-06-10](/workouts/2025-06-10/): Mixed Cardio
+- [2025-06-09](/workouts/2025-06-09/): Mixed Cardio, Mixed Cardio, Badminton
+- [2025-06-08](/workouts/2025-06-08/): Badminton, Badminton, Badminton, Badminton
+- [2025-06-07](/workouts/2025-06-07/): Walking, Walking
+- [2025-06-06](/workouts/2025-06-06/): Mixed Cardio, Mixed Cardio, Mixed Cardio
+- [2025-06-05](/workouts/2025-06-05/): Badminton, Badminton
+- [2025-06-04](/workouts/2025-06-04/): Mixed Cardio
+- [2025-06-03](/workouts/2025-06-03/): Tennis, Badminton, Badminton, Badminton, Badminton
+- [2025-06-02](/workouts/2025-06-02/): Badminton
+- [2025-06-01](/workouts/2025-06-01/): Mixed Cardio
+- [2025-05-31](/workouts/2025-05-31/): Badminton, Badminton, Badminton
+- [2025-05-30](/workouts/2025-05-30/): Badminton
+- [2025-05-29](/workouts/2025-05-29/): Walking, Badminton
+- [2025-05-28](/workouts/2025-05-28/): Mixed Cardio
+- [2025-05-27](/workouts/2025-05-27/): Badminton, Badminton, Badminton
+- [2025-05-26](/workouts/2025-05-26/): Mixed Cardio
+- [2025-05-25](/workouts/2025-05-25/): Badminton
+- [2025-05-24](/workouts/2025-05-24/): Mixed Cardio, Mixed Cardio
+- [2025-05-23](/workouts/2025-05-23/): Mixed Cardio
+- [2025-05-22](/workouts/2025-05-22/): Badminton
+- [2025-05-21](/workouts/2025-05-21/): Mixed Cardio
+- [2025-05-20](/workouts/2025-05-20/): Badminton
+- [2025-05-19](/workouts/2025-05-19/): Badminton, Badminton
+- [2025-05-18](/workouts/2025-05-18/): Badminton
+- [2025-05-17](/workouts/2025-05-17/): Cycling
+- [2025-05-16](/workouts/2025-05-16/): Tennis, Badminton, Badminton
+- [2025-05-15](/workouts/2025-05-15/): Mixed Cardio
+- [2025-05-14](/workouts/2025-05-14/): Mixed Cardio
+- [2025-05-13](/workouts/2025-05-13/): Badminton
+- [2025-05-12](/workouts/2025-05-12/): Mixed Cardio
+- [2025-05-11](/workouts/2025-05-11/): Badminton
+- [2025-05-10](/workouts/2025-05-10/): Mixed Cardio
+- [2025-05-09](/workouts/2025-05-09/): Mixed Cardio
+- [2025-05-08](/workouts/2025-05-08/): Badminton
+- [2025-05-07](/workouts/2025-05-07/): Mixed Cardio
+- [2025-05-06](/workouts/2025-05-06/): Badminton
+- [2025-05-05](/workouts/2025-05-05/): Badminton
+- [2025-05-04](/workouts/2025-05-04/): Badminton
+- [2025-05-03](/workouts/2025-05-03/): Mixed Cardio, Mixed Cardio
+- [2025-05-02](/workouts/2025-05-02/): Badminton
+- [2025-05-01](/workouts/2025-05-01/): Mixed Cardio, Walking
+- [2025-04-30](/workouts/2025-04-30/): Mixed Cardio
+- [2025-04-29](/workouts/2025-04-29/): Badminton
+- [2025-04-28](/workouts/2025-04-28/): Mixed Cardio
+- [2025-04-27](/workouts/2025-04-27/): Badminton
+- [2025-04-26](/workouts/2025-04-26/): Mixed Cardio
+- [2025-04-25](/workouts/2025-04-25/): Mixed Cardio, Mixed Cardio
+- [2025-04-24](/workouts/2025-04-24/): Squash, Badminton
+- [2025-04-23](/workouts/2025-04-23/): Mixed Cardio
+- [2025-04-22](/workouts/2025-04-22/): Badminton
+- [2025-04-21](/workouts/2025-04-21/): Mixed Cardio, Badminton
+- [2025-04-20](/workouts/2025-04-20/): Mixed Cardio
+- [2025-04-19](/workouts/2025-04-19/): Mixed Cardio, Mixed Cardio, Mixed Cardio, Mixed Cardio, Mixed Cardio
+- [2025-04-18](/workouts/2025-04-18/): Badminton
+- [2025-04-17](/workouts/2025-04-17/): Badminton
+- [2025-04-16](/workouts/2025-04-16/): Mixed Cardio, Mixed Cardio
+- [2025-04-15](/workouts/2025-04-15/): Badminton
+- [2025-04-14](/workouts/2025-04-14/): Mixed Cardio
+- [2025-04-13](/workouts/2025-04-13/): Badminton
+- [2025-04-12](/workouts/2025-04-12/): Walking
+- [2025-04-11](/workouts/2025-04-11/): Mixed Cardio
+- [2025-04-10](/workouts/2025-04-10/): Badminton
+- [2025-04-09](/workouts/2025-04-09/): Mixed Cardio
+- [2025-04-08](/workouts/2025-04-08/): Badminton
+- [2025-04-07](/workouts/2025-04-07/): Badminton
+- [2025-04-06](/workouts/2025-04-06/): Badminton, Badminton, Badminton
+- [2025-04-05](/workouts/2025-04-05/): Badminton, Badminton, Badminton, Badminton
+- [2025-04-04](/workouts/2025-04-04/): Mixed Cardio
+- [2025-04-03](/workouts/2025-04-03/): Squash
+- [2025-04-02](/workouts/2025-04-02/): Mixed Cardio
+- [2025-04-01](/workouts/2025-04-01/): Badminton, Badminton
+- [2025-03-31](/workouts/2025-03-31/): Elliptical
+- [2025-03-30](/workouts/2025-03-30/): Badminton
+- [2025-03-29](/workouts/2025-03-29/): Mixed Cardio
+- [2025-03-28](/workouts/2025-03-28/): Walking, Mixed Cardio, Walking
+- [2025-03-27](/workouts/2025-03-27/): Badminton
+- [2025-03-26](/workouts/2025-03-26/): Mixed Cardio
+- [2025-03-25](/workouts/2025-03-25/): Badminton
+- [2025-03-24](/workouts/2025-03-24/): Badminton
+- [2025-03-23](/workouts/2025-03-23/): Badminton
+- [2025-03-22](/workouts/2025-03-22/): Mixed Cardio
+- [2025-03-21](/workouts/2025-03-21/): Badminton
+- [2025-03-20](/workouts/2025-03-20/): Mixed Cardio, Mixed Cardio
+- [2025-03-19](/workouts/2025-03-19/): Mixed Cardio
+- [2025-03-18](/workouts/2025-03-18/): Badminton
+- [2025-03-17](/workouts/2025-03-17/): Mixed Cardio
+- [2025-03-16](/workouts/2025-03-16/): Badminton
+- [2025-03-15](/workouts/2025-03-15/): Mixed Cardio
+- [2025-03-14](/workouts/2025-03-14/): Mixed Cardio
+- [2025-03-13](/workouts/2025-03-13/): Badminton
+- [2025-03-12](/workouts/2025-03-12/): Mixed Cardio
+- [2025-03-11](/workouts/2025-03-11/): Badminton
+- [2025-03-10](/workouts/2025-03-10/): Badminton
+- [2025-03-09](/workouts/2025-03-09/): Badminton
+- [2025-03-08](/workouts/2025-03-08/): Mixed Cardio
+- [2025-03-07](/workouts/2025-03-07/): Badminton, Badminton
+- [2025-03-06](/workouts/2025-03-06/): Mixed Cardio
+- [2025-03-05](/workouts/2025-03-05/): Mixed Cardio
+- [2025-03-04](/workouts/2025-03-04/): Badminton
+- [2025-03-03](/workouts/2025-03-03/): Elliptical
+- [2025-03-02](/workouts/2025-03-02/): Badminton
+- [2025-03-01](/workouts/2025-03-01/): Mixed Cardio
+- [2025-02-28](/workouts/2025-02-28/): Mixed Cardio
+- [2025-02-27](/workouts/2025-02-27/): Badminton, Badminton
+- [2025-02-26](/workouts/2025-02-26/): Mixed Cardio
+- [2025-02-25](/workouts/2025-02-25/): Badminton
+- [2025-02-24](/workouts/2025-02-24/): Elliptical
+- [2025-02-23](/workouts/2025-02-23/): Badminton
+- [2025-02-22](/workouts/2025-02-22/): Walking, Mixed Cardio, Mixed Cardio
+- [2025-02-21](/workouts/2025-02-21/): Badminton
+- [2025-02-20](/workouts/2025-02-20/): Walking, Mixed Cardio
+- [2025-02-19](/workouts/2025-02-19/): Downhill Skiing
+- [2025-02-18](/workouts/2025-02-18/): Elliptical
+- [2025-02-17](/workouts/2025-02-17/): Water Sports
+- [2025-02-16](/workouts/2025-02-16/): Badminton
+- [2025-02-15](/workouts/2025-02-15/): Mixed Cardio, Mixed Cardio
+- [2025-02-14](/workouts/2025-02-14/): Mixed Cardio, Mixed Cardio, Walking
+- [2025-02-13](/workouts/2025-02-13/): Mixed Cardio, Mixed Cardio, Mixed Cardio, Mixed Cardio, Mixed Cardio
+- [2025-02-12](/workouts/2025-02-12/): Downhill Skiing
+- [2025-02-11](/workouts/2025-02-11/): Downhill Skiing
+- [2025-02-10](/workouts/2025-02-10/): Downhill Skiing, Downhill Skiing, Walking
+- [2025-02-09](/workouts/2025-02-09/): Mixed Cardio, Walking
+- [2025-02-08](/workouts/2025-02-08/): Mixed Cardio, Squash
+- [2025-02-07](/workouts/2025-02-07/): Badminton
+- [2025-02-06](/workouts/2025-02-06/): Elliptical, Mixed Cardio
+- [2025-02-05](/workouts/2025-02-05/): Mixed Cardio
+- [2025-02-04](/workouts/2025-02-04/): Badminton
+- [2025-02-03](/workouts/2025-02-03/): Mixed Cardio
+- [2025-02-02](/workouts/2025-02-02/): Mixed Cardio, Mixed Cardio
+- [2025-02-01](/workouts/2025-02-01/): Mixed Cardio
+- [2025-01-31](/workouts/2025-01-31/): Mixed Cardio
+- [2025-01-30](/workouts/2025-01-30/): Badminton
+- [2025-01-29](/workouts/2025-01-29/): Mixed Cardio
+- [2025-01-28](/workouts/2025-01-28/): Badminton, Badminton
+- [2025-01-27](/workouts/2025-01-27/): Badminton
+- [2025-01-26](/workouts/2025-01-26/): Badminton
+- [2025-01-25](/workouts/2025-01-25/): Walking, Mixed Cardio, Mixed Cardio
+- [2025-01-24](/workouts/2025-01-24/): Badminton
+- [2025-01-23](/workouts/2025-01-23/): Mixed Cardio
+- [2025-01-22](/workouts/2025-01-22/): Mixed Cardio
+- [2025-01-21](/workouts/2025-01-21/): Badminton, Badminton
+- [2025-01-20](/workouts/2025-01-20/): Mixed Cardio
+- [2025-01-19](/workouts/2025-01-19/): Elliptical
+- [2025-01-18](/workouts/2025-01-18/): Badminton, Badminton
+- [2025-01-17](/workouts/2025-01-17/): Elliptical
+- [2025-01-16](/workouts/2025-01-16/): Badminton
+- [2025-01-15](/workouts/2025-01-15/): Elliptical
+- [2025-01-14](/workouts/2025-01-14/): Badminton, Badminton
+- [2025-01-13](/workouts/2025-01-13/): Mixed Cardio, Elliptical
+- [2025-01-12](/workouts/2025-01-12/): Walking, Walking
+- [2025-01-11](/workouts/2025-01-11/): Walking, Walking, Walking
+- [2025-01-10](/workouts/2025-01-10/): Badminton
+- [2025-01-09](/workouts/2025-01-09/): Mixed Cardio
+- [2025-01-08](/workouts/2025-01-08/): Mixed Cardio
+- [2025-01-07](/workouts/2025-01-07/): Mixed Cardio
+- [2025-01-06](/workouts/2025-01-06/): Mixed Cardio
+- [2025-01-05](/workouts/2025-01-05/): Walking, Mixed Cardio
+- [2025-01-04](/workouts/2025-01-04/): Mixed Cardio, Mixed Cardio
+- [2025-01-03](/workouts/2025-01-03/): Mixed Cardio
+- [2025-01-02](/workouts/2025-01-02/): Badminton
+- [2025-01-01](/workouts/2025-01-01/): Mixed Cardio
+- [2024-12-31](/workouts/2024-12-31/): Mixed Cardio
+- [2024-12-30](/workouts/2024-12-30/): Mixed Cardio
+- [2024-12-29](/workouts/2024-12-29/): Badminton
+- [2024-12-28](/workouts/2024-12-28/): Cycling
+- [2024-12-27](/workouts/2024-12-27/): Mixed Cardio
+- [2024-12-26](/workouts/2024-12-26/): Mixed Cardio
+- [2024-12-25](/workouts/2024-12-25/): Mixed Cardio
+- [2024-12-24](/workouts/2024-12-24/): Mixed Cardio
+- [2024-12-23](/workouts/2024-12-23/): Mixed Cardio
+- [2024-12-22](/workouts/2024-12-22/): Badminton
+- [2024-12-21](/workouts/2024-12-21/): Mixed Cardio
+- [2024-12-20](/workouts/2024-12-20/): Badminton
+- [2024-12-19](/workouts/2024-12-19/): Badminton
+- [2024-12-18](/workouts/2024-12-18/): Mixed Cardio, Mixed Cardio
+- [2024-12-17](/workouts/2024-12-17/): Badminton, Badminton
+- [2024-12-16](/workouts/2024-12-16/): Badminton
+- [2024-12-15](/workouts/2024-12-15/): Badminton, Badminton
+- [2024-12-14](/workouts/2024-12-14/): Mixed Cardio
+- [2024-12-13](/workouts/2024-12-13/): Badminton
+- [2024-12-12](/workouts/2024-12-12/): Mixed Cardio
+- [2024-12-11](/workouts/2024-12-11/): Mixed Cardio
+- [2024-12-10](/workouts/2024-12-10/): Badminton
+- [2024-12-09](/workouts/2024-12-09/): Mixed Cardio
+- [2024-12-08](/workouts/2024-12-08/): Mixed Cardio, Water Sports
+- [2024-12-07](/workouts/2024-12-07/): Badminton, Badminton
+- [2024-12-06](/workouts/2024-12-06/): Mixed Cardio
+- [2024-12-05](/workouts/2024-12-05/): Badminton
+- [2024-12-04](/workouts/2024-12-04/): Mixed Cardio
+- [2024-12-03](/workouts/2024-12-03/): Badminton
+- [2024-12-02](/workouts/2024-12-02/): Badminton
+- [2024-12-01](/workouts/2024-12-01/): Cycling
+- [2024-11-30](/workouts/2024-11-30/): Mixed Cardio, Mixed Cardio
+- [2024-11-29](/workouts/2024-11-29/): Badminton
+- [2024-11-28](/workouts/2024-11-28/): Mixed Cardio
+- [2024-11-27](/workouts/2024-11-27/): Mixed Cardio
+- [2024-11-26](/workouts/2024-11-26/): Badminton, Badminton
+- [2024-11-25](/workouts/2024-11-25/): Mixed Cardio
+- [2024-11-24](/workouts/2024-11-24/): Mixed Cardio
+- [2024-11-23](/workouts/2024-11-23/): Soccer, Mixed Cardio
+- [2024-11-22](/workouts/2024-11-22/): Mixed Cardio
+- [2024-11-21](/workouts/2024-11-21/): Squash, Badminton
+- [2024-11-20](/workouts/2024-11-20/): Mixed Cardio
+- [2024-11-19](/workouts/2024-11-19/): Badminton, Badminton, Badminton
+- [2024-11-18](/workouts/2024-11-18/): Badminton
+- [2024-11-17](/workouts/2024-11-17/): Cycling
+- [2024-11-16](/workouts/2024-11-16/): Mixed Cardio
+- [2024-11-15](/workouts/2024-11-15/): Badminton, Badminton
+- [2024-11-14](/workouts/2024-11-14/): Mixed Cardio
+- [2024-11-13](/workouts/2024-11-13/): Mixed Cardio
+- [2024-11-12](/workouts/2024-11-12/): Badminton, Badminton
+- [2024-11-11](/workouts/2024-11-11/): Mixed Cardio
+- [2024-11-10](/workouts/2024-11-10/): Walking, Mixed Cardio
+- [2024-11-09](/workouts/2024-11-09/): Badminton, Badminton
+- [2024-11-08](/workouts/2024-11-08/): Mixed Cardio, Mixed Cardio
+- [2024-11-07](/workouts/2024-11-07/): Badminton
+- [2024-11-06](/workouts/2024-11-06/): Mixed Cardio
+- [2024-11-05](/workouts/2024-11-05/): Badminton, Badminton, Badminton
+- [2024-11-04](/workouts/2024-11-04/): Mixed Cardio
+- [2024-11-03](/workouts/2024-11-03/): Badminton
+- [2024-11-02](/workouts/2024-11-02/): Mixed Cardio
+- [2024-11-01](/workouts/2024-11-01/): Badminton, Badminton
+- [2024-10-31](/workouts/2024-10-31/): Walking, Mixed Cardio
+- [2024-10-30](/workouts/2024-10-30/): Badminton, Badminton
+- [2024-10-29](/workouts/2024-10-29/): Mixed Cardio
+- [2024-10-28](/workouts/2024-10-28/): Mixed Cardio, Mixed Cardio
+- [2024-10-27](/workouts/2024-10-27/): Mixed Cardio, Mixed Cardio
+- [2024-10-26](/workouts/2024-10-26/): Mixed Cardio
+- [2024-10-25](/workouts/2024-10-25/): Mixed Cardio
+- [2024-10-24](/workouts/2024-10-24/): Badminton, Badminton, Badminton
+- [2024-10-23](/workouts/2024-10-23/): Mixed Cardio
+- [2024-10-22](/workouts/2024-10-22/): Badminton
+- [2024-10-21](/workouts/2024-10-21/): Badminton, Badminton
+- [2024-10-20](/workouts/2024-10-20/): Water Sports
+- [2024-10-19](/workouts/2024-10-19/): Cycling
+- [2024-10-18](/workouts/2024-10-18/): Badminton
+- [2024-10-17](/workouts/2024-10-17/): Running
+- [2024-10-16](/workouts/2024-10-16/): Mixed Cardio
+- [2024-10-15](/workouts/2024-10-15/): Badminton, Badminton
+- [2024-10-14](/workouts/2024-10-14/): Mixed Cardio
+- [2024-10-13](/workouts/2024-10-13/): Badminton, Cycling
+- [2024-10-12](/workouts/2024-10-12/): Mixed Cardio, Mixed Cardio
+- [2024-10-11](/workouts/2024-10-11/): Mixed Cardio
+- [2024-10-10](/workouts/2024-10-10/): Mixed Cardio
+- [2024-10-09](/workouts/2024-10-09/): Mixed Cardio
+- [2024-10-08](/workouts/2024-10-08/): Badminton, Badminton
+- [2024-10-07](/workouts/2024-10-07/): Squash, Badminton, Badminton, Badminton
+- [2024-10-06](/workouts/2024-10-06/): Mixed Cardio, Mixed Cardio
+- [2024-10-05](/workouts/2024-10-05/): Mixed Cardio, Cycling, Mixed Cardio
+- [2024-10-04](/workouts/2024-10-04/): Mixed Cardio
+- [2024-10-03](/workouts/2024-10-03/): Mixed Cardio
+- [2024-10-02](/workouts/2024-10-02/): Mixed Cardio
+- [2024-10-01](/workouts/2024-10-01/): Badminton, Badminton, Badminton
+- [2024-09-30](/workouts/2024-09-30/): Mixed Cardio
+- [2024-09-29](/workouts/2024-09-29/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2024-09-28](/workouts/2024-09-28/): Mixed Cardio
+- [2024-09-27](/workouts/2024-09-27/): Core Training
+- [2024-09-26](/workouts/2024-09-26/): Badminton
+- [2024-09-25](/workouts/2024-09-25/): Running
+- [2024-09-24](/workouts/2024-09-24/): Badminton
+- [2024-09-23](/workouts/2024-09-23/): Running
+- [2024-09-22](/workouts/2024-09-22/): Badminton
+- [2024-09-21](/workouts/2024-09-21/): Cycling, Walking
+- [2024-09-20](/workouts/2024-09-20/): Badminton
+- [2024-09-19](/workouts/2024-09-19/): Running, Cycling
+- [2024-09-18](/workouts/2024-09-18/): Badminton
+- [2024-09-17](/workouts/2024-09-17/): Badminton, Running, Badminton
+- [2024-09-16](/workouts/2024-09-16/): Rowing, Traditional Strength Training
+- [2024-09-15](/workouts/2024-09-15/): Badminton
+- [2024-09-14](/workouts/2024-09-14/): Mixed Cardio
+- [2024-09-13](/workouts/2024-09-13/): Rowing, Core Training
+- [2024-09-12](/workouts/2024-09-12/): Badminton
+- [2024-09-11](/workouts/2024-09-11/): Walking
+- [2024-09-10](/workouts/2024-09-10/): Badminton
+- [2024-09-09](/workouts/2024-09-09/): Mixed Cardio, Rowing
+- [2024-09-08](/workouts/2024-09-08/): Cycling
+- [2024-09-07](/workouts/2024-09-07/): Mixed Cardio
+- [2024-09-06](/workouts/2024-09-06/): Badminton
+- [2024-09-05](/workouts/2024-09-05/): Rowing, Mixed Cardio
+- [2024-09-04](/workouts/2024-09-04/): Mixed Cardio, Walking
+- [2024-09-03](/workouts/2024-09-03/): Squash, Badminton
+- [2024-09-02](/workouts/2024-09-02/): Walking, Running
+- [2024-09-01](/workouts/2024-09-01/): Cooldown, Mixed Cardio
+- [2024-08-31](/workouts/2024-08-31/): Cycling, Cooldown
+- [2024-08-30](/workouts/2024-08-30/): Cooldown
+- [2024-08-29](/workouts/2024-08-29/): Running
+- [2024-08-28](/workouts/2024-08-28/): Cooldown
+- [2024-08-27](/workouts/2024-08-27/): Badminton
+- [2024-08-26](/workouts/2024-08-26/): Swimming
+- [2024-08-25](/workouts/2024-08-25/): Walking, Swimming
+- [2024-08-24](/workouts/2024-08-24/): Walking, Walking
+- [2024-08-23](/workouts/2024-08-23/): Swimming, Underwater Diving, Swimming
+- [2024-08-22](/workouts/2024-08-22/): Walking, Walking, Underwater Diving, Underwater Diving, Swimming
+- [2024-08-21](/workouts/2024-08-21/): Swimming, Swimming, Underwater Diving, Underwater Diving
+- [2024-08-20](/workouts/2024-08-20/): Swimming, Walking
+- [2024-08-19](/workouts/2024-08-19/): Cycling
+- [2024-08-18](/workouts/2024-08-18/): Mixed Cardio, Cycling, Cycling
+- [2024-08-17](/workouts/2024-08-17/): Cycling, Cycling
+- [2024-08-16](/workouts/2024-08-16/): Mixed Cardio
+- [2024-08-15](/workouts/2024-08-15/): Swimming, Underwater Diving, Mixed Cardio, Swimming
+- [2024-08-14](/workouts/2024-08-14/): Mixed Cardio, Underwater Diving, Swimming
+- [2024-08-13](/workouts/2024-08-13/): Walking, Mixed Cardio, Swimming, Underwater Diving, Underwater Diving
+- [2024-08-12](/workouts/2024-08-12/): Mixed Cardio, Swimming, Underwater Diving
+- [2024-08-11](/workouts/2024-08-11/): Underwater Diving, Cooldown, Underwater Diving, Underwater Diving
+- [2024-08-10](/workouts/2024-08-10/): Underwater Diving, Mixed Cardio
+- [2024-08-09](/workouts/2024-08-09/): Running
+- [2024-08-08](/workouts/2024-08-08/): Cooldown
+- [2024-08-07](/workouts/2024-08-07/): Running
+- [2024-08-06](/workouts/2024-08-06/): Cooldown
+- [2024-08-05](/workouts/2024-08-05/): Cooldown
+- [2024-08-04](/workouts/2024-08-04/): Cooldown
+- [2024-08-03](/workouts/2024-08-03/): Cooldown, Cycling
+- [2024-08-02](/workouts/2024-08-02/): Rowing, Mixed Cardio, Elliptical, Cooldown
+- [2024-08-01](/workouts/2024-08-01/): Badminton
+- [2024-07-31](/workouts/2024-07-31/): Cooldown, Cooldown, Rowing, Mixed Cardio
+- [2024-07-30](/workouts/2024-07-30/): Badminton
+- [2024-07-29](/workouts/2024-07-29/): Cooldown
+- [2024-07-28](/workouts/2024-07-28/): Cycling
+- [2024-07-27](/workouts/2024-07-27/): Cooldown, Badminton
+- [2024-07-26](/workouts/2024-07-26/): Cooldown, Cooldown
+- [2024-07-25](/workouts/2024-07-25/): Badminton
+- [2024-07-24](/workouts/2024-07-24/): Core Training
+- [2024-07-23](/workouts/2024-07-23/): Badminton
+- [2024-07-22](/workouts/2024-07-22/): Cooldown
+- [2024-07-21](/workouts/2024-07-21/): Cycling
+- [2024-07-20](/workouts/2024-07-20/): Cycling
+- [2024-07-19](/workouts/2024-07-19/): Cooldown
+- [2024-07-18](/workouts/2024-07-18/): Cooldown
+- [2024-07-17](/workouts/2024-07-17/): Rowing, Cooldown
+- [2024-07-16](/workouts/2024-07-16/): Cooldown
+- [2024-07-15](/workouts/2024-07-15/): Cooldown, Rowing
+- [2024-07-14](/workouts/2024-07-14/): Badminton
+- [2024-07-13](/workouts/2024-07-13/): Cooldown
+- [2024-07-12](/workouts/2024-07-12/): Functional Strength Training
+- [2024-07-11](/workouts/2024-07-11/): Cycling
+- [2024-07-10](/workouts/2024-07-10/): Mixed Cardio, Rowing, Mixed Cardio
+- [2024-07-09](/workouts/2024-07-09/): Cooldown
+- [2024-07-08](/workouts/2024-07-08/): Rowing, Mixed Cardio
+- [2024-07-07](/workouts/2024-07-07/): Walking
+- [2024-07-06](/workouts/2024-07-06/): Walking, Walking
+- [2024-07-05](/workouts/2024-07-05/): Badminton
+- [2024-07-04](/workouts/2024-07-04/): Badminton
+- [2024-07-03](/workouts/2024-07-03/): Cooldown
+- [2024-07-02](/workouts/2024-07-02/): Badminton
+- [2024-07-01](/workouts/2024-07-01/): Badminton
+- [2024-06-30](/workouts/2024-06-30/): Badminton
+- [2024-06-29](/workouts/2024-06-29/): Cycling
+- [2024-06-28](/workouts/2024-06-28/): Badminton
+- [2024-06-27](/workouts/2024-06-27/): Badminton
+- [2024-06-26](/workouts/2024-06-26/): Cooldown
+- [2024-06-25](/workouts/2024-06-25/): Cycling
+- [2024-06-24](/workouts/2024-06-24/): Cooldown
+- [2024-06-23](/workouts/2024-06-23/): Cooldown
+- [2024-06-22](/workouts/2024-06-22/): Badminton, Badminton, Badminton, Badminton
+- [2024-06-21](/workouts/2024-06-21/): Elliptical, Rowing
+- [2024-06-20](/workouts/2024-06-20/): Badminton
+- [2024-06-19](/workouts/2024-06-19/): Elliptical
+- [2024-06-18](/workouts/2024-06-18/): Badminton
+- [2024-06-17](/workouts/2024-06-17/): Elliptical
+- [2024-06-16](/workouts/2024-06-16/): Cooldown
+- [2024-06-15](/workouts/2024-06-15/): Cycling
+- [2024-06-14](/workouts/2024-06-14/): Badminton
+- [2024-06-13](/workouts/2024-06-13/): Elliptical
+- [2024-06-12](/workouts/2024-06-12/): Core Training
+- [2024-06-11](/workouts/2024-06-11/): Elliptical
+- [2024-06-10](/workouts/2024-06-10/): Elliptical, Badminton
+- [2024-06-09](/workouts/2024-06-09/): Walking
+- [2024-06-08](/workouts/2024-06-08/): Walking, Walking
+- [2024-06-07](/workouts/2024-06-07/): Elliptical
+- [2024-06-06](/workouts/2024-06-06/): Badminton
+- [2024-06-05](/workouts/2024-06-05/): Cooldown, Cooldown
+- [2024-06-04](/workouts/2024-06-04/): Elliptical
+- [2024-06-03](/workouts/2024-06-03/): Badminton
+- [2024-06-02](/workouts/2024-06-02/): Badminton
+- [2024-06-01](/workouts/2024-06-01/): Cycling, Cooldown
+- [2024-05-31](/workouts/2024-05-31/): Badminton
+- [2024-05-30](/workouts/2024-05-30/): Elliptical
+- [2024-05-29](/workouts/2024-05-29/): Elliptical
+- [2024-05-28](/workouts/2024-05-28/): Elliptical
+- [2024-05-27](/workouts/2024-05-27/): Elliptical
+- [2024-05-26](/workouts/2024-05-26/): Walking
+- [2024-05-25](/workouts/2024-05-25/): Cooldown
+- [2024-05-24](/workouts/2024-05-24/): Elliptical
+- [2024-05-23](/workouts/2024-05-23/): Badminton
+- [2024-05-22](/workouts/2024-05-22/): Badminton
+- [2024-05-21](/workouts/2024-05-21/): Elliptical, Elliptical, Badminton
+- [2024-05-20](/workouts/2024-05-20/): Cooldown
+- [2024-05-19](/workouts/2024-05-19/): Badminton, Badminton, Badminton, Badminton
+- [2024-05-18](/workouts/2024-05-18/): Elliptical
+- [2024-05-17](/workouts/2024-05-17/): Badminton
+- [2024-05-16](/workouts/2024-05-16/): Elliptical
+- [2024-05-15](/workouts/2024-05-15/): Elliptical
+- [2024-05-14](/workouts/2024-05-14/): Elliptical
+- [2024-05-13](/workouts/2024-05-13/): Cycling
+- [2024-05-12](/workouts/2024-05-12/): Badminton
+- [2024-05-11](/workouts/2024-05-11/): Walking
+- [2024-05-10](/workouts/2024-05-10/): Badminton
+- [2024-05-09](/workouts/2024-05-09/): Walking, Walking
+- [2024-05-08](/workouts/2024-05-08/): Cycling
+- [2024-05-07](/workouts/2024-05-07/): Running
+- [2024-05-06](/workouts/2024-05-06/): Elliptical
+- [2024-05-05](/workouts/2024-05-05/): Badminton
+- [2024-05-04](/workouts/2024-05-04/): Walking, Elliptical
+- [2024-05-03](/workouts/2024-05-03/): Badminton
+- [2024-05-02](/workouts/2024-05-02/): Elliptical
+- [2024-05-01](/workouts/2024-05-01/): Cycling, Cycling, Elliptical
+- [2024-04-30](/workouts/2024-04-30/): Elliptical
+- [2024-04-29](/workouts/2024-04-29/): Elliptical
+- [2024-04-28](/workouts/2024-04-28/): Badminton
+- [2024-04-27](/workouts/2024-04-27/): Elliptical
+- [2024-04-26](/workouts/2024-04-26/): Elliptical
+- [2024-04-25](/workouts/2024-04-25/): Elliptical
+- [2024-04-24](/workouts/2024-04-24/): Elliptical
+- [2024-04-23](/workouts/2024-04-23/): Badminton
+- [2024-04-22](/workouts/2024-04-22/): Badminton
+- [2024-04-21](/workouts/2024-04-21/): Badminton
+- [2024-04-20](/workouts/2024-04-20/): Elliptical
+- [2024-04-19](/workouts/2024-04-19/): Cycling, Badminton
+- [2024-04-18](/workouts/2024-04-18/): Squash
+- [2024-04-17](/workouts/2024-04-17/): Elliptical
+- [2024-04-16](/workouts/2024-04-16/): Badminton
+- [2024-04-15](/workouts/2024-04-15/): Functional Strength Training
+- [2024-04-14](/workouts/2024-04-14/): Functional Strength Training
+- [2024-04-13](/workouts/2024-04-13/): Elliptical, Badminton
+- [2024-04-12](/workouts/2024-04-12/): Walking, Functional Strength Training, Elliptical
+- [2024-04-11](/workouts/2024-04-11/): Cycling
+- [2024-04-10](/workouts/2024-04-10/): Badminton
+- [2024-04-09](/workouts/2024-04-09/): Badminton
+- [2024-04-08](/workouts/2024-04-08/): Elliptical
+- [2024-04-07](/workouts/2024-04-07/): Badminton
+- [2024-04-06](/workouts/2024-04-06/): Cycling
+- [2024-04-05](/workouts/2024-04-05/): Badminton
+- [2024-04-04](/workouts/2024-04-04/): Elliptical
+- [2024-04-03](/workouts/2024-04-03/): Badminton
+- [2024-04-02](/workouts/2024-04-02/): Badminton
+- [2024-04-01](/workouts/2024-04-01/): Elliptical
+- [2024-03-31](/workouts/2024-03-31/): Walking
+- [2024-03-30](/workouts/2024-03-30/): Elliptical
+- [2024-03-29](/workouts/2024-03-29/): Elliptical
+- [2024-03-28](/workouts/2024-03-28/): Elliptical
+- [2024-03-27](/workouts/2024-03-27/): Elliptical
+- [2024-03-26](/workouts/2024-03-26/): Badminton
+- [2024-03-25](/workouts/2024-03-25/): Squash, Downhill Skiing
+- [2024-03-24](/workouts/2024-03-24/): Badminton, Badminton, Badminton, Badminton
+- [2024-03-23](/workouts/2024-03-23/): Elliptical, Walking
+- [2024-03-22](/workouts/2024-03-22/): Badminton
+- [2024-03-21](/workouts/2024-03-21/): Elliptical
+- [2024-03-20](/workouts/2024-03-20/): Walking, Elliptical
+- [2024-03-19](/workouts/2024-03-19/): Badminton
+- [2024-03-18](/workouts/2024-03-18/): Elliptical
+- [2024-03-17](/workouts/2024-03-17/): Badminton
+- [2024-03-16](/workouts/2024-03-16/): Elliptical
+- [2024-03-15](/workouts/2024-03-15/): Elliptical
+- [2024-03-14](/workouts/2024-03-14/): Badminton
+- [2024-03-13](/workouts/2024-03-13/): Elliptical
+- [2024-03-12](/workouts/2024-03-12/): Badminton
+- [2024-03-11](/workouts/2024-03-11/): Elliptical
+- [2024-03-10](/workouts/2024-03-10/): Badminton
+- [2024-03-09](/workouts/2024-03-09/): Badminton, Badminton, Badminton, Badminton
+- [2024-03-08](/workouts/2024-03-08/): Elliptical, Elliptical
+- [2024-03-07](/workouts/2024-03-07/): Elliptical
+- [2024-03-06](/workouts/2024-03-06/): Elliptical
+- [2024-03-05](/workouts/2024-03-05/): Badminton
+- [2024-03-04](/workouts/2024-03-04/): Elliptical
+- [2024-03-03](/workouts/2024-03-03/): Elliptical
+- [2024-03-02](/workouts/2024-03-02/): Elliptical
+- [2024-03-01](/workouts/2024-03-01/): Elliptical
+- [2024-02-29](/workouts/2024-02-29/): Walking
+- [2024-02-28](/workouts/2024-02-28/): Downhill Skiing, Elliptical, Downhill Skiing
+- [2024-02-27](/workouts/2024-02-27/): Downhill Skiing
+- [2024-02-26](/workouts/2024-02-26/): Downhill Skiing, Elliptical, Elliptical, Elliptical
+- [2024-02-25](/workouts/2024-02-25/): Walking, Walking
+- [2024-02-24](/workouts/2024-02-24/): Elliptical
+- [2024-02-23](/workouts/2024-02-23/): Badminton, Elliptical
+- [2024-02-22](/workouts/2024-02-22/): Elliptical
+- [2024-02-21](/workouts/2024-02-21/): Elliptical
+- [2024-02-20](/workouts/2024-02-20/): Badminton
+- [2024-02-19](/workouts/2024-02-19/): Elliptical
+- [2024-02-18](/workouts/2024-02-18/): Badminton
+- [2024-02-17](/workouts/2024-02-17/): Water Sports, Water Sports
+- [2024-02-16](/workouts/2024-02-16/): Badminton
+- [2024-02-15](/workouts/2024-02-15/): Badminton
+- [2024-02-14](/workouts/2024-02-14/): Elliptical
+- [2024-02-13](/workouts/2024-02-13/): Squash
+- [2024-02-12](/workouts/2024-02-12/): Elliptical
+- [2024-02-11](/workouts/2024-02-11/): Badminton, Badminton, Badminton, Badminton, Elliptical
+- [2024-02-10](/workouts/2024-02-10/): Elliptical, Elliptical
+- [2024-02-09](/workouts/2024-02-09/): Badminton, Badminton
+- [2024-02-08](/workouts/2024-02-08/): Elliptical
+- [2024-02-07](/workouts/2024-02-07/): Elliptical
+- [2024-02-06](/workouts/2024-02-06/): Badminton
+- [2024-02-05](/workouts/2024-02-05/): Squash
+- [2024-02-04](/workouts/2024-02-04/): Elliptical
+- [2024-02-03](/workouts/2024-02-03/): Badminton, Badminton, Badminton, Badminton
+- [2024-02-02](/workouts/2024-02-02/): Elliptical
+- [2024-02-01](/workouts/2024-02-01/): Badminton
+- [2024-01-31](/workouts/2024-01-31/): Elliptical
+- [2024-01-30](/workouts/2024-01-30/): Badminton
+- [2024-01-29](/workouts/2024-01-29/): Squash
+- [2024-01-28](/workouts/2024-01-28/): Badminton
+- [2024-01-27](/workouts/2024-01-27/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2024-01-26](/workouts/2024-01-26/): Badminton
+- [2024-01-25](/workouts/2024-01-25/): Elliptical
+- [2024-01-24](/workouts/2024-01-24/): Elliptical
+- [2024-01-23](/workouts/2024-01-23/): Elliptical
+- [2024-01-22](/workouts/2024-01-22/): Elliptical
+- [2024-01-21](/workouts/2024-01-21/): Badminton
+- [2024-01-20](/workouts/2024-01-20/): Elliptical
+- [2024-01-19](/workouts/2024-01-19/): Elliptical
+- [2024-01-18](/workouts/2024-01-18/): Badminton
+- [2024-01-17](/workouts/2024-01-17/): Elliptical
+- [2024-01-16](/workouts/2024-01-16/): Badminton
+- [2024-01-15](/workouts/2024-01-15/): Badminton
+- [2024-01-14](/workouts/2024-01-14/): Badminton
+- [2024-01-13](/workouts/2024-01-13/): Elliptical
+- [2024-01-12](/workouts/2024-01-12/): Walking, Badminton
+- [2024-01-11](/workouts/2024-01-11/): Mixed Cardio, Badminton
+- [2024-01-10](/workouts/2024-01-10/): Mixed Cardio, Functional Strength Training
+- [2024-01-09](/workouts/2024-01-09/): Elliptical, Badminton
+- [2024-01-08](/workouts/2024-01-08/): Squash
+- [2024-01-07](/workouts/2024-01-07/): Elliptical
+- [2024-01-06](/workouts/2024-01-06/): Elliptical
+- [2024-01-05](/workouts/2024-01-05/): Elliptical
+- [2024-01-04](/workouts/2024-01-04/): Badminton
+- [2024-01-03](/workouts/2024-01-03/): Elliptical
+- [2024-01-02](/workouts/2024-01-02/): Badminton, Badminton
+- [2024-01-01](/workouts/2024-01-01/): Elliptical
+- [2023-12-31](/workouts/2023-12-31/): Squash
+- [2023-12-30](/workouts/2023-12-30/): Cycling
+- [2023-12-29](/workouts/2023-12-29/): Badminton
+- [2023-12-28](/workouts/2023-12-28/): Elliptical
+- [2023-12-27](/workouts/2023-12-27/): Elliptical
+- [2023-12-26](/workouts/2023-12-26/): Badminton
+- [2023-12-25](/workouts/2023-12-25/): Elliptical
+- [2023-12-24](/workouts/2023-12-24/): Elliptical
+- [2023-12-23](/workouts/2023-12-23/): Elliptical
+- [2023-12-22](/workouts/2023-12-22/): Elliptical, Badminton
+- [2023-12-21](/workouts/2023-12-21/): Badminton, Badminton
+- [2023-12-20](/workouts/2023-12-20/): Elliptical
+- [2023-12-19](/workouts/2023-12-19/): Elliptical
+- [2023-12-18](/workouts/2023-12-18/): Elliptical
+- [2023-12-17](/workouts/2023-12-17/): Badminton, Badminton
+- [2023-12-16](/workouts/2023-12-16/): Cycling, Elliptical
+- [2023-12-15](/workouts/2023-12-15/): Badminton
+- [2023-12-14](/workouts/2023-12-14/): Squash
+- [2023-12-13](/workouts/2023-12-13/): Elliptical
+- [2023-12-12](/workouts/2023-12-12/): Badminton
+- [2023-12-11](/workouts/2023-12-11/): Badminton
+- [2023-12-10](/workouts/2023-12-10/): Badminton
+- [2023-12-09](/workouts/2023-12-09/): Elliptical
+- [2023-12-08](/workouts/2023-12-08/): Elliptical
+- [2023-12-07](/workouts/2023-12-07/): Badminton, Badminton
+- [2023-12-06](/workouts/2023-12-06/): Elliptical
+- [2023-12-05](/workouts/2023-12-05/): Badminton
+- [2023-12-04](/workouts/2023-12-04/): Squash, Badminton
+- [2023-12-03](/workouts/2023-12-03/): Badminton
+- [2023-12-02](/workouts/2023-12-02/): Badminton, Badminton, Badminton, Badminton
+- [2023-12-01](/workouts/2023-12-01/): Badminton
+- [2023-11-30](/workouts/2023-11-30/): Elliptical
+- [2023-11-29](/workouts/2023-11-29/): Elliptical
+- [2023-11-28](/workouts/2023-11-28/): Badminton
+- [2023-11-26](/workouts/2023-11-26/): Elliptical
+- [2023-11-25](/workouts/2023-11-25/): Elliptical
+- [2023-11-24](/workouts/2023-11-24/): Elliptical
+- [2023-11-23](/workouts/2023-11-23/): Badminton
+- [2023-11-22](/workouts/2023-11-22/): Cycling
+- [2023-11-21](/workouts/2023-11-21/): Badminton, Badminton, Badminton
+- [2023-11-20](/workouts/2023-11-20/): Badminton
+- [2023-11-19](/workouts/2023-11-19/): Badminton
+- [2023-11-18](/workouts/2023-11-18/): Badminton, Badminton, Badminton, Badminton
+- [2023-11-17](/workouts/2023-11-17/): Badminton, Badminton
+- [2023-11-16](/workouts/2023-11-16/): Elliptical
+- [2023-11-15](/workouts/2023-11-15/): Elliptical
+- [2023-11-14](/workouts/2023-11-14/): Elliptical
+- [2023-11-13](/workouts/2023-11-13/): Squash
+- [2023-11-12](/workouts/2023-11-12/): Cycling
+- [2023-11-11](/workouts/2023-11-11/): Elliptical
+- [2023-11-10](/workouts/2023-11-10/): Walking, Badminton, Badminton
+- [2023-11-09](/workouts/2023-11-09/): Elliptical, Walking
+- [2023-11-08](/workouts/2023-11-08/): Elliptical
+- [2023-11-07](/workouts/2023-11-07/): Walking, Elliptical, Walking
+- [2023-11-06](/workouts/2023-11-06/): Elliptical, Elliptical
+- [2023-11-05](/workouts/2023-11-05/): Badminton, Badminton, Badminton, Badminton
+- [2023-11-04](/workouts/2023-11-04/): Elliptical
+- [2023-11-03](/workouts/2023-11-03/): Badminton
+- [2023-11-02](/workouts/2023-11-02/): Elliptical
+- [2023-11-01](/workouts/2023-11-01/): Elliptical
+- [2023-10-31](/workouts/2023-10-31/): Elliptical
+- [2023-10-30](/workouts/2023-10-30/): Cycling
+- [2023-10-29](/workouts/2023-10-29/): Badminton, Badminton
+- [2023-10-28](/workouts/2023-10-28/): Elliptical
+- [2023-10-27](/workouts/2023-10-27/): Elliptical
+- [2023-10-26](/workouts/2023-10-26/): Badminton
+- [2023-10-25](/workouts/2023-10-25/): Elliptical
+- [2023-10-24](/workouts/2023-10-24/): Badminton
+- [2023-10-23](/workouts/2023-10-23/): Badminton
+- [2023-10-22](/workouts/2023-10-22/): Walking
+- [2023-10-21](/workouts/2023-10-21/): Elliptical, Elliptical
+- [2023-10-20](/workouts/2023-10-20/): Badminton
+- [2023-10-19](/workouts/2023-10-19/): Elliptical
+- [2023-10-18](/workouts/2023-10-18/): Cycling
+- [2023-10-17](/workouts/2023-10-17/): Badminton
+- [2023-10-16](/workouts/2023-10-16/): Elliptical
+- [2023-10-15](/workouts/2023-10-15/): Cycling, Cycling, Elliptical, Elliptical
+- [2023-10-14](/workouts/2023-10-14/): Elliptical
+- [2023-10-13](/workouts/2023-10-13/): Elliptical
+- [2023-10-12](/workouts/2023-10-12/): Elliptical
+- [2023-10-11](/workouts/2023-10-11/): Cycling
+- [2023-10-10](/workouts/2023-10-10/): Badminton
+- [2023-10-09](/workouts/2023-10-09/): Badminton
+- [2023-10-08](/workouts/2023-10-08/): Badminton, Badminton, Badminton, Badminton
+- [2023-10-07](/workouts/2023-10-07/): Cycling
+- [2023-10-06](/workouts/2023-10-06/): Badminton
+- [2023-10-05](/workouts/2023-10-05/): Elliptical
+- [2023-10-04](/workouts/2023-10-04/): Cycling
+- [2023-10-03](/workouts/2023-10-03/): Elliptical
+- [2023-10-02](/workouts/2023-10-02/): Elliptical
+- [2023-10-01](/workouts/2023-10-01/): Badminton, Badminton, Badminton, Badminton
+- [2023-09-30](/workouts/2023-09-30/): Elliptical
+- [2023-09-29](/workouts/2023-09-29/): Squash
+- [2023-09-28](/workouts/2023-09-28/): Badminton
+- [2023-09-27](/workouts/2023-09-27/): Squash
+- [2023-09-26](/workouts/2023-09-26/): Badminton
+- [2023-09-25](/workouts/2023-09-25/): Cycling
+- [2023-09-24](/workouts/2023-09-24/): Badminton
+- [2023-09-23](/workouts/2023-09-23/): Elliptical
+- [2023-09-22](/workouts/2023-09-22/): Badminton
+- [2023-09-21](/workouts/2023-09-21/): Elliptical
+- [2023-09-20](/workouts/2023-09-20/): Cycling
+- [2023-09-19](/workouts/2023-09-19/): Elliptical
+- [2023-09-18](/workouts/2023-09-18/): Squash
+- [2023-09-17](/workouts/2023-09-17/): Badminton
+- [2023-09-16](/workouts/2023-09-16/): Elliptical
+- [2023-09-15](/workouts/2023-09-15/): Elliptical
+- [2023-09-14](/workouts/2023-09-14/): Badminton
+- [2023-09-13](/workouts/2023-09-13/): Cycling
+- [2023-09-12](/workouts/2023-09-12/): Badminton
+- [2023-09-11](/workouts/2023-09-11/): Badminton, Badminton
+- [2023-09-10](/workouts/2023-09-10/): Badminton
+- [2023-09-09](/workouts/2023-09-09/): Cycling
+- [2023-09-08](/workouts/2023-09-08/): Badminton, Walking
+- [2023-09-07](/workouts/2023-09-07/): Squash
+- [2023-09-06](/workouts/2023-09-06/): Elliptical
+- [2023-09-05](/workouts/2023-09-05/): Badminton
+- [2023-09-04](/workouts/2023-09-04/): Elliptical
+- [2023-09-03](/workouts/2023-09-03/): Walking
+- [2023-09-02](/workouts/2023-09-02/): Walking
+- [2023-09-01](/workouts/2023-09-01/): Elliptical
+- [2023-08-31](/workouts/2023-08-31/): Badminton
+- [2023-08-30](/workouts/2023-08-30/): Badminton
+- [2023-08-29](/workouts/2023-08-29/): Tennis
+- [2023-08-28](/workouts/2023-08-28/): Walking
+- [2023-08-27](/workouts/2023-08-27/): Swimming, Badminton
+- [2023-08-26](/workouts/2023-08-26/): Walking
+- [2023-08-25](/workouts/2023-08-25/): Swimming, Swimming
+- [2023-08-24](/workouts/2023-08-24/): Swimming, Swimming
+- [2023-08-23](/workouts/2023-08-23/): Elliptical
+- [2023-08-22](/workouts/2023-08-22/): Badminton
+- [2023-08-21](/workouts/2023-08-21/): Badminton
+- [2023-08-20](/workouts/2023-08-20/): Cycling, Elliptical
+- [2023-08-19](/workouts/2023-08-19/): Cycling
+- [2023-08-18](/workouts/2023-08-18/): Elliptical
+- [2023-08-17](/workouts/2023-08-17/): Elliptical
+- [2023-08-15](/workouts/2023-08-15/): Cycling
+- [2023-08-14](/workouts/2023-08-14/): Elliptical
+- [2023-08-13](/workouts/2023-08-13/): Walking
+- [2023-08-09](/workouts/2023-08-09/): Walking
+- [2023-08-08](/workouts/2023-08-08/): Water Sports
+- [2023-08-05](/workouts/2023-08-05/): Elliptical
+- [2023-08-04](/workouts/2023-08-04/): Elliptical
+- [2023-08-03](/workouts/2023-08-03/): Badminton
+- [2023-08-02](/workouts/2023-08-02/): Elliptical
+- [2023-08-01](/workouts/2023-08-01/): Badminton
+- [2023-07-31](/workouts/2023-07-31/): Badminton
+- [2023-07-30](/workouts/2023-07-30/): Cycling
+- [2023-07-29](/workouts/2023-07-29/): Elliptical
+- [2023-07-28](/workouts/2023-07-28/): Cycling
+- [2023-07-27](/workouts/2023-07-27/): Badminton
+- [2023-07-25](/workouts/2023-07-25/): Badminton
+- [2023-07-24](/workouts/2023-07-24/): Badminton
+- [2023-07-23](/workouts/2023-07-23/): Cycling
+- [2023-07-22](/workouts/2023-07-22/): Elliptical
+- [2023-07-21](/workouts/2023-07-21/): Elliptical
+- [2023-07-20](/workouts/2023-07-20/): Elliptical
+- [2023-07-19](/workouts/2023-07-19/): Elliptical
+- [2023-07-18](/workouts/2023-07-18/): Elliptical
+- [2023-07-17](/workouts/2023-07-17/): Elliptical
+- [2023-07-16](/workouts/2023-07-16/): Badminton
+- [2023-07-15](/workouts/2023-07-15/): Elliptical
+- [2023-07-14](/workouts/2023-07-14/): Badminton
+- [2023-07-13](/workouts/2023-07-13/): Elliptical
+- [2023-07-12](/workouts/2023-07-12/): Elliptical
+- [2023-07-11](/workouts/2023-07-11/): Elliptical
+- [2023-07-10](/workouts/2023-07-10/): Squash
+- [2023-07-09](/workouts/2023-07-09/): Walking
+- [2023-07-08](/workouts/2023-07-08/): Elliptical
+- [2023-07-07](/workouts/2023-07-07/): Elliptical
+- [2023-07-06](/workouts/2023-07-06/): Badminton
+- [2023-07-05](/workouts/2023-07-05/): Elliptical
+- [2023-07-04](/workouts/2023-07-04/): Badminton
+- [2023-07-03](/workouts/2023-07-03/): Squash, Badminton
+- [2023-07-02](/workouts/2023-07-02/): Water Sports
+- [2023-07-01](/workouts/2023-07-01/): Badminton, Badminton, Badminton, Badminton
+- [2023-06-30](/workouts/2023-06-30/): Elliptical
+- [2023-06-29](/workouts/2023-06-29/): Cycling
+- [2023-06-28](/workouts/2023-06-28/): Elliptical
+- [2023-06-27](/workouts/2023-06-27/): Elliptical
+- [2023-06-26](/workouts/2023-06-26/): Elliptical
+- [2023-06-25](/workouts/2023-06-25/): Cycling, Walking
+- [2023-06-24](/workouts/2023-06-24/): Elliptical
+- [2023-06-23](/workouts/2023-06-23/): Water Sports
+- [2023-06-22](/workouts/2023-06-22/): Badminton
+- [2023-06-21](/workouts/2023-06-21/): Elliptical
+- [2023-06-20](/workouts/2023-06-20/): Badminton
+- [2023-06-19](/workouts/2023-06-19/): Badminton
+- [2023-06-18](/workouts/2023-06-18/): Badminton
+- [2023-06-17](/workouts/2023-06-17/): Cycling
+- [2023-06-16](/workouts/2023-06-16/): Badminton
+- [2023-06-15](/workouts/2023-06-15/): Elliptical
+- [2023-06-14](/workouts/2023-06-14/): Cycling
+- [2023-06-13](/workouts/2023-06-13/): Cycling, Elliptical
+- [2023-06-12](/workouts/2023-06-12/): Squash
+- [2023-06-11](/workouts/2023-06-11/): Walking
+- [2023-06-10](/workouts/2023-06-10/): Elliptical
+- [2023-06-09](/workouts/2023-06-09/): Elliptical
+- [2023-06-08](/workouts/2023-06-08/): Badminton
+- [2023-06-07](/workouts/2023-06-07/): Cycling, Cycling
+- [2023-06-06](/workouts/2023-06-06/): Cycling, Badminton
+- [2023-06-05](/workouts/2023-06-05/): Badminton
+- [2023-06-04](/workouts/2023-06-04/): Badminton, Badminton, Badminton
+- [2023-06-03](/workouts/2023-06-03/): Badminton, Badminton, Badminton, Badminton
+- [2023-06-02](/workouts/2023-06-02/): Badminton
+- [2023-06-01](/workouts/2023-06-01/): Elliptical
+- [2023-05-31](/workouts/2023-05-31/): Badminton
+- [2023-05-30](/workouts/2023-05-30/): Elliptical
+- [2023-05-28](/workouts/2023-05-28/): Elliptical
+- [2023-05-27](/workouts/2023-05-27/): Elliptical
+- [2023-05-26](/workouts/2023-05-26/): Squash
+- [2023-05-25](/workouts/2023-05-25/): Badminton
+- [2023-05-24](/workouts/2023-05-24/): Elliptical
+- [2023-05-23](/workouts/2023-05-23/): Badminton
+- [2023-05-22](/workouts/2023-05-22/): Badminton
+- [2023-05-21](/workouts/2023-05-21/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-05-20](/workouts/2023-05-20/): Badminton, Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-05-19](/workouts/2023-05-19/): Badminton
+- [2023-05-18](/workouts/2023-05-18/): Elliptical
+- [2023-05-17](/workouts/2023-05-17/): Elliptical
+- [2023-05-16](/workouts/2023-05-16/): Badminton
+- [2023-05-15](/workouts/2023-05-15/): Elliptical
+- [2023-05-14](/workouts/2023-05-14/): Cycling
+- [2023-05-13](/workouts/2023-05-13/): Elliptical
+- [2023-05-12](/workouts/2023-05-12/): Elliptical
+- [2023-05-11](/workouts/2023-05-11/): Badminton
+- [2023-05-10](/workouts/2023-05-10/): Badminton
+- [2023-05-09](/workouts/2023-05-09/): Badminton
+- [2023-05-08](/workouts/2023-05-08/): Badminton
+- [2023-05-07](/workouts/2023-05-07/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-05-06](/workouts/2023-05-06/): Badminton, Badminton, Badminton
+- [2023-05-05](/workouts/2023-05-05/): Badminton, Badminton, Badminton, Badminton
+- [2023-05-04](/workouts/2023-05-04/): Elliptical
+- [2023-05-03](/workouts/2023-05-03/): Elliptical
+- [2023-05-02](/workouts/2023-05-02/): Elliptical
+- [2023-05-01](/workouts/2023-05-01/): Elliptical
+- [2023-04-30](/workouts/2023-04-30/): Badminton, Badminton
+- [2023-04-29](/workouts/2023-04-29/): Elliptical
+- [2023-04-28](/workouts/2023-04-28/): Elliptical
+- [2023-04-27](/workouts/2023-04-27/): Badminton
+- [2023-04-26](/workouts/2023-04-26/): Badminton
+- [2023-04-25](/workouts/2023-04-25/): Badminton
+- [2023-04-24](/workouts/2023-04-24/): Badminton
+- [2023-04-23](/workouts/2023-04-23/): Badminton
+- [2023-04-22](/workouts/2023-04-22/): Elliptical
+- [2023-04-21](/workouts/2023-04-21/): Badminton
+- [2023-04-20](/workouts/2023-04-20/): Elliptical
+- [2023-04-19](/workouts/2023-04-19/): Elliptical
+- [2023-04-18](/workouts/2023-04-18/): Elliptical
+- [2023-04-17](/workouts/2023-04-17/): Squash
+- [2023-04-16](/workouts/2023-04-16/): Badminton, Badminton, Badminton, Badminton
+- [2023-04-15](/workouts/2023-04-15/): Elliptical, Elliptical
+- [2023-04-14](/workouts/2023-04-14/): Elliptical
+- [2023-04-13](/workouts/2023-04-13/): Badminton
+- [2023-04-12](/workouts/2023-04-12/): Elliptical
+- [2023-04-11](/workouts/2023-04-11/): Badminton
+- [2023-04-10](/workouts/2023-04-10/): Badminton, Badminton
+- [2023-04-09](/workouts/2023-04-09/): Badminton, Badminton
+- [2023-04-08](/workouts/2023-04-08/): Elliptical
+- [2023-04-07](/workouts/2023-04-07/): Walking
+- [2023-04-06](/workouts/2023-04-06/): Elliptical
+- [2023-04-05](/workouts/2023-04-05/): Elliptical
+- [2023-04-04](/workouts/2023-04-04/): Badminton, Badminton
+- [2023-04-03](/workouts/2023-04-03/): Squash, Badminton
+- [2023-04-02](/workouts/2023-04-02/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-04-01](/workouts/2023-04-01/): Elliptical
+- [2023-03-31](/workouts/2023-03-31/): Squash
+- [2023-03-30](/workouts/2023-03-30/): Badminton
+- [2023-03-29](/workouts/2023-03-29/): Elliptical
+- [2023-03-28](/workouts/2023-03-28/): Badminton
+- [2023-03-27](/workouts/2023-03-27/): Badminton
+- [2023-03-26](/workouts/2023-03-26/): Badminton, Badminton
+- [2023-03-25](/workouts/2023-03-25/): Elliptical
+- [2023-03-24](/workouts/2023-03-24/): Badminton, Badminton
+- [2023-03-23](/workouts/2023-03-23/): Elliptical
+- [2023-03-22](/workouts/2023-03-22/): Elliptical, Elliptical
+- [2023-03-21](/workouts/2023-03-21/): Squash
+- [2023-03-20](/workouts/2023-03-20/): Elliptical
+- [2023-03-19](/workouts/2023-03-19/): Walking
+- [2023-03-18](/workouts/2023-03-18/): Badminton, Badminton
+- [2023-03-17](/workouts/2023-03-17/): Elliptical
+- [2023-03-16](/workouts/2023-03-16/): Cycling, Badminton
+- [2023-03-15](/workouts/2023-03-15/): Elliptical
+- [2023-03-14](/workouts/2023-03-14/): Badminton, Badminton
+- [2023-03-13](/workouts/2023-03-13/): Badminton
+- [2023-03-12](/workouts/2023-03-12/): Badminton, Badminton
+- [2023-03-11](/workouts/2023-03-11/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-03-10](/workouts/2023-03-10/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-03-09](/workouts/2023-03-09/): Elliptical
+- [2023-03-08](/workouts/2023-03-08/): Elliptical
+- [2023-03-07](/workouts/2023-03-07/): Elliptical
+- [2023-03-06](/workouts/2023-03-06/): Elliptical
+- [2023-03-05](/workouts/2023-03-05/): Badminton, Badminton
+- [2023-03-04](/workouts/2023-03-04/): Water Sports
+- [2023-03-03](/workouts/2023-03-03/): Badminton, Badminton
+- [2023-03-02](/workouts/2023-03-02/): Badminton
+- [2023-03-01](/workouts/2023-03-01/): Walking
+- [2023-02-28](/workouts/2023-02-28/): Badminton
+- [2023-02-27](/workouts/2023-02-27/): Squash, Badminton
+- [2023-02-26](/workouts/2023-02-26/): Badminton
+- [2023-02-25](/workouts/2023-02-25/): Elliptical
+- [2023-02-24](/workouts/2023-02-24/): Badminton
+- [2023-02-23](/workouts/2023-02-23/): Elliptical
+- [2023-02-22](/workouts/2023-02-22/): Elliptical
+- [2023-02-21](/workouts/2023-02-21/): Badminton
+- [2023-02-20](/workouts/2023-02-20/): Elliptical
+- [2023-02-19](/workouts/2023-02-19/): Elliptical
+- [2023-02-18](/workouts/2023-02-18/): Badminton, Badminton
+- [2023-02-17](/workouts/2023-02-17/): Elliptical
+- [2023-02-16](/workouts/2023-02-16/): Badminton
+- [2023-02-15](/workouts/2023-02-15/): Badminton
+- [2023-02-14](/workouts/2023-02-14/): Elliptical
+- [2023-02-13](/workouts/2023-02-13/): Badminton
+- [2023-02-12](/workouts/2023-02-12/): Elliptical
+- [2023-02-11](/workouts/2023-02-11/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-02-10](/workouts/2023-02-10/): Badminton
+- [2023-02-09](/workouts/2023-02-09/): Elliptical
+- [2023-02-08](/workouts/2023-02-08/): Elliptical
+- [2023-02-07](/workouts/2023-02-07/): Elliptical
+- [2023-02-06](/workouts/2023-02-06/): Elliptical
+- [2023-02-05](/workouts/2023-02-05/): Elliptical
+- [2023-02-04](/workouts/2023-02-04/): Elliptical
+- [2023-02-03](/workouts/2023-02-03/): Elliptical
+- [2023-02-02](/workouts/2023-02-02/): Badminton
+- [2023-02-01](/workouts/2023-02-01/): Elliptical
+- [2023-01-31](/workouts/2023-01-31/): Badminton
+- [2023-01-30](/workouts/2023-01-30/): Badminton
+- [2023-01-29](/workouts/2023-01-29/): Badminton, Badminton, Badminton, Badminton
+- [2023-01-28](/workouts/2023-01-28/): Badminton, Badminton
+- [2023-01-27](/workouts/2023-01-27/): Walking, Walking, Badminton
+- [2023-01-26](/workouts/2023-01-26/): Squash
+- [2023-01-25](/workouts/2023-01-25/): Badminton
+- [2023-01-24](/workouts/2023-01-24/): Elliptical
+- [2023-01-23](/workouts/2023-01-23/): Elliptical
+- [2023-01-22](/workouts/2023-01-22/): Badminton
+- [2023-01-21](/workouts/2023-01-21/): Elliptical
+- [2023-01-20](/workouts/2023-01-20/): Elliptical
+- [2023-01-19](/workouts/2023-01-19/): Badminton, Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-01-18](/workouts/2023-01-18/): Elliptical
+- [2023-01-17](/workouts/2023-01-17/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-01-16](/workouts/2023-01-16/): Elliptical
+- [2023-01-15](/workouts/2023-01-15/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2023-01-14](/workouts/2023-01-14/): Elliptical
+- [2023-01-13](/workouts/2023-01-13/): Badminton
+- [2023-01-12](/workouts/2023-01-12/): Badminton
+- [2023-01-11](/workouts/2023-01-11/): Elliptical
+- [2023-01-10](/workouts/2023-01-10/): Elliptical
+- [2023-01-09](/workouts/2023-01-09/): Elliptical
+- [2023-01-08](/workouts/2023-01-08/): Badminton
+- [2023-01-07](/workouts/2023-01-07/): Elliptical
+- [2023-01-06](/workouts/2023-01-06/): Elliptical
+- [2023-01-05](/workouts/2023-01-05/): Badminton
+- [2023-01-04](/workouts/2023-01-04/): Elliptical
+- [2023-01-03](/workouts/2023-01-03/): Badminton
+- [2023-01-02](/workouts/2023-01-02/): Squash
+- [2023-01-01](/workouts/2023-01-01/): Elliptical
+- [2022-12-31](/workouts/2022-12-31/): Cycling, Elliptical
+- [2022-12-30](/workouts/2022-12-30/): Elliptical
+- [2022-12-29](/workouts/2022-12-29/): Walking, Elliptical
+- [2022-12-28](/workouts/2022-12-28/): Elliptical
+- [2022-12-27](/workouts/2022-12-27/): Elliptical
+- [2022-12-26](/workouts/2022-12-26/): Elliptical
+- [2022-12-25](/workouts/2022-12-25/): Walking, Elliptical
+- [2022-12-24](/workouts/2022-12-24/): Elliptical
+- [2022-12-23](/workouts/2022-12-23/): Elliptical
+- [2022-12-22](/workouts/2022-12-22/): Badminton
+- [2022-12-21](/workouts/2022-12-21/): Elliptical
+- [2022-12-20](/workouts/2022-12-20/): Badminton
+- [2022-12-19](/workouts/2022-12-19/): Elliptical
+- [2022-12-18](/workouts/2022-12-18/): Badminton
+- [2022-12-17](/workouts/2022-12-17/): Elliptical
+- [2022-12-16](/workouts/2022-12-16/): Badminton
+- [2022-12-15](/workouts/2022-12-15/): Elliptical
+- [2022-12-14](/workouts/2022-12-14/): Elliptical
+- [2022-12-13](/workouts/2022-12-13/): Walking, Elliptical
+- [2022-12-12](/workouts/2022-12-12/): Squash
+- [2022-12-11](/workouts/2022-12-11/): Elliptical
+- [2022-12-10](/workouts/2022-12-10/): Elliptical
+- [2022-12-09](/workouts/2022-12-09/): Walking
+- [2022-12-08](/workouts/2022-12-08/): Badminton
+- [2022-12-07](/workouts/2022-12-07/): Elliptical
+- [2022-12-06](/workouts/2022-12-06/): Badminton
+- [2022-12-05](/workouts/2022-12-05/): Badminton
+- [2022-12-04](/workouts/2022-12-04/): Elliptical
+- [2022-12-03](/workouts/2022-12-03/): Elliptical
+- [2022-12-02](/workouts/2022-12-02/): Badminton
+- [2022-12-01](/workouts/2022-12-01/): Badminton
+- [2022-11-30](/workouts/2022-11-30/): Elliptical
+- [2022-11-29](/workouts/2022-11-29/): Elliptical
+- [2022-11-28](/workouts/2022-11-28/): Elliptical
+- [2022-11-27](/workouts/2022-11-27/): Badminton, Badminton
+- [2022-11-26](/workouts/2022-11-26/): Elliptical
+- [2022-11-25](/workouts/2022-11-25/): Elliptical
+- [2022-11-24](/workouts/2022-11-24/): Badminton
+- [2022-11-23](/workouts/2022-11-23/): Cycling, Rowing
+- [2022-11-22](/workouts/2022-11-22/): Badminton
+- [2022-11-21](/workouts/2022-11-21/): Elliptical
+- [2022-11-20](/workouts/2022-11-20/): Badminton, Elliptical
+- [2022-11-19](/workouts/2022-11-19/): Badminton, Badminton, Badminton
+- [2022-11-18](/workouts/2022-11-18/): Badminton
+- [2022-11-17](/workouts/2022-11-17/): Elliptical
+- [2022-11-16](/workouts/2022-11-16/): Elliptical
+- [2022-11-15](/workouts/2022-11-15/): Elliptical
+- [2022-11-14](/workouts/2022-11-14/): Elliptical
+- [2022-11-13](/workouts/2022-11-13/): Elliptical
+- [2022-11-12](/workouts/2022-11-12/): Elliptical
+- [2022-11-11](/workouts/2022-11-11/): Elliptical
+- [2022-11-10](/workouts/2022-11-10/): Elliptical
+- [2022-11-09](/workouts/2022-11-09/): Elliptical
+- [2022-11-08](/workouts/2022-11-08/): Badminton
+- [2022-11-07](/workouts/2022-11-07/): Elliptical
+- [2022-11-06](/workouts/2022-11-06/): Badminton
+- [2022-11-05](/workouts/2022-11-05/): Badminton, Badminton, Badminton
+- [2022-11-04](/workouts/2022-11-04/): Badminton
+- [2022-11-03](/workouts/2022-11-03/): Elliptical
+- [2022-11-02](/workouts/2022-11-02/): Badminton
+- [2022-11-01](/workouts/2022-11-01/): Cycling
+- [2022-10-31](/workouts/2022-10-31/): Elliptical
+- [2022-10-30](/workouts/2022-10-30/): Badminton
+- [2022-10-29](/workouts/2022-10-29/): Elliptical
+- [2022-10-28](/workouts/2022-10-28/): Cycling
+- [2022-10-27](/workouts/2022-10-27/): Badminton
+- [2022-10-26](/workouts/2022-10-26/): Elliptical
+- [2022-10-25](/workouts/2022-10-25/): Badminton
+- [2022-10-24](/workouts/2022-10-24/): Elliptical
+- [2022-10-23](/workouts/2022-10-23/): Badminton, Cycling, Cycling
+- [2022-10-22](/workouts/2022-10-22/): Elliptical
+- [2022-10-21](/workouts/2022-10-21/): Badminton
+- [2022-10-20](/workouts/2022-10-20/): Badminton
+- [2022-10-19](/workouts/2022-10-19/): Elliptical
+- [2022-10-18](/workouts/2022-10-18/): Squash
+- [2022-10-17](/workouts/2022-10-17/): Elliptical
+- [2022-10-16](/workouts/2022-10-16/): Badminton
+- [2022-10-15](/workouts/2022-10-15/): Elliptical
+- [2022-10-14](/workouts/2022-10-14/): Elliptical
+- [2022-10-13](/workouts/2022-10-13/): Badminton
+- [2022-10-12](/workouts/2022-10-12/): Elliptical
+- [2022-10-11](/workouts/2022-10-11/): Badminton
+- [2022-10-10](/workouts/2022-10-10/): Cycling
+- [2022-10-09](/workouts/2022-10-09/): Badminton
+- [2022-10-08](/workouts/2022-10-08/): Elliptical, Elliptical
+- [2022-10-07](/workouts/2022-10-07/): Badminton
+- [2022-10-06](/workouts/2022-10-06/): Badminton
+- [2022-10-05](/workouts/2022-10-05/): Elliptical
+- [2022-10-04](/workouts/2022-10-04/): Elliptical
+- [2022-10-03](/workouts/2022-10-03/): Elliptical
+- [2022-10-02](/workouts/2022-10-02/): Badminton
+- [2022-10-01](/workouts/2022-10-01/): Elliptical
+- [2022-09-30](/workouts/2022-09-30/): Elliptical
+- [2022-09-29](/workouts/2022-09-29/): Badminton
+- [2022-09-28](/workouts/2022-09-28/): Elliptical
+- [2022-09-27](/workouts/2022-09-27/): Badminton
+- [2022-09-26](/workouts/2022-09-26/): Elliptical
+- [2022-09-25](/workouts/2022-09-25/): Badminton, Badminton, Badminton, Badminton
+- [2022-09-24](/workouts/2022-09-24/): Elliptical
+- [2022-09-23](/workouts/2022-09-23/): Badminton
+- [2022-09-22](/workouts/2022-09-22/): Elliptical
+- [2022-09-21](/workouts/2022-09-21/): Badminton
+- [2022-09-20](/workouts/2022-09-20/): Elliptical
+- [2022-09-19](/workouts/2022-09-19/): Elliptical
+- [2022-09-18](/workouts/2022-09-18/): Badminton
+- [2022-09-17](/workouts/2022-09-17/): Elliptical
+- [2022-09-16](/workouts/2022-09-16/): Cycling
+- [2022-09-15](/workouts/2022-09-15/): Badminton
+- [2022-09-14](/workouts/2022-09-14/): Elliptical
+- [2022-09-13](/workouts/2022-09-13/): Cycling, Badminton
+- [2022-09-12](/workouts/2022-09-12/): Elliptical
+- [2022-09-11](/workouts/2022-09-11/): Badminton, Badminton
+- [2022-09-10](/workouts/2022-09-10/): Elliptical
+- [2022-09-09](/workouts/2022-09-09/): Badminton
+- [2022-09-08](/workouts/2022-09-08/): Elliptical
+- [2022-09-07](/workouts/2022-09-07/): Elliptical
+- [2022-09-06](/workouts/2022-09-06/): Elliptical
+- [2022-09-05](/workouts/2022-09-05/): Elliptical
+- [2022-09-04](/workouts/2022-09-04/): Elliptical
+- [2022-09-03](/workouts/2022-09-03/): Elliptical
+- [2022-09-02](/workouts/2022-09-02/): Elliptical
+- [2022-09-01](/workouts/2022-09-01/): Badminton
+- [2022-08-31](/workouts/2022-08-31/): Badminton
+- [2022-08-30](/workouts/2022-08-30/): Badminton
+- [2022-08-29](/workouts/2022-08-29/): Cycling, Cycling, Cycling, Cycling
+- [2022-08-28](/workouts/2022-08-28/): Elliptical
+- [2022-08-26](/workouts/2022-08-26/): Elliptical
+- [2022-08-25](/workouts/2022-08-25/): Elliptical
+- [2022-08-24](/workouts/2022-08-24/): Elliptical
+- [2022-08-23](/workouts/2022-08-23/): Elliptical, Elliptical
+- [2022-08-22](/workouts/2022-08-22/): Elliptical
+- [2022-08-21](/workouts/2022-08-21/): Swimming
+- [2022-08-20](/workouts/2022-08-20/): Walking, Walking
+- [2022-08-19](/workouts/2022-08-19/): Walking, Walking
+- [2022-08-18](/workouts/2022-08-18/): Walking
+- [2022-08-14](/workouts/2022-08-14/): Cycling
+- [2022-08-13](/workouts/2022-08-13/): Elliptical
+- [2022-08-12](/workouts/2022-08-12/): Cycling, Elliptical
+- [2022-08-10](/workouts/2022-08-10/): Walking
+- [2022-08-09](/workouts/2022-08-09/): Walking, Walking
+- [2022-08-08](/workouts/2022-08-08/): Walking, Walking
+- [2022-08-07](/workouts/2022-08-07/): Walking, Walking
+- [2022-08-06](/workouts/2022-08-06/): Swimming
+- [2022-08-05](/workouts/2022-08-05/): Walking, Walking
+- [2022-08-04](/workouts/2022-08-04/): Walking
+- [2022-08-03](/workouts/2022-08-03/): Elliptical
+- [2022-08-02](/workouts/2022-08-02/): Elliptical
+- [2022-08-01](/workouts/2022-08-01/): Elliptical
+- [2022-07-31](/workouts/2022-07-31/): Cycling
+- [2022-07-30](/workouts/2022-07-30/): Elliptical
+- [2022-07-29](/workouts/2022-07-29/): Cycling
+- [2022-07-27](/workouts/2022-07-27/): Cycling
+- [2022-07-26](/workouts/2022-07-26/): Elliptical
+- [2022-07-25](/workouts/2022-07-25/): Elliptical
+- [2022-07-24](/workouts/2022-07-24/): Walking
+- [2022-07-23](/workouts/2022-07-23/): Elliptical
+- [2022-07-22](/workouts/2022-07-22/): Walking
+- [2022-07-21](/workouts/2022-07-21/): Elliptical
+- [2022-07-20](/workouts/2022-07-20/): Cycling
+- [2022-07-19](/workouts/2022-07-19/): Elliptical
+- [2022-07-18](/workouts/2022-07-18/): Elliptical
+- [2022-07-17](/workouts/2022-07-17/): Cycling
+- [2022-07-16](/workouts/2022-07-16/): Elliptical
+- [2022-07-15](/workouts/2022-07-15/): Swimming, Swimming
+- [2022-07-13](/workouts/2022-07-13/): Walking, Walking, Walking
+- [2022-07-12](/workouts/2022-07-12/): Swimming
+- [2022-07-11](/workouts/2022-07-11/): Swimming, Swimming, Swimming, Swimming
+- [2022-07-10](/workouts/2022-07-10/): Swimming
+- [2022-07-09](/workouts/2022-07-09/): Walking
+- [2022-07-08](/workouts/2022-07-08/): Badminton, Badminton
+- [2022-07-07](/workouts/2022-07-07/): Badminton
+- [2022-07-06](/workouts/2022-07-06/): Badminton
+- [2022-07-05](/workouts/2022-07-05/): Badminton
+- [2022-07-04](/workouts/2022-07-04/): Badminton
+- [2022-07-03](/workouts/2022-07-03/): Cycling
+- [2022-07-02](/workouts/2022-07-02/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2022-07-01](/workouts/2022-07-01/): Badminton
+- [2022-06-30](/workouts/2022-06-30/): Badminton, Badminton, Badminton, Badminton
+- [2022-06-29](/workouts/2022-06-29/): Cycling
+- [2022-06-28](/workouts/2022-06-28/): Elliptical, Elliptical
+- [2022-06-27](/workouts/2022-06-27/): Elliptical
+- [2022-06-26](/workouts/2022-06-26/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2022-06-25](/workouts/2022-06-25/): Elliptical
+- [2022-06-24](/workouts/2022-06-24/): Cycling
+- [2022-06-23](/workouts/2022-06-23/): Badminton
+- [2022-06-22](/workouts/2022-06-22/): Elliptical
+- [2022-06-21](/workouts/2022-06-21/): Badminton
+- [2022-06-20](/workouts/2022-06-20/): Badminton
+- [2022-06-19](/workouts/2022-06-19/): Elliptical
+- [2022-06-18](/workouts/2022-06-18/): Badminton, Badminton, Badminton
+- [2022-06-17](/workouts/2022-06-17/): Cycling, Cycling
+- [2022-06-15](/workouts/2022-06-15/): Badminton
+- [2022-06-14](/workouts/2022-06-14/): Cycling, Cycling, Elliptical
+- [2022-06-13](/workouts/2022-06-13/): Elliptical
+- [2022-06-12](/workouts/2022-06-12/): Walking
+- [2022-06-11](/workouts/2022-06-11/): Badminton, Badminton, Badminton, Badminton
+- [2022-06-10](/workouts/2022-06-10/): Elliptical
+- [2022-06-09](/workouts/2022-06-09/): Badminton
+- [2022-06-08](/workouts/2022-06-08/): Elliptical
+- [2022-06-07](/workouts/2022-06-07/): Badminton, Badminton
+- [2022-06-06](/workouts/2022-06-06/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2022-06-05](/workouts/2022-06-05/): Elliptical
+- [2022-06-04](/workouts/2022-06-04/): Badminton, Badminton, Badminton
+- [2022-06-03](/workouts/2022-06-03/): Elliptical
+- [2022-06-02](/workouts/2022-06-02/): Cycling
+- [2022-06-01](/workouts/2022-06-01/): Badminton
+- [2022-05-31](/workouts/2022-05-31/): Cycling
+- [2022-05-30](/workouts/2022-05-30/): Elliptical
+- [2022-05-29](/workouts/2022-05-29/): Elliptical
+- [2022-05-28](/workouts/2022-05-28/): Walking
+- [2022-05-27](/workouts/2022-05-27/): Elliptical
+- [2022-05-26](/workouts/2022-05-26/): Badminton
+- [2022-05-25](/workouts/2022-05-25/): Badminton
+- [2022-05-24](/workouts/2022-05-24/): Elliptical
+- [2022-05-23](/workouts/2022-05-23/): Elliptical
+- [2022-05-22](/workouts/2022-05-22/): Badminton, Badminton, Badminton
+- [2022-05-21](/workouts/2022-05-21/): Cycling
+- [2022-05-20](/workouts/2022-05-20/): Badminton
+- [2022-05-19](/workouts/2022-05-19/): Badminton, Badminton, Badminton, Badminton
+- [2022-05-18](/workouts/2022-05-18/): Cycling
+- [2022-05-17](/workouts/2022-05-17/): Badminton, Badminton
+- [2022-05-16](/workouts/2022-05-16/): Elliptical
+- [2022-05-15](/workouts/2022-05-15/): Badminton, Badminton, Badminton, Badminton, Badminton, Badminton
+- [2022-05-14](/workouts/2022-05-14/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2022-05-13](/workouts/2022-05-13/): Cycling, Cycling, Cycling
+- [2022-05-12](/workouts/2022-05-12/): Cycling, Badminton
+- [2022-05-11](/workouts/2022-05-11/): Elliptical
+- [2022-05-10](/workouts/2022-05-10/): Badminton
+- [2022-05-09](/workouts/2022-05-09/): Cycling, Walking
+- [2022-05-08](/workouts/2022-05-08/): Badminton
+- [2022-05-07](/workouts/2022-05-07/): Cycling, Badminton, Badminton, Cycling
+- [2022-05-06](/workouts/2022-05-06/): Badminton
+- [2022-05-05](/workouts/2022-05-05/): Badminton, Badminton
+- [2022-05-04](/workouts/2022-05-04/): Badminton
+- [2022-05-03](/workouts/2022-05-03/): Elliptical
+- [2022-05-02](/workouts/2022-05-02/): Cycling
+- [2022-05-01](/workouts/2022-05-01/): Badminton, Badminton
+- [2022-04-30](/workouts/2022-04-30/): Elliptical, Walking
+- [2022-04-29](/workouts/2022-04-29/): Cycling
+- [2022-04-28](/workouts/2022-04-28/): Badminton
+- [2022-04-27](/workouts/2022-04-27/): Cycling
+- [2022-04-26](/workouts/2022-04-26/): Badminton
+- [2022-04-25](/workouts/2022-04-25/): Elliptical
+- [2022-04-24](/workouts/2022-04-24/): Badminton
+- [2022-04-23](/workouts/2022-04-23/): Elliptical, Badminton, Badminton, Badminton
+- [2022-04-22](/workouts/2022-04-22/): Badminton
+- [2022-04-21](/workouts/2022-04-21/): Elliptical
+- [2022-04-20](/workouts/2022-04-20/): Elliptical, Cycling
+- [2022-04-19](/workouts/2022-04-19/): Cycling
+- [2022-04-18](/workouts/2022-04-18/): Elliptical
+- [2022-04-17](/workouts/2022-04-17/): Badminton, Badminton, Badminton, Walking
+- [2022-04-16](/workouts/2022-04-16/): Elliptical
+- [2022-04-15](/workouts/2022-04-15/): Cycling
+- [2022-04-14](/workouts/2022-04-14/): Badminton
+- [2022-04-13](/workouts/2022-04-13/): Badminton, Badminton
+- [2022-04-12](/workouts/2022-04-12/): Cycling, Badminton
+- [2022-04-10](/workouts/2022-04-10/): Badminton, Badminton
+- [2022-04-09](/workouts/2022-04-09/): Elliptical
+- [2022-04-08](/workouts/2022-04-08/): Badminton
+- [2022-04-07](/workouts/2022-04-07/): Badminton
+- [2022-04-06](/workouts/2022-04-06/): Badminton
+- [2022-04-05](/workouts/2022-04-05/): Elliptical
+- [2022-04-04](/workouts/2022-04-04/): Cycling
+- [2022-04-03](/workouts/2022-04-03/): Badminton, Walking
+- [2022-04-02](/workouts/2022-04-02/): Rowing
+- [2022-04-01](/workouts/2022-04-01/): Cycling
+- [2022-03-31](/workouts/2022-03-31/): Badminton, Badminton
+- [2022-03-30](/workouts/2022-03-30/): Rowing
+- [2022-03-29](/workouts/2022-03-29/): Badminton
+- [2022-03-27](/workouts/2022-03-27/): Badminton
+- [2022-03-26](/workouts/2022-03-26/): Badminton
+- [2022-03-25](/workouts/2022-03-25/): Badminton
+- [2022-03-24](/workouts/2022-03-24/): Cycling
+- [2022-03-23](/workouts/2022-03-23/): Badminton
+- [2022-03-21](/workouts/2022-03-21/): Cycling
+- [2022-03-20](/workouts/2022-03-20/): Rowing
+- [2022-03-19](/workouts/2022-03-19/): Cycling
+- [2022-03-18](/workouts/2022-03-18/): Elliptical
+- [2022-03-17](/workouts/2022-03-17/): Badminton, Badminton
+- [2022-03-15](/workouts/2022-03-15/): Badminton
+- [2022-03-14](/workouts/2022-03-14/): Badminton
+- [2022-03-13](/workouts/2022-03-13/): Badminton
+- [2022-03-12](/workouts/2022-03-12/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2022-03-11](/workouts/2022-03-11/): Elliptical
+- [2022-03-10](/workouts/2022-03-10/): Elliptical
+- [2022-03-09](/workouts/2022-03-09/): Elliptical
+- [2022-03-08](/workouts/2022-03-08/): Badminton
+- [2022-03-07](/workouts/2022-03-07/): Elliptical
+- [2022-03-06](/workouts/2022-03-06/): Badminton, Badminton, Badminton, Badminton
+- [2022-03-05](/workouts/2022-03-05/): Walking
+- [2022-03-04](/workouts/2022-03-04/): Elliptical, Elliptical
+- [2022-03-03](/workouts/2022-03-03/): Badminton
+- [2022-03-02](/workouts/2022-03-02/): Elliptical
+- [2022-03-01](/workouts/2022-03-01/): Badminton, Badminton
+- [2022-02-28](/workouts/2022-02-28/): Walking
+- [2022-02-27](/workouts/2022-02-27/): Badminton, Badminton, Badminton
+- [2022-02-26](/workouts/2022-02-26/): Badminton, Badminton
+- [2022-02-25](/workouts/2022-02-25/): Elliptical
+- [2022-02-24](/workouts/2022-02-24/): Elliptical
+- [2022-02-23](/workouts/2022-02-23/): Badminton, Badminton, Badminton, Badminton
+- [2022-02-22](/workouts/2022-02-22/): Rowing, Elliptical
+- [2022-02-21](/workouts/2022-02-21/): Elliptical
+- [2022-02-20](/workouts/2022-02-20/): Walking
+- [2022-02-19](/workouts/2022-02-19/): Elliptical
+- [2022-02-18](/workouts/2022-02-18/): Elliptical
+- [2022-02-17](/workouts/2022-02-17/): Elliptical
+- [2022-02-16](/workouts/2022-02-16/): Elliptical
+- [2022-02-15](/workouts/2022-02-15/): Badminton
+- [2022-02-14](/workouts/2022-02-14/): Rowing, Elliptical
+- [2022-02-13](/workouts/2022-02-13/): Badminton, Walking, Walking
+- [2022-02-12](/workouts/2022-02-12/): Cycling
+- [2022-02-11](/workouts/2022-02-11/): Badminton
+- [2022-02-10](/workouts/2022-02-10/): Elliptical
+- [2022-02-09](/workouts/2022-02-09/): Elliptical
+- [2022-02-08](/workouts/2022-02-08/): Elliptical
+- [2022-02-07](/workouts/2022-02-07/): Elliptical
+- [2022-02-06](/workouts/2022-02-06/): Badminton, Badminton, Badminton, Badminton
+- [2022-02-05](/workouts/2022-02-05/): Walking
+- [2022-02-04](/workouts/2022-02-04/): Elliptical
+- [2022-02-03](/workouts/2022-02-03/): Badminton
+- [2022-02-02](/workouts/2022-02-02/): Elliptical
+- [2022-02-01](/workouts/2022-02-01/): Badminton
+- [2022-01-31](/workouts/2022-01-31/): Elliptical
+- [2022-01-30](/workouts/2022-01-30/): Badminton
+- [2022-01-29](/workouts/2022-01-29/): Mixed Cardio
+- [2022-01-28](/workouts/2022-01-28/): Badminton
+- [2022-01-27](/workouts/2022-01-27/): Rowing, Elliptical
+- [2022-01-26](/workouts/2022-01-26/): Elliptical
+- [2022-01-25](/workouts/2022-01-25/): Elliptical
+- [2022-01-24](/workouts/2022-01-24/): Elliptical
+- [2022-01-23](/workouts/2022-01-23/): Elliptical
+- [2022-01-22](/workouts/2022-01-22/): Elliptical
+- [2022-01-21](/workouts/2022-01-21/): Elliptical
+- [2022-01-20](/workouts/2022-01-20/): Badminton
+- [2022-01-19](/workouts/2022-01-19/): Badminton
+- [2022-01-18](/workouts/2022-01-18/): Badminton
+- [2022-01-17](/workouts/2022-01-17/): Badminton
+- [2022-01-16](/workouts/2022-01-16/): Badminton
+- [2022-01-15](/workouts/2022-01-15/): Elliptical
+- [2022-01-14](/workouts/2022-01-14/): Badminton
+- [2022-01-13](/workouts/2022-01-13/): Badminton
+- [2022-01-12](/workouts/2022-01-12/): Elliptical
+- [2022-01-11](/workouts/2022-01-11/): Rowing
+- [2022-01-10](/workouts/2022-01-10/): Rowing
+- [2022-01-09](/workouts/2022-01-09/): Badminton, Walking
+- [2022-01-08](/workouts/2022-01-08/): Rowing
+- [2022-01-07](/workouts/2022-01-07/): Rowing
+- [2022-01-06](/workouts/2022-01-06/): Badminton
+- [2022-01-05](/workouts/2022-01-05/): Rowing
+- [2022-01-04](/workouts/2022-01-04/): Badminton, Badminton
+- [2022-01-02](/workouts/2022-01-02/): Walking
+- [2022-01-01](/workouts/2022-01-01/): Core Training, Cycling
+- [2021-12-31](/workouts/2021-12-31/): Elliptical
+- [2021-12-30](/workouts/2021-12-30/): Elliptical
+- [2021-12-29](/workouts/2021-12-29/): Cycling
+- [2021-12-28](/workouts/2021-12-28/): Elliptical
+- [2021-12-27](/workouts/2021-12-27/): Badminton
+- [2021-12-26](/workouts/2021-12-26/): Elliptical
+- [2021-12-25](/workouts/2021-12-25/): Elliptical
+- [2021-12-24](/workouts/2021-12-24/): Elliptical
+- [2021-12-23](/workouts/2021-12-23/): Elliptical
+- [2021-12-22](/workouts/2021-12-22/): Badminton
+- [2021-12-21](/workouts/2021-12-21/): Elliptical
+- [2021-12-20](/workouts/2021-12-20/): Elliptical
+- [2021-12-19](/workouts/2021-12-19/): Walking
+- [2021-12-18](/workouts/2021-12-18/): Elliptical
+- [2021-12-17](/workouts/2021-12-17/): Elliptical
+- [2021-12-16](/workouts/2021-12-16/): Badminton
+- [2021-12-15](/workouts/2021-12-15/): Badminton
+- [2021-12-14](/workouts/2021-12-14/): Elliptical
+- [2021-12-13](/workouts/2021-12-13/): Cycling
+- [2021-12-12](/workouts/2021-12-12/): Badminton, Badminton
+- [2021-12-11](/workouts/2021-12-11/): Elliptical, Elliptical
+- [2021-12-10](/workouts/2021-12-10/): Badminton, Badminton
+- [2021-12-09](/workouts/2021-12-09/): Elliptical
+- [2021-12-08](/workouts/2021-12-08/): Elliptical
+- [2021-12-07](/workouts/2021-12-07/): Badminton, Badminton
+- [2021-12-06](/workouts/2021-12-06/): Elliptical
+- [2021-12-05](/workouts/2021-12-05/): Elliptical
+- [2021-12-04](/workouts/2021-12-04/): Badminton, Badminton, Badminton
+- [2021-12-03](/workouts/2021-12-03/): Elliptical
+- [2021-12-02](/workouts/2021-12-02/): Badminton, Badminton
+- [2021-12-01](/workouts/2021-12-01/): Elliptical
+- [2021-11-30](/workouts/2021-11-30/): Badminton
+- [2021-11-29](/workouts/2021-11-29/): Badminton
+- [2021-11-28](/workouts/2021-11-28/): Badminton
+- [2021-11-27](/workouts/2021-11-27/): Badminton, Badminton
+- [2021-11-26](/workouts/2021-11-26/): Badminton
+- [2021-11-25](/workouts/2021-11-25/): Elliptical
+- [2021-11-24](/workouts/2021-11-24/): Elliptical
+- [2021-11-23](/workouts/2021-11-23/): Badminton
+- [2021-11-22](/workouts/2021-11-22/): Elliptical
+- [2021-11-21](/workouts/2021-11-21/): Badminton, Badminton
+- [2021-11-20](/workouts/2021-11-20/): Cycling
+- [2021-11-19](/workouts/2021-11-19/): Badminton
+- [2021-11-18](/workouts/2021-11-18/): Elliptical
+- [2021-11-17](/workouts/2021-11-17/): Badminton
+- [2021-11-16](/workouts/2021-11-16/): Elliptical
+- [2021-11-15](/workouts/2021-11-15/): Elliptical
+- [2021-11-14](/workouts/2021-11-14/): Badminton
+- [2021-11-13](/workouts/2021-11-13/): Elliptical
+- [2021-11-12](/workouts/2021-11-12/): Badminton
+- [2021-11-11](/workouts/2021-11-11/): Squash
+- [2021-11-10](/workouts/2021-11-10/): Elliptical
+- [2021-11-09](/workouts/2021-11-09/): Badminton
+- [2021-11-08](/workouts/2021-11-08/): Elliptical, Elliptical
+- [2021-11-07](/workouts/2021-11-07/): Badminton, Badminton
+- [2021-11-06](/workouts/2021-11-06/): Badminton
+- [2021-11-05](/workouts/2021-11-05/): Elliptical
+- [2021-11-04](/workouts/2021-11-04/): Elliptical
+- [2021-11-03](/workouts/2021-11-03/): Elliptical
+- [2021-11-02](/workouts/2021-11-02/): Elliptical
+- [2021-11-01](/workouts/2021-11-01/): Walking
+- [2021-10-31](/workouts/2021-10-31/): Badminton, Badminton, Badminton, Badminton, Badminton
+- [2021-10-30](/workouts/2021-10-30/): Badminton, Badminton, Badminton, Badminton
+- [2021-10-29](/workouts/2021-10-29/): Badminton
+- [2021-10-28](/workouts/2021-10-28/): Badminton
+- [2021-10-27](/workouts/2021-10-27/): Elliptical
+- [2021-10-26](/workouts/2021-10-26/): Badminton
+- [2021-10-25](/workouts/2021-10-25/): Cycling, Cycling
+- [2021-10-24](/workouts/2021-10-24/): Elliptical, Cycling
+- [2021-10-23](/workouts/2021-10-23/): Elliptical
+- [2021-10-22](/workouts/2021-10-22/): Elliptical
+- [2021-10-21](/workouts/2021-10-21/): Badminton
+- [2021-10-20](/workouts/2021-10-20/): Elliptical
+- [2021-10-19](/workouts/2021-10-19/): Badminton
+- [2021-10-18](/workouts/2021-10-18/): Elliptical
+- [2021-10-17](/workouts/2021-10-17/): Badminton
+- [2021-10-16](/workouts/2021-10-16/): Cycling
+- [2021-10-15](/workouts/2021-10-15/): Badminton
+- [2021-10-14](/workouts/2021-10-14/): Cycling
+- [2021-10-13](/workouts/2021-10-13/): Badminton
+- [2021-10-12](/workouts/2021-10-12/): Elliptical
+- [2021-10-11](/workouts/2021-10-11/): Cycling
+- [2021-10-10](/workouts/2021-10-10/): Walking
+- [2021-10-09](/workouts/2021-10-09/): Cycling
+- [2021-10-08](/workouts/2021-10-08/): Elliptical
+- [2021-10-07](/workouts/2021-10-07/): Badminton
+- [2021-10-06](/workouts/2021-10-06/): Elliptical
+- [2021-10-05](/workouts/2021-10-05/): Badminton
+- [2021-10-04](/workouts/2021-10-04/): Elliptical
+- [2021-10-03](/workouts/2021-10-03/): Badminton
+- [2021-10-02](/workouts/2021-10-02/): Elliptical
+- [2021-10-01](/workouts/2021-10-01/): Badminton
+- [2021-09-30](/workouts/2021-09-30/): Elliptical, Elliptical
+- [2021-09-29](/workouts/2021-09-29/): Elliptical
+- [2021-09-28](/workouts/2021-09-28/): Badminton
+- [2021-09-27](/workouts/2021-09-27/): Elliptical
+- [2021-09-26](/workouts/2021-09-26/): Walking
+- [2021-09-25](/workouts/2021-09-25/): Elliptical
+- [2021-09-24](/workouts/2021-09-24/): Elliptical
+- [2021-09-23](/workouts/2021-09-23/): Badminton
+- [2021-09-22](/workouts/2021-09-22/): Elliptical
+- [2021-09-21](/workouts/2021-09-21/): Badminton
+- [2021-09-20](/workouts/2021-09-20/): Elliptical
+- [2021-09-19](/workouts/2021-09-19/): Cycling
+- [2021-09-18](/workouts/2021-09-18/): Cycling
+- [2021-09-17](/workouts/2021-09-17/): Cycling, Badminton
+- [2021-09-16](/workouts/2021-09-16/): Elliptical
+- [2021-09-15](/workouts/2021-09-15/): Elliptical
+- [2021-09-14](/workouts/2021-09-14/): Elliptical
+- [2021-09-13](/workouts/2021-09-13/): Elliptical
+- [2021-09-12](/workouts/2021-09-12/): Walking
+- [2021-09-11](/workouts/2021-09-11/): Elliptical
+- [2021-09-10](/workouts/2021-09-10/): Elliptical
+- [2021-09-09](/workouts/2021-09-09/): Badminton
+- [2021-09-08](/workouts/2021-09-08/): Elliptical
+- [2021-09-07](/workouts/2021-09-07/): Badminton
+- [2021-09-06](/workouts/2021-09-06/): Elliptical
+- [2021-09-05](/workouts/2021-09-05/): Cycling
+- [2021-09-04](/workouts/2021-09-04/): Cycling, Badminton
+- [2021-09-03](/workouts/2021-09-03/): Badminton
+- [2021-09-02](/workouts/2021-09-02/): Elliptical
+- [2021-09-01](/workouts/2021-09-01/): Elliptical
+- [2021-08-31](/workouts/2021-08-31/): Badminton
+- [2021-08-30](/workouts/2021-08-30/): Elliptical
+- [2021-08-29](/workouts/2021-08-29/): Elliptical
+- [2021-08-28](/workouts/2021-08-28/): Elliptical
+- [2021-08-27](/workouts/2021-08-27/): Elliptical
+- [2021-08-26](/workouts/2021-08-26/): Elliptical
+- [2021-08-25](/workouts/2021-08-25/): Elliptical
+- [2021-08-24](/workouts/2021-08-24/): Badminton
+- [2021-08-23](/workouts/2021-08-23/): Cycling, Cycling, Cycling, Cycling, Elliptical
+- [2021-08-22](/workouts/2021-08-22/): Cycling, Cycling, Elliptical
+- [2021-08-21](/workouts/2021-08-21/): Cycling
+- [2021-08-20](/workouts/2021-08-20/): Elliptical
+- [2021-08-19](/workouts/2021-08-19/): Badminton, Badminton
+- [2021-08-18](/workouts/2021-08-18/): Elliptical
+- [2021-08-17](/workouts/2021-08-17/): Badminton
+- [2021-08-16](/workouts/2021-08-16/): Elliptical
+- [2021-08-15](/workouts/2021-08-15/): Cycling
+- [2021-08-14](/workouts/2021-08-14/): Walking
+- [2021-08-11](/workouts/2021-08-11/): Soccer
+- [2021-08-10](/workouts/2021-08-10/): Walking, Walking, Walking
+- [2021-08-09](/workouts/2021-08-09/): Soccer
+- [2021-08-08](/workouts/2021-08-08/): Mixed Cardio
+- [2021-08-07](/workouts/2021-08-07/): Walking
+- [2021-08-05](/workouts/2021-08-05/): Walking, Core Training
+- [2021-08-04](/workouts/2021-08-04/): Walking
+- [2021-08-03](/workouts/2021-08-03/): Core Training
+- [2021-08-02](/workouts/2021-08-02/): Core Training, Core Training
+- [2021-08-01](/workouts/2021-08-01/): Walking
+- [2021-07-31](/workouts/2021-07-31/): Cycling, Cycling
+- [2021-07-30](/workouts/2021-07-30/): Badminton
+- [2021-07-29](/workouts/2021-07-29/): Badminton
+- [2021-07-28](/workouts/2021-07-28/): Elliptical
+- [2021-07-27](/workouts/2021-07-27/): Badminton
+- [2021-07-26](/workouts/2021-07-26/): Cycling
+- [2021-07-25](/workouts/2021-07-25/): Walking, Walking
+- [2021-07-24](/workouts/2021-07-24/): Walking
+- [2021-07-23](/workouts/2021-07-23/): Walking, Walking, Swimming, Swimming
+- [2021-07-22](/workouts/2021-07-22/): Walking, Swimming, Walking, Walking
+- [2021-07-21](/workouts/2021-07-21/): Walking
+- [2021-07-20](/workouts/2021-07-20/): Walking, Walking
+- [2021-07-19](/workouts/2021-07-19/): Walking, Walking
+- [2021-07-17](/workouts/2021-07-17/): Elliptical
+- [2021-07-16](/workouts/2021-07-16/): Badminton, Badminton
+- [2021-07-15](/workouts/2021-07-15/): Elliptical
+- [2021-07-14](/workouts/2021-07-14/): Elliptical
+- [2021-07-13](/workouts/2021-07-13/): Badminton
+- [2021-07-11](/workouts/2021-07-11/): Elliptical, Cycling
+- [2021-07-10](/workouts/2021-07-10/): Elliptical
+- [2021-07-09](/workouts/2021-07-09/): Elliptical
+- [2021-07-08](/workouts/2021-07-08/): Elliptical, Badminton
+- [2021-07-07](/workouts/2021-07-07/): Elliptical, Badminton
+- [2021-07-06](/workouts/2021-07-06/): Elliptical, Cycling
+- [2021-07-05](/workouts/2021-07-05/): Elliptical
+- [2021-07-04](/workouts/2021-07-04/): Elliptical
+- [2021-07-03](/workouts/2021-07-03/): Elliptical
+- [2021-07-02](/workouts/2021-07-02/): Badminton, Badminton
+- [2021-07-01](/workouts/2021-07-01/): Elliptical
+- [2021-06-30](/workouts/2021-06-30/): Elliptical
+- [2021-06-29](/workouts/2021-06-29/): Badminton
+- [2021-06-28](/workouts/2021-06-28/): Elliptical
+- [2021-06-26](/workouts/2021-06-26/): Elliptical
+- [2021-06-25](/workouts/2021-06-25/): Cycling
+- [2021-06-24](/workouts/2021-06-24/): Cycling, Badminton
+- [2021-06-23](/workouts/2021-06-23/): Elliptical
+- [2021-06-22](/workouts/2021-06-22/): Badminton
+- [2021-06-21](/workouts/2021-06-21/): Elliptical
+- [2021-06-20](/workouts/2021-06-20/): Elliptical
+- [2021-06-19](/workouts/2021-06-19/): Cycling
+- [2021-06-18](/workouts/2021-06-18/): Elliptical, Badminton
+- [2021-06-17](/workouts/2021-06-17/): Elliptical
+- [2021-06-16](/workouts/2021-06-16/): Elliptical
+- [2021-06-15](/workouts/2021-06-15/): Badminton
+- [2021-06-14](/workouts/2021-06-14/): Elliptical
+- [2021-06-13](/workouts/2021-06-13/): Walking
+- [2021-06-12](/workouts/2021-06-12/): Cycling, Elliptical
+- [2021-06-11](/workouts/2021-06-11/): Cycling, Elliptical
+- [2021-06-10](/workouts/2021-06-10/): Elliptical, Badminton
+- [2021-06-09](/workouts/2021-06-09/): Elliptical
+- [2021-06-08](/workouts/2021-06-08/): Cycling, Elliptical
+- [2021-06-07](/workouts/2021-06-07/): Elliptical
+- [2021-06-06](/workouts/2021-06-06/): Cycling
+- [2021-06-05](/workouts/2021-06-05/): Cycling
+- [2021-06-04](/workouts/2021-06-04/): Cycling
+- [2021-06-03](/workouts/2021-06-03/): Elliptical
+- [2021-06-02](/workouts/2021-06-02/): Elliptical, Cycling
+- [2021-06-01](/workouts/2021-06-01/): Elliptical
+- [2021-05-31](/workouts/2021-05-31/): Cycling
+- [2021-05-30](/workouts/2021-05-30/): Elliptical
+- [2021-05-29](/workouts/2021-05-29/): Elliptical
+- [2021-05-28](/workouts/2021-05-28/): Elliptical
+- [2021-05-27](/workouts/2021-05-27/): Elliptical
+- [2021-05-26](/workouts/2021-05-26/): Elliptical
+- [2021-05-25](/workouts/2021-05-25/): Elliptical
+- [2021-05-23](/workouts/2021-05-23/): Cycling
+- [2021-05-22](/workouts/2021-05-22/): Cooldown, Elliptical
+- [2021-05-21](/workouts/2021-05-21/): Elliptical, Cycling, Cycling
+- [2021-05-20](/workouts/2021-05-20/): Elliptical
+- [2021-05-19](/workouts/2021-05-19/): Elliptical
+- [2021-05-18](/workouts/2021-05-18/): Elliptical
+- [2021-05-17](/workouts/2021-05-17/): Elliptical
+- [2021-05-16](/workouts/2021-05-16/): Walking
+- [2021-05-15](/workouts/2021-05-15/): Elliptical
+- [2021-05-14](/workouts/2021-05-14/): Elliptical
+- [2021-05-13](/workouts/2021-05-13/): Elliptical
+- [2021-05-12](/workouts/2021-05-12/): Elliptical
+- [2021-05-11](/workouts/2021-05-11/): Elliptical
+- [2021-05-10](/workouts/2021-05-10/): Elliptical
+- [2021-05-09](/workouts/2021-05-09/): Cycling
+- [2021-05-08](/workouts/2021-05-08/): Cycling
+- [2021-05-07](/workouts/2021-05-07/): Elliptical
+- [2021-05-06](/workouts/2021-05-06/): Elliptical
+- [2021-05-05](/workouts/2021-05-05/): Elliptical, Cycling
+- [2021-05-04](/workouts/2021-05-04/): Elliptical
+- [2021-05-03](/workouts/2021-05-03/): Elliptical
+- [2021-05-02](/workouts/2021-05-02/): Walking
+- [2021-05-01](/workouts/2021-05-01/): Cycling, Elliptical
+- [2021-04-30](/workouts/2021-04-30/): Elliptical
+- [2021-04-29](/workouts/2021-04-29/): Cycling, Cycling, Elliptical
+- [2021-04-28](/workouts/2021-04-28/): Elliptical
+- [2021-04-27](/workouts/2021-04-27/): Elliptical
+- [2021-04-26](/workouts/2021-04-26/): Elliptical
+- [2021-04-24](/workouts/2021-04-24/): Cycling
+- [2021-04-22](/workouts/2021-04-22/): Cycling
+- [2021-04-21](/workouts/2021-04-21/): Cycling
+- [2021-04-20](/workouts/2021-04-20/): Cycling
+- [2021-04-19](/workouts/2021-04-19/): Cycling
+- [2021-04-18](/workouts/2021-04-18/): Cycling
+- [2021-04-17](/workouts/2021-04-17/): Cycling
+- [2021-04-14](/workouts/2021-04-14/): Cycling
+- [2021-04-01](/workouts/2021-04-01/): Cycling
+- [2021-03-30](/workouts/2021-03-30/): Cycling
+- [2021-03-25](/workouts/2021-03-25/): Cycling, Elliptical
+- [2021-03-24](/workouts/2021-03-24/): Elliptical
+- [2021-03-23](/workouts/2021-03-23/): Elliptical
+- [2021-03-22](/workouts/2021-03-22/): Elliptical
+- [2021-03-21](/workouts/2021-03-21/): Elliptical
+- [2021-03-20](/workouts/2021-03-20/): Elliptical
+- [2021-03-19](/workouts/2021-03-19/): Elliptical
+- [2021-03-18](/workouts/2021-03-18/): Elliptical
+- [2021-03-17](/workouts/2021-03-17/): Elliptical
+- [2021-03-16](/workouts/2021-03-16/): Elliptical
+- [2021-03-15](/workouts/2021-03-15/): Elliptical
+- [2021-03-14](/workouts/2021-03-14/): Elliptical
+- [2021-03-13](/workouts/2021-03-13/): Elliptical
+- [2021-03-12](/workouts/2021-03-12/): Elliptical
+- [2021-03-11](/workouts/2021-03-11/): Elliptical
+- [2021-03-10](/workouts/2021-03-10/): Elliptical
+- [2021-03-09](/workouts/2021-03-09/): Elliptical
+- [2021-03-08](/workouts/2021-03-08/): Elliptical
+- [2021-03-07](/workouts/2021-03-07/): Elliptical
+- [2021-03-06](/workouts/2021-03-06/): Elliptical, Cycling
+- [2021-03-05](/workouts/2021-03-05/): Elliptical
+- [2021-03-04](/workouts/2021-03-04/): Cycling
+- [2021-03-03](/workouts/2021-03-03/): Cycling, Elliptical
+- [2021-03-02](/workouts/2021-03-02/): Elliptical
+- [2021-03-01](/workouts/2021-03-01/): Elliptical
+- [2021-02-28](/workouts/2021-02-28/): Cycling
+- [2021-02-27](/workouts/2021-02-27/): Elliptical
+- [2021-02-26](/workouts/2021-02-26/): Elliptical, Cycling
+- [2021-02-25](/workouts/2021-02-25/): Cycling, Cycling
+- [2021-02-24](/workouts/2021-02-24/): Elliptical, Cycling, Cycling, Elliptical
+- [2021-02-23](/workouts/2021-02-23/): Elliptical
+- [2021-02-22](/workouts/2021-02-22/): Elliptical
+- [2021-02-21](/workouts/2021-02-21/): Cycling, Elliptical
+- [2021-02-20](/workouts/2021-02-20/): Elliptical, Cycling
+- [2021-02-19](/workouts/2021-02-19/): Elliptical
+- [2021-02-18](/workouts/2021-02-18/): Elliptical, Cycling
+- [2021-02-17](/workouts/2021-02-17/): Elliptical
+- [2021-02-16](/workouts/2021-02-16/): Cycling, Cycling
+- [2021-02-15](/workouts/2021-02-15/): Elliptical
+- [2021-02-14](/workouts/2021-02-14/): Cycling
+- [2021-02-13](/workouts/2021-02-13/): Cycling
+- [2021-02-12](/workouts/2021-02-12/): Elliptical
+- [2021-02-11](/workouts/2021-02-11/): Elliptical
+- [2021-02-10](/workouts/2021-02-10/): Elliptical
+- [2021-02-09](/workouts/2021-02-09/): Elliptical, Cycling
+- [2021-02-08](/workouts/2021-02-08/): Elliptical
+- [2021-02-07](/workouts/2021-02-07/): Elliptical, Cycling
+- [2021-02-06](/workouts/2021-02-06/): Elliptical
+- [2021-02-05](/workouts/2021-02-05/): Elliptical
+- [2021-02-04](/workouts/2021-02-04/): Elliptical
+- [2021-02-03](/workouts/2021-02-03/): Elliptical
+- [2021-02-02](/workouts/2021-02-02/): Elliptical, Cycling
+- [2021-02-01](/workouts/2021-02-01/): Elliptical, Cycling
+- [2021-01-31](/workouts/2021-01-31/): Elliptical, Cycling
+- [2021-01-30](/workouts/2021-01-30/): Cycling, Elliptical
+- [2021-01-29](/workouts/2021-01-29/): Elliptical
+- [2021-01-28](/workouts/2021-01-28/): Elliptical
+- [2021-01-27](/workouts/2021-01-27/): Elliptical
+- [2021-01-26](/workouts/2021-01-26/): Elliptical, Cycling, Cycling
+- [2021-01-25](/workouts/2021-01-25/): Elliptical
+- [2021-01-24](/workouts/2021-01-24/): Elliptical
+- [2021-01-23](/workouts/2021-01-23/): Elliptical
+- [2021-01-22](/workouts/2021-01-22/): Elliptical
+- [2021-01-21](/workouts/2021-01-21/): Elliptical, Cycling
+- [2021-01-20](/workouts/2021-01-20/): Elliptical
+- [2021-01-19](/workouts/2021-01-19/): Elliptical
+- [2021-01-18](/workouts/2021-01-18/): Elliptical, Cycling
+- [2021-01-17](/workouts/2021-01-17/): Cycling
+- [2021-01-16](/workouts/2021-01-16/): Cycling
+- [2021-01-15](/workouts/2021-01-15/): Elliptical
+- [2021-01-14](/workouts/2021-01-14/): Elliptical
+- [2021-01-13](/workouts/2021-01-13/): Elliptical, Elliptical
+- [2021-01-12](/workouts/2021-01-12/): Elliptical
+- [2021-01-11](/workouts/2021-01-11/): Cycling
+- [2021-01-10](/workouts/2021-01-10/): Elliptical
+- [2021-01-09](/workouts/2021-01-09/): Elliptical
+- [2021-01-08](/workouts/2021-01-08/): Elliptical
+- [2021-01-07](/workouts/2021-01-07/): Elliptical, Cycling, Cycling
+- [2021-01-06](/workouts/2021-01-06/): Elliptical
+- [2021-01-05](/workouts/2021-01-05/): Elliptical, Cycling, Cycling
+- [2021-01-04](/workouts/2021-01-04/): Cycling, Elliptical, Cycling, Cycling
+- [2021-01-03](/workouts/2021-01-03/): Elliptical
+- [2021-01-02](/workouts/2021-01-02/): Elliptical
+- [2021-01-01](/workouts/2021-01-01/): Cycling, Elliptical
+- [2020-12-31](/workouts/2020-12-31/): Elliptical, Cycling
+- [2020-12-30](/workouts/2020-12-30/): Elliptical
+- [2020-12-29](/workouts/2020-12-29/): Cycling, Elliptical
+- [2020-12-28](/workouts/2020-12-28/): Elliptical, Cycling, Cycling
+- [2020-12-27](/workouts/2020-12-27/): Elliptical
+- [2020-12-26](/workouts/2020-12-26/): Cycling, Cycling, Cycling, Elliptical
+- [2020-12-25](/workouts/2020-12-25/): Cycling, Cycling, Elliptical
+- [2020-12-24](/workouts/2020-12-24/): Elliptical
+- [2020-12-23](/workouts/2020-12-23/): Functional Strength Training, Elliptical, Cycling
+- [2020-12-22](/workouts/2020-12-22/): Elliptical
+- [2020-12-21](/workouts/2020-12-21/): Elliptical
+- [2020-12-20](/workouts/2020-12-20/): Elliptical
+- [2020-12-19](/workouts/2020-12-19/): Elliptical
+- [2020-12-18](/workouts/2020-12-18/): Elliptical
+- [2020-12-17](/workouts/2020-12-17/): Elliptical, Cycling, Cycling
+- [2020-12-16](/workouts/2020-12-16/): Cycling, Elliptical
+- [2020-12-15](/workouts/2020-12-15/): Elliptical, Cycling, Cycling
+- [2020-12-14](/workouts/2020-12-14/): Elliptical, Cycling
+- [2020-12-13](/workouts/2020-12-13/): Elliptical, Cycling
+- [2020-12-12](/workouts/2020-12-12/): Elliptical
+- [2020-12-11](/workouts/2020-12-11/): Elliptical, Cycling, Cycling
+- [2020-12-10](/workouts/2020-12-10/): Cycling, Elliptical
+- [2020-12-09](/workouts/2020-12-09/): Elliptical
+- [2020-12-08](/workouts/2020-12-08/): Elliptical, Cycling, Cycling
+- [2020-12-07](/workouts/2020-12-07/): Elliptical, Core Training
+- [2020-12-06](/workouts/2020-12-06/): Elliptical
+- [2020-12-05](/workouts/2020-12-05/): Elliptical
+- [2020-12-04](/workouts/2020-12-04/): Cycling, Elliptical
+- [2020-12-03](/workouts/2020-12-03/): Elliptical
+- [2020-12-02](/workouts/2020-12-02/): Cycling, Elliptical
+- [2020-12-01](/workouts/2020-12-01/): Elliptical
+- [2020-11-30](/workouts/2020-11-30/): Cycling, Elliptical
+- [2020-11-29](/workouts/2020-11-29/): Cycling, Elliptical
+- [2020-11-28](/workouts/2020-11-28/): Cycling, Cycling, Elliptical
+- [2020-11-27](/workouts/2020-11-27/): Elliptical, Elliptical, Core Training, Core Training, Elliptical
+- [2020-11-26](/workouts/2020-11-26/): Elliptical
+- [2020-11-25](/workouts/2020-11-25/): Elliptical
+- [2020-11-24](/workouts/2020-11-24/): Elliptical
+- [2020-11-23](/workouts/2020-11-23/): Elliptical
+- [2020-11-22](/workouts/2020-11-22/): Elliptical
+- [2020-11-21](/workouts/2020-11-21/): Core Training, Elliptical, Core Training
+- [2020-11-20](/workouts/2020-11-20/): Elliptical
+- [2020-11-19](/workouts/2020-11-19/): Elliptical
+- [2020-11-18](/workouts/2020-11-18/): Elliptical
