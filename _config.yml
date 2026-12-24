@@ -48,6 +48,9 @@ collections:
   hackers:
     output: true
     permalink: /hackers/:name/
+  workouts:
+    output: true
+    permalink: /workouts/:name/
 
 # Exclude from processing.
 # The following items will not be processed, by default.
