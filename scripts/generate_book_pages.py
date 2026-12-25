@@ -6,6 +6,7 @@ import traceback
 import urllib.request
 import urllib.error
 import yaml
+import time
 
 DATA_FILE = "_data/books.json"
 OUTPUT_DIR = "books"
@@ -94,28 +95,41 @@ def fetch_gemini_enrichment(book):
         },
     }
 
-    try:
-        req = urllib.request.Request(
-            url,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-        )
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            result = json.loads(resp.read().decode("utf-8"))
-            raw_text = result["candidates"][0]["content"]["parts"][0]["text"]
-            enriched = json.loads(raw_text)
-            # Cache inside the book dict so books.json saves it permanently
-            book["gemini_enriched"] = True
-            book["gemini_data"] = enriched
-            print("    v Enriched with Gemini")
-            return enriched
-    except urllib.error.HTTPError as e:
-        err_body = e.read().decode("utf-8", errors="ignore")
-        print(f"    x Gemini enrichment failed: HTTP {e.code} - {err_body}")
-        return {}
-    except Exception as e:
-        print(f"    x Gemini enrichment failed: {e}")
-        return {}
+    max_retries = 3
+    for attempt in range(max_retries):
+        try:
+            req = urllib.request.Request(
+                url,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+            )
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                result = json.loads(resp.read().decode("utf-8"))
+                raw_text = result["candidates"][0]["content"]["parts"][0]["text"]
+                enriched = json.loads(raw_text)
+
+                book["gemini_enriched"] = True
+                book["gemini_data"] = enriched
+                print("    v Enriched with Gemini")
+
+                # Pace requests to stay under free-tier RPM limits
+                time.sleep(5)
+                return enriched
+
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            if e.code == 429 and attempt < max_retries - 1:
+                wait_seconds = 35 * (attempt + 1)
+                print(f"    ! Rate limit hit (429). Waiting {wait_seconds}s before retry...")
+                time.sleep(wait_seconds)
+            else:
+                print(f"    x Gemini enrichment failed: HTTP {e.code} - {err_body}")
+                return {}
+        except Exception as e:
+            print(f"    x Gemini enrichment failed: {e}")
+            return {}
+
+    return {}
 
 def main():
     with open(DATA_FILE, encoding="utf-8") as f:
