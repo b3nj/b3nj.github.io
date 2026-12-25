@@ -4,6 +4,7 @@ import os
 import re
 import traceback
 import urllib.request
+import urllib.error
 import yaml
 
 DATA_FILE = "_data/books.json"
@@ -84,7 +85,7 @@ def fetch_gemini_enrichment(book):
         f"- author_bio: A concise 2-sentence biography of the author."
     )
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -108,10 +109,13 @@ def fetch_gemini_enrichment(book):
             book["gemini_data"] = enriched
             print("    v Enriched with Gemini")
             return enriched
+    except urllib.error.HTTPError as e:
+        err_body = e.read().decode("utf-8", errors="ignore")
+        print(f"    x Gemini enrichment failed: HTTP {e.code} - {err_body}")
+        return {}
     except Exception as e:
         print(f"    x Gemini enrichment failed: {e}")
         return {}
-
 
 def main():
     with open(DATA_FILE, encoding="utf-8") as f:
