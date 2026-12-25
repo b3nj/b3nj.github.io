@@ -26,12 +26,10 @@ HN_API = "https://hacker-news.firebaseio.com/v0"
 TELEGRAM_API = "https://api.telegram.org/bot{token}/sendMessage"
 JINA_READER = "https://r.jina.ai/{url}"
 
-
 def get_item(item_id):
     r = requests.get(f"{HN_API}/item/{item_id}.json", timeout=10)
     r.raise_for_status()
     return r.json()
-
 
 def fetch_stories(count, min_score):
     r = requests.get(f"{HN_API}/topstories.json", timeout=10)
@@ -49,7 +47,6 @@ def fetch_stories(count, min_score):
         stories = [get_item(sid) for sid in ids[:count]]
     return stories
 
-
 def fetch_article_text(url):
     """Fetches clean markdown text from a URL via Jina Reader."""
     r = requests.get(
@@ -59,7 +56,6 @@ def fetch_article_text(url):
     )
     r.raise_for_status()
     return r.text[:12000]
-
 
 def summarize_story(client, story):
     """Fetches the story URL and generates a short summary via Gemini."""
@@ -88,14 +84,11 @@ def summarize_story(client, story):
         print(f"Skipping summary for {url}: {e}", file=sys.stderr)
         return None
 
-
 def md_escape(text):
     return re.sub(r"([\\`*_\[\]<>])", r"\\\1", text)
 
-
 def hn_link(s):
     return f"https://news.ycombinator.com/item?id={s['id']}"
-
 
 def build_markdown(stories, today):
     front = (
@@ -119,10 +112,10 @@ def build_markdown(stories, today):
         lines.append("")
     return front + "\n".join(lines) + "\n"
 
-
-def build_telegram(stories, max_len=4000):
-    lines = ["<b>📰 Hacker News Daily Digest</b>", ""]
-    current_len = sum(len(line) + 1 for line in lines)
+def build_telegram_chunks(stories, today, max_len=4000):
+    chunks = []
+    current_lines = [f"<b>📰 Hacker News Daily Digest ({today:%Y-%m-%d})</b>", ""]
+    current_len = sum(len(line) + 1 for line in current_lines)
 
     for i, s in enumerate(stories, 1):
         url = s.get("url", hn_link(s))
@@ -142,15 +135,18 @@ def build_telegram(stories, max_len=4000):
         item_lines.append("")
         item_block = "\n".join(item_lines)
 
-        if current_len + len(item_block) > max_len:
-            lines.append("<i>…remaining stories truncated due to message length.</i>")
-            break
+        if current_len + len(item_block) > max_len and len(current_lines) > 2:
+            chunks.append("\n".join(current_lines).strip())
+            current_lines = [item_block]
+            current_len = len(item_block) + 1
+        else:
+            current_lines.append(item_block)
+            current_len += len(item_block) + 1
 
-        lines.append(item_block)
-        current_len += len(item_block) + 1
+    if current_lines:
+        chunks.append("\n".join(current_lines).strip())
 
-    return "\n".join(lines).strip()
-
+    return chunks
 
 def send_telegram(text, token, chat_id):
     r = requests.post(
@@ -166,7 +162,6 @@ def send_telegram(text, token, chat_id):
     if not r.ok:
         print(f"Telegram error: {r.status_code} {r.text}", file=sys.stderr)
         r.raise_for_status()
-
 
 def main():
     count = int(os.environ.get("HN_STORY_COUNT", "10"))
@@ -193,11 +188,14 @@ def main():
     token = os.environ.get("TELEGRAM_API_TOKEN")
     chat_id = os.environ.get("TELEGRAM_CHAT_ID")
     if token and chat_id:
-        send_telegram(build_telegram(stories), token, chat_id)
-        print("Telegram message sent")
+        chunks = build_telegram_chunks(stories, today)
+        for idx, chunk in enumerate(chunks, 1):
+            send_telegram(chunk, token, chat_id)
+            if idx < len(chunks):
+                time.sleep(1.5)
+        print(f"Telegram digest sent in {len(chunks)} message(s)")
     else:
         print("Telegram credentials not set, skipping")
-
 
 if __name__ == "__main__":
     main()
