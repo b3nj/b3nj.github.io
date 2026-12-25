@@ -1989,5 +1989,27 @@
     },
     "slug": "au-service-du-maître",
     "cover_local": "/books/au-service-du-maître/cover.jpg"
+  },
+  {
+    "title": "Le passager sans visage",
+    "authors": [
+      "Nicolas Beuglet"
+    ],
+    "publisher": "Pocket",
+    "publishedDate": "2022",
+    "pageCount": 382,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782266323734"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2266323733"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb471894325",
+    "lookupSource": "bnf"
   }
 ]
