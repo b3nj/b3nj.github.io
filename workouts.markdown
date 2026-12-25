@@ -4,7 +4,7 @@ title: "Workouts"
 permalink: /workouts/
 ---
 
-3046 sessions over 2176 days, 3148 h 35 in total, from 2020-11-18 to 2026-12-23.
+3048 sessions over 2178 days, 3150 h 53 in total, from 2020-11-18 to 2026-12-25.
 
 ## By sport
 
@@ -15,7 +15,7 @@ permalink: /workouts/
 | Elliptical | 671 | 272 h 01 | – | 186011 |
 | Walking | 185 | 240 h 03 | 666.1 | 70002 |
 | Cycling | 253 | 146 h 56 | 2473.2 | 71221 |
-| Tennis | 33 | 40 h 30 | 70.7 | 16597 |
+| Tennis | 34 | 41 h 12 | 72.0 | 16859 |
 | Squash | 35 | 35 h 15 | 72.2 | 26878 |
 | Cooldown | 36 | 32 h 11 | – | 13762 |
 | Downhill Skiing | 10 | 26 h 49 | 145.7 | 16691 |
@@ -27,20 +27,21 @@ permalink: /workouts/
 | Core Training | 14 | 3 h 09 | – | 1296 |
 | Underwater Diving | 34 | 1 h 56 | – | – |
 | Soccer | 3 | 1 h 46 | 2.1 | 475 |
+| Cardio Mixte | 1 | 1 h 36 | 0.3 | 520 |
 | Traditional Strength Training | 1 | 30 min | – | 150 |
 
 ## Trend
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| Last 28 days | 37 | 49 h 14 | 56.6 | 22053 |
+| Last 28 days | 39 | 51 h 32 | 58.1 | 22836 |
 | Previous 28 days | 45 | 50 h 39 | 54.9 | 22007 |
 
 ## Year to date
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| 2026 | 499 | 687 h 30 | 978.5 | 306306 |
+| 2026 | 501 | 689 h 48 | 980.0 | 307089 |
 | 2025 | 539 | 667 h 34 | 1003.5 | 309170 |
 
 ## Intensity
@@ -48,6 +49,7 @@ permalink: /workouts/
 | Sport | Avg session | Avg HR | Peak HR |
 |---|---|---|---|
 | Badminton | 1 h 31 | 122 | 210 |
+| Cardio Mixte | 1 h 36 | 95 | 113 |
 | Cooldown | 54 min | 99 | 138 |
 | Core Training | 14 min | 96 | 135 |
 | Cycling | 35 min | 112 | 209 |
@@ -60,7 +62,7 @@ permalink: /workouts/
 | Soccer | 35 min | 94 | 116 |
 | Squash | 1 h 00 | 139 | 210 |
 | Swimming | 19 min | 105 | 149 |
-| Tennis | 1 h 14 | 109 | 194 |
+| Tennis | 1 h 13 | 108 | 194 |
 | Traditional Strength Training | 30 min | 70 | 72 |
 | Underwater Diving | 3 min | 99 | 108 |
 | Walking | 1 h 18 | 98 | 192 |
@@ -73,8 +75,8 @@ permalink: /workouts/
 | Monday | 386 | 412 h 01 | 898.5 | 215873 |
 | Tuesday | 419 | 566 h 31 | 902.3 | 265273 |
 | Wednesday | 386 | 331 h 13 | 662.1 | 154614 |
-| Thursday | 410 | 519 h 46 | 876.0 | 259690 |
-| Friday | 418 | 434 h 20 | 781.0 | 213643 |
+| Thursday | 411 | 520 h 28 | 877.2 | 259952 |
+| Friday | 419 | 435 h 56 | 781.2 | 214164 |
 | Saturday | 529 | 367 h 22 | 1104.8 | 170919 |
 | Sunday | 498 | 517 h 21 | 1310.4 | 273529 |
 
@@ -82,7 +84,7 @@ permalink: /workouts/
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| 2026 | 499 | 687 h 30 | 978.5 | 306306 |
+| 2026 | 501 | 689 h 48 | 980.0 | 307089 |
 | 2025 | 549 | 678 h 37 | 1030.3 | 313618 |
 | 2024 | 523 | 534 h 29 | 1153.7 | 248264 |
 | 2023 | 483 | 450 h 43 | 966.2 | 260628 |
@@ -94,7 +96,7 @@ permalink: /workouts/
 
 | Month | Time |  |
 |---|---|---|
-| 2026-12 | 43 h 37 | ████████████ |
+| 2026-12 | 45 h 55 | █████████████ |
 | 2026-11 | 54 h 48 | ████████████████ |
 | 2026-10 | 68 h 50 | ████████████████████ |
 | 2026-09 | 54 h 44 | ████████████████ |
@@ -177,6 +179,8 @@ permalink: /workouts/
 
 ## Daily log
 
+- [2026-12-25](/workouts/2026-12-25/): Cardio Mixte
+- [2026-12-24](/workouts/2026-12-24/): Tennis
 - [2026-12-23](/workouts/2026-12-23/): Mixed Cardio
 - [2026-12-22](/workouts/2026-12-22/): Badminton
 - [2026-12-21](/workouts/2026-12-21/): Badminton
