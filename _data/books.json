@@ -1842,5 +1842,41 @@
     "description": "Il fût un temps où cette ville était au centre du monde. Un temps où sa puissance se nourrissait du sang et du fer. Mais aujourd'hui elle n'est plus que rouille et elle attend la ruine. C'est un territoire parfait pour Willie Flambeaux et Randi Wade. Lui est agent de recouvrement, elle, détective. Mais lorsqu'une série de meurtres particulièrement atroces ensanglante cette ville qu'ils croyaient si bien connaître, ce n'est plus dans dans le labyrinthe des rues qu'ils auront à mener l'enquête, mais dans les recoins les plus sombres de leurs propres passés. Là où se cachent leurs plus grandes peurs.",
     "slug": "skin-trade",
     "cover_local": "/books/skin-trade/cover.jpg"
+  },
+  {
+    "title": "Confessions d'un barjo",
+    "authors": [
+      "Philip K. Dick",
+      "Janine Hérisson"
+    ],
+    "publisher": "10/18",
+    "publishedDate": "2005",
+    "description": "Jack Isidore, le barjo, est un naïf perdu dans l'imaginaire. Fay Hume, sa soeur, est une femme intelligente, séduisante et foncièrement égoïste, mariée à Charley Hume, buveur de bière. Fay oriente son attention vers Nathan Anteil, intellectuel marié et étudiant en droit. L'existence de ces quatre personnages s'enchevêtre alors en une véritable critique de la raison pratique, version USA 1972.",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2264041935"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782264041937"
+      }
+    ],
+    "readingModes": {
+      "text": false,
+      "image": false
+    },
+    "pageCount": 313,
+    "printType": "BOOK",
+    "averageRating": 4,
+    "ratingsCount": 1,
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "language": "fr",
+    "previewLink": "http://books.google.com/books?id=bUOrGAAACAAJ&dq=isbn:9782264041937&hl=&cd=1&source=gbs_api",
+    "infoLink": "http://books.google.com/books?id=bUOrGAAACAAJ&dq=isbn:9782264041937&hl=&source=gbs_api",
+    "canonicalVolumeLink": "https://books.google.com/books/about/Confessions_d_un_barjo.html?hl=&id=bUOrGAAACAAJ",
+    "lookupSource": "google"
   }
 ]
