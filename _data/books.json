@@ -716,5 +716,31 @@
     "lookupSource": "bnf",
     "slug": "au-bout-du-labyrinthe",
     "cover_local": "/books/au-bout-du-labyrinthe/cover.jpg"
+  },
+  {
+    "title": "Je suis d'ailleurs",
+    "authors": [
+      "Howard Phillips Lovecraft"
+    ],
+    "publisher": "Gallimard",
+    "publishedDate": "2001",
+    "pageCount": 237,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2070421201"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782070421206"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb37714283s",
+    "lookupSource": "bnf",
+    "description": "\" C'était le reflet vampirique de la pourriture, des temps disparus et de la désolation; le phantasme, putride et gras d'égouttures, d'une révélation pernicieuse dont la terre pitoyable aurait dû pour toujours masquer l'apparence nue. Dieu sait que cette chose n'était pas de ce monde - ou n'était plus de ce monde - et pourtant au sein de mon effroi, je pus reconnaître dans sa matière rongée, rognée, où transparaissaient des os, comme un grotesque et ricanant travesti de la forme humaine. Il y avait, dans cet appareil pourrissant et décomposé, une sorte de qualité innommable qui me glaça encore plus. \"",
+    "categories": [
+      "Fiction"
+    ]
   }
 ]
