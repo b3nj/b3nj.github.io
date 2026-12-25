@@ -1877,6 +1877,8 @@
     "previewLink": "http://books.google.com/books?id=bUOrGAAACAAJ&dq=isbn:9782264041937&hl=&cd=1&source=gbs_api",
     "infoLink": "http://books.google.com/books?id=bUOrGAAACAAJ&dq=isbn:9782264041937&hl=&source=gbs_api",
     "canonicalVolumeLink": "https://books.google.com/books/about/Confessions_d_un_barjo.html?hl=&id=bUOrGAAACAAJ",
-    "lookupSource": "google"
+    "lookupSource": "google",
+    "slug": "confessions-dun-barjo",
+    "cover_local": "/books/confessions-dun-barjo/cover.jpg"
   }
 ]
