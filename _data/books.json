@@ -1284,7 +1284,37 @@
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb47513026x",
     "lookupSource": "bnf",
     "slug": "galatée-suivi-du-chant-dachille-et-de-circé",
-    "cover_local": "/books/galatée-suivi-du-chant-dachille-et-de-circé/cover.jpg"
+    "cover_local": "/books/galatée-suivi-du-chant-dachille-et-de-circé/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Ce volume rassemble trois œuvres captivantes de Madeline Miller qui revisitent la mythologie grecque avec une sensibilité moderne et poétique. Dans \"Galatée\", le mythe du Pygmalion est réinventé à travers le monologue d'une femme sculptée qui simule l'inanimé pour échapper à l'emprise de son créateur. Cette édition met en lumière la voix de personnages oubliés ou marginalisés des grands récits antiques.",
+      "categories": [
+        "Roman",
+        "Mythologie",
+        "Fantastique",
+        "Féminisme"
+      ],
+      "themes": [
+        "La réécriture des mythes",
+        "L'émancipation féminine",
+        "L'amour et le destin",
+        "Le pouvoir et la tyrannie"
+      ],
+      "key_takeaways": [
+        "Une exploration profonde de la psychologie des figures mythologiques traditionnellement reléguées au second plan.",
+        "Un style d'écriture lyrique, fluide et immersif qui redonne vie à la Grèce antique.",
+        "Une réflexion critique sur le regard masculin et la liberté individuelle face aux dieux et aux créateurs."
+      ],
+      "similar_books": [
+        "Le Silence des filles - Pat Barker",
+        "Ariane - Jennifer Saint",
+        " Clytemnestre - Costanza Casati"
+      ],
+      "author_bio": "Madeline Miller est une autrice américaine reconnue pour ses réincitations modernes des mythes grecs anciens. Elle a enseigné le latin et le grec pendant plus de quinze ans avant de se consacrer entièrement à l'écriture.",
+      "title": "Galatée ; suivi du Chant d'Achille ; et de Circé",
+      "authors": "Madeline Miller",
+      "isbn": "9782266338028"
+    }
   },
   {
     "title": "Substance mort",
@@ -1642,6 +1672,35 @@
       }
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb411555650",
-    "lookupSource": "bnf"
+    "lookupSource": "bnf",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Ce recueil rassemble des récits fantastiques issus de la collaboration posthume entre H. P. Lovecraft et August Derleth, qui a complété des fragments et des notes laissés par le maître de Providence. À travers ces histoires, les auteurs tissent une toile d'angoisse cosmique où des protagonistes ordinaires découvrent, souvent malgré eux, des vérités ancestrales et terrifiantes sur l'univers. Les enquêtes mènent des bibliothèques universitaires poussiéreuses aux recoins les plus sombres de la Nouvelle-Angleterre, confrontant l'humanité à son insignifiance face à des entités indicibles.\n\nL'ouvrage s'inscrit dans le prolongement du mythe de Cthulhu, enrichissant la mythologie des Grands Anciens et des textes maudits comme le Necronomicon. L'écriture oscille entre le style suranné et atmosphérique propre à Lovecraft et la structure narrative plus accessible qu'apporte Derleth. C'est une invitation à plonger dans une horreur psychologique et géologique où la raison humaine vacille constamment au bord du gouffre.",
+      "categories": [
+        "Fantastique",
+        "Horreur",
+        "Science-fiction",
+        "Nouvelles"
+      ],
+      "themes": [
+        "Horreur cosmique",
+        "Le Mythe de Cthulhu",
+        "Savoirs interdits",
+        "Folie et paranoïa"
+      ],
+      "key_takeaways": [
+        "Expansion du mythe de Cthulhu à partir des notes posthumes de Lovecraft par August Derleth.",
+        "Exploration de l'insignifiance de l'humanité face à des forces cosmiques anciennes et malveillantes.",
+        "Atmosphère gothique et oppressante typique de la Nouvelle-Angleterre."
+      ],
+      "similar_books": [
+        "Le Necronomicon - H. P. Lovecraft",
+        "Le Masque de Cthulhu - August Derleth",
+        "Les Montagnes hallucinées - H. P. Lovecraft"
+      ],
+      "author_bio": "Howard Phillips Lovecraft (1890-1937) est un écrivain américain révolutionnaire, considéré comme le père de l'horreur cosmique moderne. August Derleth (1909-1971), son ami et fervent défenseur, a fondé la maison d'édition Arkham House pour préserver et prolonger l'œuvre littéraire de Lovecraft."
+    },
+    "slug": "la-chose-des-ténèbres-éd-intégrale-h-p-lovecraft-et-a-derleth-traduit-de-laméricain-par-claude-gilbert-et-claude-boland-maskens",
+    "cover_local": "/books/la-chose-des-ténèbres-éd-intégrale-h-p-lovecraft-et-a-derleth-traduit-de-laméricain-par-claude-gilbert-et-claude-boland-maskens/cover.jpg"
   }
 ]
