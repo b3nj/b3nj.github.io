@@ -1397,5 +1397,31 @@
     ],
     "slug": "je-suis-dailleurs",
     "cover_local": "/books/je-suis-dailleurs/cover.jpg"
+  },
+  {
+    "title": "Blade runner",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "J'ai lu",
+    "publishedDate": "1985",
+    "pageCount": 250,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2277217689"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782277217688"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb34778208t",
+    "lookupSource": "bnf",
+    "description": "Un blade runner, c'est un tueur chargé d'exterminer les androïdes qui s'infiltrent sur terre. Et Rick est le meilleur blade runner de la côte Ouest. Ce qui ne l'empêche pas d'être un tendre : il rêve de remplacer un jour son simulacre (électrique) de mouton par un vrai ! Hors de prix sur une planète où s'éteint la vie animale ! Aussi quand on lui propose une somme fabuleuse pour éliminer de dangereux Nexus 6 signalés en Californie, il fonce... Mais, face à lui, surgit la très belle Rachel. Femme ou androïde ? L'aime-t-il ? Peut-il l'aimer ?",
+    "categories": [
+      "Robots"
+    ]
   }
 ]
