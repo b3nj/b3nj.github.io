@@ -38,7 +38,7 @@ def get_cover_url(book):
     identifiers = book.get("industryIdentifiers", [])
     isbn = next((e["identifier"] for e in identifiers if e.get("type") == "ISBN_13"), None)
     if isbn:
-        return f"https://covers.openlibrary.org/b/{isbn}-L.jpg"
+        return f"https://covers.openlibrary.org/b/isbn/{isbn}-L.jpg"
     return None
 
 
@@ -84,7 +84,7 @@ def fetch_gemini_enrichment(book):
         f"- author_bio: A concise 2-sentence biography of the author."
     )
 
-    url = f"https://googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
