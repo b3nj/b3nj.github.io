@@ -1,0 +1,102 @@
+<style>
+  .micro-widget {
+    margin: 2.5rem 0;
+    padding: 1.25rem;
+    border-radius: 16px;
+    background: rgba(128, 128, 128, 0.05);
+    border: 1px solid rgba(128, 128, 128, 0.15);
+  }
+  .micro-widget-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  .micro-widget-header h2 {
+    margin: 0;
+    font-size: 1.15rem;
+  }
+  .micro-widget-all {
+    font-size: 0.85rem;
+    text-decoration: none;
+    opacity: 0.75;
+  }
+  .micro-widget-all:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+  .micro-widget-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .micro-widget-item {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(128, 128, 128, 0.15);
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    .micro-widget-item {
+      background: rgba(15, 23, 42, 0.6);
+    }
+  }
+  .micro-widget-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.75rem;
+    opacity: 0.65;
+    margin-bottom: 0.4rem;
+  }
+  .micro-widget-tag {
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .micro-widget-body {
+    font-size: 0.95rem;
+    line-height: 1.45;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .micro-widget-img {
+    margin-top: 0.6rem;
+    border-radius: 8px;
+    max-height: 220px;
+    width: auto;
+    max-width: 100%;
+    display: block;
+  }
+</style>
+
+<section class="micro-widget" aria-label="Recent Micro Posts">
+  <div class="micro-widget-header">
+    <h2>Recent Updates</h2>
+    <a href="{{ '/micro/' | relative_url }}" class="micro-widget-all">View all →</a>
+  </div>
+
+  <div class="micro-widget-list">
+    {% assign recent_micros = site.micro | sort: 'date' | reverse %}
+    {% for post in recent_micros limit:4 %}
+      <article class="micro-widget-item">
+        <div class="micro-widget-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">
+            {{ post.date | date: "%b %d · %H:%M" }}
+          </time>
+          {% if post.category %}
+            <span class="micro-widget-tag">{{ post.category }}</span>
+          {% endif %}
+        </div>
+
+        {% if post.content != "" %}
+          <div class="micro-widget-body">{{ post.content | strip }}</div>
+        {% endif %}
+
+        {% if post.image %}
+          <img src="{{ post.image | relative_url }}" alt="Micro attachment" class="micro-widget-img" loading="lazy">
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+</section>

@@ -51,6 +51,9 @@ collections:
   workouts:
     output: true
     permalink: /workouts/:name/
+  micro:
+    output: true
+    permalink: /micro/:name/
 
 # Exclude from processing.
 # The following items will not be processed, by default.
