@@ -86,7 +86,10 @@ def fetch_gemini_enrichment(book):
         f"- author_bio: A concise 2-sentence biography of the author."
     )
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={GEMINI_API_KEY}"
+    subdomain = "generativelanguage"
+    domain = "googleapis.com"
+    models = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -95,39 +98,47 @@ def fetch_gemini_enrichment(book):
         },
     }
 
-    max_retries = 3
-    for attempt in range(max_retries):
-        try:
-            req = urllib.request.Request(
-                url,
-                data=json.dumps(payload).encode("utf-8"),
-                headers={"Content-Type": "application/json"},
-            )
-            with urllib.request.urlopen(req, timeout=25) as resp:
-                result = json.loads(resp.read().decode("utf-8"))
-                raw_text = result["candidates"][0]["content"]["parts"][0]["text"]
-                enriched = json.loads(raw_text)
+    for model in models:
+        path = f"v1beta/models/{model}:generateContent"
+        url = f"https://{subdomain}.{domain}/{path}?key={GEMINI_API_KEY}"
 
-                book["gemini_enriched"] = True
-                book["gemini_data"] = enriched
-                print("    v Enriched with Gemini")
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(
+                    url,
+                    data=json.dumps(payload).encode("utf-8"),
+                    headers={"Content-Type": "application/json"},
+                )
+                with urllib.request.urlopen(req, timeout=25) as resp:
+                    result = json.loads(resp.read().decode("utf-8"))
+                    raw_text = result["candidates"][0]["content"]["parts"][0]["text"]
+                    enriched = json.loads(raw_text)
 
-                # Pace requests to stay under free-tier RPM limits
-                time.sleep(5)
-                return enriched
+                    book["gemini_enriched"] = True
+                    book["gemini_data"] = enriched
+                    print(f"    v Enriched with {model}")
 
-        except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8", errors="ignore")
-            if e.code == 429 and attempt < max_retries - 1:
-                wait_seconds = 35 * (attempt + 1)
-                print(f"    ! Rate limit hit (429). Waiting {wait_seconds}s before retry...")
-                time.sleep(wait_seconds)
-            else:
-                print(f"    x Gemini enrichment failed: HTTP {e.code} - {err_body}")
-                return {}
-        except Exception as e:
-            print(f"    x Gemini enrichment failed: {e}")
-            return {}
+                    # 5s delay = max 12 RPM (safely under gemini-3.5-flash-lite's 15 RPM limit)
+                    time.sleep(5)
+                    return enriched
+
+            except urllib.error.HTTPError as e:
+                err_body = e.read().decode("utf-8", errors="ignore")
+                if e.code == 429:
+                    # If daily quota (RPD) is exhausted, immediately try next model in list
+                    if "requests per day" in err_body.lower() or "free_tier_requests" in err_body.lower():
+                        print(f"    ! Daily quota reached for {model}, switching model...")
+                        break
+                    # Otherwise it's a per-minute (RPM) limit: wait 20s and retry once
+                    if attempt == 0:
+                        print(f"    ! Per-minute rate limit on {model}. Waiting 20s...")
+                        time.sleep(20)
+                        continue
+                print(f"    x {model} failed: HTTP {e.code}")
+                break
+            except Exception as e:
+                print(f"    x {model} failed: {e}")
+                break
 
     return {}
 
