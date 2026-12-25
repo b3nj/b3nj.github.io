@@ -1787,6 +1787,35 @@
     "previewLink": "http://books.google.com/books?id=WbxsGwAACAAJ&dq=isbn:9782266025300&hl=&cd=1&source=gbs_api",
     "infoLink": "http://books.google.com/books?id=WbxsGwAACAAJ&dq=isbn:9782266025300&hl=&source=gbs_api",
     "canonicalVolumeLink": "https://books.google.com/books/about/Le_Masque_de_Cthulhu.html?hl=&id=WbxsGwAACAAJ",
-    "lookupSource": "google"
+    "lookupSource": "google",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Le Masque de Cthulhu est un recueil de nouvelles qui s'inscrit dans le célèbre Mythe de Cthulhu, fondé par H.P. Lovecraft et étendu par son disciple et ami August Derleth. L'œuvre plonge les lecteurs dans des enquêtes terrifiantes où des protagonistes ordinaires découvrent l'existence d'entités cosmiques anciennes et malveillantes qui échappent à toute compréhension humaine. À travers des manuscrits retrouvés, des rituels occultes et des secrets enfouis, le livre explore la fragilité de la raison face à des horreurs cosmiques insondables.",
+      "categories": [
+        "Fantastique",
+        "Horreur",
+        "Science-fiction",
+        "Nouvelles"
+      ],
+      "themes": [
+        "L'horreur cosmique",
+        "La folie et la fragilité de l'esprit humain",
+        "Les civilisations anciennes et oubliées",
+        "L'occultisme et les cultes secrets"
+      ],
+      "key_takeaways": [
+        "L'expansion magistrale du Mythe de Cthulhu initié par Lovecraft et structuré par Derleth.",
+        "Une atmosphère oppressante et un suspense psychologique menant inévitablement à la démence.",
+        "L'exploration de la petitesse de l'humanité face à des dieux cosmiques indifférents à son sort."
+      ],
+      "similar_books": [
+        "Le Necronomicon - Howard Phillips Lovecraft",
+        "L'Appel de Cthulhu - Howard Phillips Lovecraft",
+        "Les Montagnes hallucinées - Howard Phillips Lovecraft"
+      ],
+      "author_bio": "Howard Phillips Lovecraft était un écrivain américain visionnaire, reconnu comme l'un des maîtres incontestés de la littérature d'horreur et fantastique du XXe siècle. August William Derleth fut son principal disciple, éditeur et continuateur, ayant grandement contribué à structurer et à populariser le Mythe de Cthulhu après la mort de Lovecraft."
+    },
+    "slug": "le-masque-de-cthulhu",
+    "cover_local": "/books/le-masque-de-cthulhu/cover.jpg"
   }
 ]
