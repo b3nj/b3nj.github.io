@@ -46,3 +46,49 @@
   color: #666;
   margin: 0;
 }
+
+/* Book detail page layout */
+.book-detail {
+  max-width: 750px;
+  line-height: 1.6;
+}
+
+.book-detail .book-cover {
+  max-width: 200px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  margin-bottom: 1rem;
+}
+
+.book-detail .subtitle {
+  font-size: 1.15rem;
+  color: #555;
+  margin-top: 0;
+}
+
+.book-description,
+.book-takeaways,
+.book-author-bio,
+.book-similar {
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #eee;
+}
+
+.book-detail h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.book-takeaways ul,
+.book-similar ul {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.book-takeaways li,
+.book-similar li {
+  margin-bottom: 0.4rem;
+}
