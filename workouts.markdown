@@ -33,15 +33,15 @@ permalink: /workouts/
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| Last 28 days | 40 | 51 h 09 | 57.8 | 22685 |
-| Previous 28 days | 43 | 50 h 18 | 55.7 | 21974 |
+| Last 28 days | 37 | 49 h 14 | 56.6 | 22053 |
+| Previous 28 days | 45 | 50 h 39 | 54.9 | 22007 |
 
 ## Year to date
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
 | 2026 | 499 | 687 h 30 | 978.5 | 306306 |
-| 2025 | 538 | 665 h 53 | 1002.4 | 308590 |
+| 2025 | 539 | 667 h 34 | 1003.5 | 309170 |
 
 ## Intensity
 
