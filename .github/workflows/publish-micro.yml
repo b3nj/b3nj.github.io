@@ -23,7 +23,7 @@ jobs:
           IMAGE_EXT: ${{ github.event.client_payload.image_ext }}
         run: |
           python3 -c '
-          import os, base64
+          import os, re, base64
           from datetime import datetime, timezone
 
           now = datetime.now(timezone.utc)
@@ -34,8 +34,18 @@ jobs:
           img_b64 = os.environ.get("IMAGE_B64", "").strip()
           img_ext = os.environ.get("IMAGE_EXT", "jpg").strip() or "jpg"
 
+          # Convertit les URLs (avec ou sans https://) en vrais liens Markdown
+          def linkify(match):
+              url = match.group(0)
+              href = url if url.startswith(("http://", "https://")) else f"https://{url}"
+              return f"[{url}]({href})"
+
+          url_pattern = r"(?<!\]\()(?<!\w)(?:https?://)?(?:www\.)?[a-zA-Z0-9-]+\.[a-zA-Z]{2,}(?:/[^\s<>\)\]]*)?"
+          text = re.sub(url_pattern, linkify, text)
+
+          # Détection automatique de la catégorie
           category = "note"
-          if any(k in text.lower() for k in ["wordle", "connections", "sudoku", "strands", "🟩", "🟨", "⬛"]):
+          if any(k in text.lower() for k in ["sutom", "wordle", "connections", "sudoku", "strands", "🟥", "🟡", "🟦", "🟩", "🟨", "⬛"]):
               category = "game"
           elif img_b64 and not text:
               category = "photo"
