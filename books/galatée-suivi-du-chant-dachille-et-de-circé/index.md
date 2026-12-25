@@ -16,7 +16,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782266338028'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb47513026x
-thumbnail: https://covers.openlibrary.org/b/9782266338028-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782266338028-L.jpg
 slug: galatée-suivi-du-chant-dachille-et-de-circé
 ---
 

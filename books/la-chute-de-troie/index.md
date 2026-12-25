@@ -24,7 +24,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344020647'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45587709d
-thumbnail: https://covers.openlibrary.org/b/9782344020647-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344020647-L.jpg
 slug: la-chute-de-troie
 ---
 

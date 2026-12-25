@@ -22,7 +22,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344011942'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45796198h
-thumbnail: https://covers.openlibrary.org/b/9782344011942-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344011942-L.jpg
 slug: circé-la-magicienne
 ---
 

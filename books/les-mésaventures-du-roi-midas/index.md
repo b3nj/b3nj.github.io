@@ -26,7 +26,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344010761'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45620856f
-thumbnail: https://covers.openlibrary.org/b/9782344010761-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344010761-L.jpg
 slug: les-mésaventures-du-roi-midas
 ---
 

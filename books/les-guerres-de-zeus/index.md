@@ -23,7 +23,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344040867'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb46875454c
-thumbnail: https://covers.openlibrary.org/b/9782344040867-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344040867-L.jpg
 slug: les-guerres-de-zeus
 ---
 

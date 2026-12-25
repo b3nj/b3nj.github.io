@@ -16,7 +16,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344022542'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb46538797v
-thumbnail: https://covers.openlibrary.org/b/9782344022542-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344022542-L.jpg
 slug: la-ruse-de-pénélope
 ---
 

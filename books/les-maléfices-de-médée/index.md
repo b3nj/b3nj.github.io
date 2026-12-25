@@ -25,7 +25,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344023877'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45712711n
-thumbnail: https://covers.openlibrary.org/b/9782344023877-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344023877-L.jpg
 slug: les-maléfices-de-médée
 ---
 

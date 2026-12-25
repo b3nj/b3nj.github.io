@@ -26,7 +26,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344014226'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb457483975
-thumbnail: https://covers.openlibrary.org/b/9782344014226-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344014226-L.jpg
 slug: orphée-et-eurydice-précédé-de-déméter-et-perséphone
 ---
 

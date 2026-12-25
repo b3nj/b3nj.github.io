@@ -21,7 +21,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344001653'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb453571716
-thumbnail: https://covers.openlibrary.org/b/9782344001653-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344001653-L.jpg
 slug: la-colère-de-poséidon
 ---
 

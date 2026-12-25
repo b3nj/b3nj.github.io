@@ -21,7 +21,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344011935'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45357092w
-thumbnail: https://covers.openlibrary.org/b/9782344011935-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344011935-L.jpg
 slug: la-guerre-des-dieux
 ---
 

@@ -25,7 +25,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344001639'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb453933034
-thumbnail: https://covers.openlibrary.org/b/9782344001639-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344001639-L.jpg
 slug: la-naissance-des-dieux
 ---
 

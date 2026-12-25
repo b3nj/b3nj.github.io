@@ -25,7 +25,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344012598'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45393331c
-thumbnail: https://covers.openlibrary.org/b/9782344012598-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344012598-L.jpg
 slug: antigone
 ---
 

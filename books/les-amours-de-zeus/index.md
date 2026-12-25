@@ -19,7 +19,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344040850'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb47074526x
-thumbnail: https://covers.openlibrary.org/b/9782344040850-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344040850-L.jpg
 slug: les-amours-de-zeus
 ---
 

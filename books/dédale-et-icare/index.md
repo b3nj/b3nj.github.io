@@ -24,7 +24,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344014196'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45580893q
-thumbnail: https://covers.openlibrary.org/b/9782344014196-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344014196-L.jpg
 slug: dédale-et-icare
 ---
 

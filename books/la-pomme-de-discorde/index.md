@@ -24,7 +24,7 @@ similar_books: []
 author_bio: ''
 isbn: '9782344001660'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45119769m
-thumbnail: https://covers.openlibrary.org/b/9782344001660-L.jpg
+thumbnail: https://covers.openlibrary.org/b/isbn/9782344001660-L.jpg
 slug: la-pomme-de-discorde
 ---
 
