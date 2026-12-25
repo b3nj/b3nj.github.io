@@ -1702,5 +1702,28 @@
     },
     "slug": "la-chose-des-ténèbres-éd-intégrale-h-p-lovecraft-et-a-derleth-traduit-de-laméricain-par-claude-gilbert-et-claude-boland-maskens",
     "cover_local": "/books/la-chose-des-ténèbres-éd-intégrale-h-p-lovecraft-et-a-derleth-traduit-de-laméricain-par-claude-gilbert-et-claude-boland-maskens/cover.jpg"
+  },
+  {
+    "title": "D Bloodmoney",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "Éditions J'ai lu",
+    "publishedDate": "1974",
+    "pageCount": 312,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2277115630"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782277115632"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb34561314s",
+    "lookupSource": "bnf",
+    "description": "Les bombes étaient finalement tombées. Malgré l'équilibre de la terreur, un jour un homme avait été assez fou pour appuyer sur le bouton. Cependant, dans ce coin perdu de Californie, la vie continuait : pour Bonny Keller que six ans d'analyse n'avait pas réussi à rééquilibrer ; pour Bruno Bluthgeld, l'un des responsables de la grande Catastrophe ; pour Hoppy, le phocomèle, l'ancien bébé thalidomide... doté de pouvoirs supranormaux. Elle continuait pour Walt Dangerfield, l'astronaute expédié vers Mars, mais dont la cabine s'était satellisée autour de la Terre. Là, à l'abri des radiations, il s'était transformé en une sorte de superdisc-jockey dont l'écoute était devenue une drogue pour tous les survivants. Mais peut-on réellement survivre dans un monde radioactif ?"
   }
 ]
