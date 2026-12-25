@@ -1,0 +1,30 @@
+{
+  "data" : {
+    "metrics" : [
+      {
+        "units" : "count\/min",
+        "data" : [
+          {
+            "Max" : 113,
+            "date" : "2026-12-25 00:00:00 +0100",
+            "Min" : 67,
+            "Avg" : 90.308489199368097,
+            "source" : "Apple Watch de Benjamin"
+          }
+        ],
+        "name" : "heart_rate"
+      },
+      {
+        "name" : "physical_effort",
+        "units" : "kcal\/hr·kg",
+        "data" : [
+          {
+            "date" : "2026-12-25 00:00:00 +0100",
+            "qty" : 3.8298136765912454,
+            "source" : "Apple Watch de Benjamin"
+          }
+        ]
+      }
+    ]
+  }
+}
