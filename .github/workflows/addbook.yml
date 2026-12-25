@@ -29,6 +29,8 @@ jobs:
       run: pip install pyyaml
 
     - name: Generate book pages
+      env:
+        GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       run: |
         python3 scripts/generate_book_pages.py
         echo "Books folder contents:"
