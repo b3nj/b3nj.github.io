@@ -661,6 +661,8 @@
     "imageLinks": {
       "smallThumbnail": "https://books.google.com/books/content?id=7qlTmwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
       "thumbnail": "https://books.google.com/books/content?id=7qlTmwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
-    }
+    },
+    "slug": "substance-mort",
+    "cover_local": "/books/substance-mort/cover.jpg"
   }
 ]

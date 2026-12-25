@@ -10,8 +10,13 @@ pages: 311
 description: ''
 language: fr
 categories: []
+themes: []
+key_takeaways: []
+similar_books: []
+author_bio: ''
 isbn: '9782253106951'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb474419898
-thumbnail: https://covers.openlibrary.org/b/isbn/9782253106951-M.jpg
+thumbnail: https://covers.openlibrary.org/b/9782253106951-L.jpg
 slug: piranèse
 ---
+

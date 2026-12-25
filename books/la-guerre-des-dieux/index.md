@@ -15,8 +15,14 @@ description: '"Pour mettre un terme aux combats qui s''éternisent, grecs et tro
 language: fr
 categories:
 - Mythology, Greek
+themes: []
+key_takeaways: []
+similar_books: []
+author_bio: ''
 isbn: '9782344011935'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45357092w
-thumbnail: https://covers.openlibrary.org/b/isbn/9782344011935-M.jpg
+thumbnail: https://covers.openlibrary.org/b/9782344011935-L.jpg
 slug: la-guerre-des-dieux
 ---
+
+"Pour mettre un terme aux combats qui s'éternisent, grecs et troyens décident d'envoyer chacun leur champion respectif : Ajax et Hector. Mais les deux héros, de force égale, n'arrivent pas à se départager. L'issue de la guerre de Troie semble bien incertaine, surtout qu'Achille refuse toujours d'aller se battre... et que les dieux n'ont pas fini de venir y régler leurs querelles personnelles."--Éditeur.
