@@ -35,8 +35,12 @@ layout: page
   <p><strong>ISBN:</strong> {{ page.isbn }}</p>
   {% endif %}
 
-  {% if page.categories %}
+  {% if page.categories and page.categories.size > 0 %}
   <p><strong>Categories:</strong> {{ page.categories | join: ", " }}</p>
+  {% endif %}
+
+  {% if page.themes and page.themes.size > 0 %}
+  <p><strong>Themes:</strong> {{ page.themes | join: ", " }}</p>
   {% endif %}
 
   {% if page.language and page.language != "" %}
@@ -44,7 +48,39 @@ layout: page
   {% endif %}
 
   {% if page.description and page.description != "" %}
-  <p class="book-description">{{ page.description }}</p>
+  <div class="book-description">
+    <h2>Synopsis</h2>
+    {{ page.description | newline_to_br }}
+  </div>
+  {% endif %}
+
+  {% if page.key_takeaways and page.key_takeaways.size > 0 %}
+  <div class="book-takeaways">
+    <h2>Key Takeaways</h2>
+    <ul>
+      {% for item in page.key_takeaways %}
+      <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  {% if page.author_bio and page.author_bio != "" %}
+  <div class="book-author-bio">
+    <h2>About the Author{% if page.authors.size > 1 %}s{% endif %}</h2>
+    <p>{{ page.author_bio }}</p>
+  </div>
+  {% endif %}
+
+  {% if page.similar_books and page.similar_books.size > 0 %}
+  <div class="book-similar">
+    <h2>Similar Books</h2>
+    <ul>
+      {% for similar in page.similar_books %}
+      <li>{{ similar }}</li>
+      {% endfor %}
+    </ul>
+  </div>
   {% endif %}
 
   {% if page.canonical and page.canonical != "" %}
