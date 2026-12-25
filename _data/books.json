@@ -1841,7 +1841,36 @@
     "lookupSource": "bnf",
     "description": "Il fût un temps où cette ville était au centre du monde. Un temps où sa puissance se nourrissait du sang et du fer. Mais aujourd'hui elle n'est plus que rouille et elle attend la ruine. C'est un territoire parfait pour Willie Flambeaux et Randi Wade. Lui est agent de recouvrement, elle, détective. Mais lorsqu'une série de meurtres particulièrement atroces ensanglante cette ville qu'ils croyaient si bien connaître, ce n'est plus dans dans le labyrinthe des rues qu'ils auront à mener l'enquête, mais dans les recoins les plus sombres de leurs propres passés. Là où se cachent leurs plus grandes peurs.",
     "slug": "skin-trade",
-    "cover_local": "/books/skin-trade/cover.jpg"
+    "cover_local": "/books/skin-trade/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cette novella sombre et captivante, l'auteur nous plonge dans une ville moderne où rôde une terrifiante menace surnaturelle. Willie Garin, un ancien catcheur reconverti en détective privé, se retrouve mêlé à une série de meurtres sauvages présentant des caractéristiques étrangement animales et mutilées. Alors que l'enquête progresse, il découvre l'existence d'une meute de loups-garous locaux, dirigée par des figures puissantes et tourmentées.\n\nParallèlement, Randi Wade, une détective de police endeuillée par la mort mystérieuse de son père, croise la route de Willie dans sa quête obsessionnelle de vérité. Ensemble, ils doivent naviguer entre les rivalités sanglantes des clans de lycanthropes et la corruption humaine pour arrêter un prédateur impitoyable. Ce récit fusionne habilement les codes du roman noir traditionnel avec le fantastique horrifique.",
+      "categories": [
+        "Fantastique",
+        "Roman noir",
+        "Horreur",
+        "Thriller",
+        "Fiction spéculative"
+      ],
+      "themes": [
+        "La lycanthropie et les créatures surnaturelles",
+        "L'enquête et le mystère policier",
+        "Le deuil et la vengeance",
+        "La corruption et la violence urbaine",
+        "La loyauté et les dynamiques de meute"
+      ],
+      "key_takeaways": [
+        "Une fusion réussie entre l'ambiance sombre du roman noir et les éléments du fantastique horrifique.",
+        "Une exploration nuancée de la monstruosité, brouillant la frontière entre les bêtes et les humains.",
+        "Une construction narrative rythmée portée par des personnages principaux résilients et complexes."
+      ],
+      "similar_books": [
+        "Chien de la lune - Jim Butcher",
+        "Les dossiers Dresden : Tempête de foudre - Jim Butcher",
+        "du sang sur la banquise - Dan Simmons"
+      ],
+      "author_bio": "George R. R. Martin est un auteur américain mondialement célèbre, principalement connu pour sa série épique de fantasy Le Trône de Fer. Il a également écrit de nombreuses nouvelles et romans acclamés dans les genres de la science-fiction et du fantastique."
+    }
   },
   {
     "title": "Confessions d'un barjo",
@@ -1879,7 +1908,33 @@
     "canonicalVolumeLink": "https://books.google.com/books/about/Confessions_d_un_barjo.html?hl=&id=bUOrGAAACAAJ",
     "lookupSource": "google",
     "slug": "confessions-dun-barjo",
-    "cover_local": "/books/confessions-dun-barjo/cover.jpg"
+    "cover_local": "/books/confessions-dun-barjo/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "« Confessions d'un barjo » suit le quotidien de Jack Palmer, un homme qui vient s'installer chez sa sœur et son beau-frère,eny un personnage excentrique et marginal surnommé le « barjo ». Alors que la vie semble suivre un cours presque normal fait de petits rituels domestiques et de tensions familiales, la vision du monde singulière de l'hôte commence à contaminer son entourage. Le roman explore la fragile frontière entre la raison et la folie à travers le regard faussement naïf de son narrateur.",
+      "categories": [
+        "Roman",
+        "Fiction psychologique",
+        "Littérature américaine"
+      ],
+      "themes": [
+        "La folie et la normalité",
+        "Les relations familiales",
+        "L'exclusion sociale",
+        "La perception de la réalité"
+      ],
+      "key_takeaways": [
+        "Une incursion rare de Philip K. Dick dans le domaine du roman réaliste hors de la science-fiction.",
+        "Une analyse caustique et touchante de la normalité bourgeoise vue à travers les yeux d'un marginal.",
+        "Une maîtrise remarquable de l'ambiguïté psychologique et de l'instabilité des personnages."
+      ],
+      "similar_books": [
+        "La Vrille - Philip K. Dick",
+        "L'Attrape-cœurs - J.D. Salinger",
+        "La Route de Fleury - Philip K. Dick"
+      ],
+      "author_bio": "Philip K. Dick (1928-1982) est un auteur américain majeur, mondialement reconnu pour ses contributions révolutionnaires à la science-fiction et ses explorations de la nature de la réalité. Janine Hérisson est la traductrice française reconnue pour son travail sur cette œuvre."
+    }
   },
   {
     "title": "Au service du maître",
@@ -1902,6 +1957,37 @@
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb350610534",
     "lookupSource": "bnf",
-    "subtitle": "nouvelles"
+    "subtitle": "nouvelles",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans un futur ravagé par une guerre nucléaire, la Terre a été conquise par les Mystes, une race extraterrestre énigmatique dotée de pouvoirs psioniques supérieurs. L'histoire suit Joe Fernwright, un artisan spécialisé dans la réparation de céramiques anciennes, qui mène une existence terne et désabusée sous le joug de ces nouveaux maîtres. Sollicité pour une mission délicate par les autorités extraterrestres, il se retrouve impliqué dans des intrigues politiques complexes et des luttes de pouvoir qui le dépassent complètement. \n\nAu fil de ses pérégrinations, Joe découvre que les Mystes ne sont pas aussi infaillibles qu'ils le prétendent et qu'ils sont eux-mêmes prisonniers de leurs propres contradictions et d'une guerre civile larvée. Entre manipulations temporelles, réalités altérées et objets d'art chargés de mystère, le roman explore la condition des humains réduits à l'servitude. Philip K. Dick tisse une toile narrative où l'identité, la perception de la réalité et la résistance psychologique sont mises à rude épreuve sans jamais révéler l'issue finale de cette confrontation inégale.",
+      "categories": [
+        "Science-fiction",
+        "Roman",
+        "Cyberpunk et Anticipation",
+        "Fiction spéculative"
+      ],
+      "themes": [
+        "L'alienation et la servitude",
+        "La manipulation de la réalité",
+        "La résistance face à l'oppression",
+        "L'art et la restauration"
+      ],
+      "key_takeaways": [
+        "Une exploration profonde de la psychologie humaine face à l'occupation extraterrestre.",
+        "L'utilisation caractéristique de la paranoïa et du doute sur la nature de la réalité.",
+        "Une réflexion sur la valeur de l'art et de l'artisanat dans un monde technologique décadent."
+      ],
+      "similar_books": [
+        "Le Maître du Haut Château - Philip K. Dick",
+        "Ubik - Philip K. Dick",
+        "Les Clans de la lune alphane - Philip K. Dick"
+      ],
+      "author_bio": "Philip K. Dick (1928-1982) est l'un des auteurs de science-fiction les plus influent et visionnaires du XXe siècle. Son œuvre explore constamment les thèmes de la paranoïa, de la nature de la réalité et de l'identité humaine à travers des romans et nouvelles devenus cultes.",
+      "isbn": "9782207304976",
+      "title": "Au service du maître"
+    },
+    "slug": "au-service-du-maître",
+    "cover_local": "/books/au-service-du-maître/cover.jpg"
   }
 ]
