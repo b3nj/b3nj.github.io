@@ -1423,7 +1423,34 @@
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb349740613",
     "lookupSource": "bnf",
     "slug": "au-bout-du-labyrinthe",
-    "cover_local": "/books/au-bout-du-labyrinthe/cover.jpg"
+    "cover_local": "/books/au-bout-du-labyrinthe/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans ce recueil de nouvelles fascinant, Philip K. Dick explore les frontières mouvantes de la réalité et de la perception à travers des récits où le quotidien bascule souvent dans l'étrange. Les personnages se retrouvent confrontés à des mondes illusoires, des technologies aliénantes et des questionnements existentiels profonds qui remettent en cause la nature même de leur existence. Fidèle au style unique de l'auteur, chaque histoire agit comme un labyrinthe psychologique et philosophique, tenant le lecteur en haleine sans jamais lui offrir de repères absolus.\n\nÀ travers ces voyages aux confins de la science-fiction, l'œuvre met en scène des citoyens ordinaires propulsés dans des situations extraordinaires où la paranoïa et le doute sont rois. Qu'il s'agisse de réalités alternatives ou de manipulations mentales, Dick dresse un portrait saisissant des angoisses modernes tout en préservant le suspense et l'ingéniosité de ses intrigues. Ce recueil s'impose ainsi comme une exploration incontournable des obsessions littéraires du maître de la SF, captivant du début jusqu'à la dernière page.",
+      "categories": [
+        "Science-fiction",
+        "Nouvelles",
+        "Littérature américaine",
+        "Cyberpunk et anticipations"
+      ],
+      "themes": [
+        "La nature de la réalité",
+        "La paranoïa",
+        "L'illusion et la manipulation",
+        "L'identité humaine"
+      ],
+      "key_takeaways": [
+        "Une maîtrise remarquable de l'art de la nouvelle pour installer une atmosphère paranoïaque en peu de pages.",
+        "Une remise en question constante de la perception sensorielle et de la notion de vérité objective.",
+        "La présence de protagonistes ordinaires luttant contre des systèmes ou des réalités qui les dépassent."
+      ],
+      "similar_books": [
+        "Ubik - Philip K. Dick",
+        "Chroniques du Pays de Quant - John Brunner",
+        "Histoires de cosmos - Isaac Asimov"
+      ],
+      "author_bio": "Philip K. Dick (1928-1982) est l'un des auteurs de science-fiction les plus influent du XXe siècle, célèbre pour ses explorations visionnaires de la conscience et de la réalité. Ses œuvres majeures, souvent adaptées au cinéma, interrogent inlassablement les frontières de l'humanité face à la technologie et aux illusions."
+    }
   },
   {
     "title": "Je suis d'ailleurs",
@@ -1561,6 +1588,35 @@
     "subtitle": "Légendes du mythe de Cthulhu",
     "categories": [
       "Horror tales, American"
-    ]
+    ],
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cette édition intégrale regroupe des textes fondateurs et des nouvelles inspirées de l'œuvre d'H. P. Lovecraft, souvent complétées ou structurées avec l'aide d'August Derleth. Le volume tourne autour du mythe de Cthulhu, une divinité cosmique monstrueuse endormie dans la cité engloutie de R'lyeh, dont la simple évocation menace la santé mentale des mortels. À travers les enquêtes de protagonistes curieux et souvent imprudents, le recueil explore des manuscrits interdits, des cultes secrets et des révélations terrifiantes sur l'insignifiance de l'humanité face à l'immensité de l'univers.\n\nLes récits plongent le lecteur dans une atmosphère anxiogène où la science et la raison se heurtent à des forces ancestrales et incompréhensibles. Qu'il s'agisse de vestiges d'une civilisation préhumaine ou de manifestations de grands anciens, chaque histoire bâtit patiemment un sentiment de malaise croissant. L'écriture évocatrice de Lovecraft, magnifiée par la traduction de Claude Gilbert, installe un suspense psychologique durable sans jamais dévoiler prématurément le dénouement fatal qui guette les investigateurs de l'occulte.",
+      "categories": [
+        "Fantastique",
+        "Horreur",
+        "Science-fiction",
+        "Littérature américaine"
+      ],
+      "themes": [
+        "Le mythe de Cthulhu",
+        "Cosmologie terrifiante et insignifiance humaine",
+        "Folie et santé mentale",
+        "Savoirs occultes et mystères ancestraux"
+      ],
+      "key_takeaways": [
+        "Une atmosphère psychologique oppressante bâtie sur la peur de l'inconnu et du cosmos.",
+        "L'exploration d'une mythologie cohérente centrée sur des entités cosmiques antérieures à l'humanité.",
+        "L'utilisation de documents retrouvés, de journaux et de récits enchâssés pour renforcer le réalisme de l'horreur."
+      ],
+      "similar_books": [
+        "Les Montagnes hallucinées - H. P. Lovecraft",
+        "Le Necronomicon - H. P. Lovecraft",
+        "Le Roi en jaune - Robert W. Chambers"
+      ],
+      "author_bio": "Howard Phillips Lovecraft (1890-1937) est un écrivain américain visionnaire, reconnu comme le maître de la nouvelle d'horreur et du fantastique cosmique. August Derleth (1909-1971), son ami et fervent éditeur, a contribué à structurer et à perpétuer le célèbre « mythe de Cthulhu » après la mort de Lovecraft."
+    },
+    "slug": "lappel-du-cthulhu-éd-intégrale-h-p-lovecraft-et-a-derleth-traduit-de-laméricain-par-claude-gilbert",
+    "cover_local": "/books/lappel-du-cthulhu-éd-intégrale-h-p-lovecraft-et-a-derleth-traduit-de-laméricain-par-claude-gilbert/cover.jpg"
   }
 ]
