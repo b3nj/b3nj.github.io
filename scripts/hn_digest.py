@@ -22,9 +22,9 @@ import time
 import requests
 from google import genai
 
-HN_API = "https://firebaseio.com"
-TELEGRAM_API = "https://telegram.org{token}/sendMessage"
-JINA_READER = "https://jina.ai{url}"
+HN_API = "https://hacker-news.firebaseio.com/v0"
+TELEGRAM_API = "https://api.telegram.org/bot{token}/sendMessage"
+JINA_READER = "https://r.jina.ai/{url}"
 
 
 def get_item(item_id):
@@ -94,7 +94,7 @@ def md_escape(text):
 
 
 def hn_link(s):
-    return f"https://ycombinator.com{s['id']}"
+    return f"https://news.ycombinator.com/item?id={s['id']}"
 
 
 def build_markdown(stories, today):
