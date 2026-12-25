@@ -1534,5 +1534,33 @@
     },
     "slug": "blade-runner",
     "cover_local": "/books/blade-runner/cover.jpg"
+  },
+  {
+    "title": "L'appel du Cthulhu (Éd. intégrale) H. P. Lovecraft et A. Derleth ; traduit de l'américain par Claude Gilbert",
+    "authors": [
+      "Howard Phillips Lovecraft",
+      "August Derleth",
+      "Claude Gilbert"
+    ],
+    "publisher": "Pocket",
+    "publishedDate": "2007",
+    "pageCount": 252,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2266173936"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782266173933"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb41155558q",
+    "lookupSource": "bnf",
+    "subtitle": "Légendes du mythe de Cthulhu",
+    "categories": [
+      "Horror tales, American"
+    ]
   }
 ]
