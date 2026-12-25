@@ -2040,5 +2040,28 @@
     },
     "slug": "le-passager-sans-visage",
     "cover_local": "/books/le-passager-sans-visage/cover.jpg"
+  },
+  {
+    "title": "Labyrinthes",
+    "authors": [
+      "Franck Thilliez"
+    ],
+    "publisher": "Pocket",
+    "publishedDate": "2023",
+    "pageCount": 404,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782266332576"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2266332570"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb47279274h",
+    "lookupSource": "bnf",
+    "subtitle": "Roman"
   }
 ]
