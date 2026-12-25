@@ -650,7 +650,34 @@
     "pageCount": 56,
     "description": "Au royaume de Trézène, le jeune, beau et brillant Thésée apprend qu'il n'est pas que le fils de Poséidon, mais aussi celui d'Égée, souverain d'Athènes. Alors qu'il se rend à pied à la cité mythique, il terrasse en chemin une multitude de monstres, devenant une légende avant même d'atteindre son but. Mais lorsqu'il rencontre enfin son père, il découvre que celui-ci est la proie d'un odieux chantage. Tous les neuf ans, Minos, roi de Crète, exige d'Égée un sacrifice pour lui épargner la colère de Zeus : sept jeunes hommes et sept jeunes filles doivent être jetés en pâture au Minotaure au cœur du Labyrinthe. Pour y mettre un terme, Thésée est prêt à affronter la redoutable créature. Son plus grand défi l'attend...",
     "slug": "thésée-et-le-minotaure",
-    "cover_local": "/books/thésée-et-le-minotaure/cover.jpg"
+    "cover_local": "/books/thésée-et-le-minotaure/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cet ouvrage revisite le célèbre mythe de Thésée, depuis sa jeunesse marquée par la découverte de son ascendance royale jusqu'à son départ courageux pour la Crète. Le jeune héros accepte de se porter volontaire pour affronter la terrible créature enfermée dans le labyrinthe de Dédale, espérant ainsi libérer Athènes du tribut sanglant imposé par le roi Minos.\n\nAu fil de son périple, le récit met en lumière les alliances divines et humaines qui guident ses pas, notamment l'aide précieuse de la princesse Ariane et de son fil salvateur. Entre machinations politiques, monstres légendaires et quête d'identité, cette bande dessinée offre une immersion visuelle et narrative captivante au cœur de la mythologie grecque.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Jeunesse",
+        "Fantastique"
+      ],
+      "themes": [
+        "Le courage face à l'inconnu",
+        "Le destin et la destinée",
+        "L'aide et la trahison",
+        "Le passage de l'adolescence à l'âge adulte"
+      ],
+      "key_takeaways": [
+        "Une adaptation moderne et accessible d'un mythe fondateur classique.",
+        "Une mise en valeur graphique soignée qui dynamise le récit mythologique.",
+        "Un équilibre réussi entre l'action héroïque et la complexité des relations entre les dieux et les hommes."
+      ],
+      "similar_books": [
+        "Ulysse - Clotilde Bruneau",
+        "Persée et la Gorgone Méduse - Clotilde Bruneau",
+        "Les Travaux d'Héraclès - Luc Ferry"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée, reconnue pour son travail d'adaptation des grands mythes et figures historiques. Elle insuffle une dynamique moderne et narrative aux récits classiques à travers plusieurs collections à succès."
+    }
   },
   {
     "title": "Prométhée et la boîte de Pandore",
@@ -1344,7 +1371,35 @@
       "Fiction"
     ],
     "slug": "par-delà-le-mur-du-sommeil",
-    "cover_local": "/books/par-delà-le-mur-du-sommeil/cover.jpg"
+    "cover_local": "/books/par-delà-le-mur-du-sommeil/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Ce recueil de nouvelles plonge le lecteur dans l'univers singulier et angoissant de Howard Phillips Lovecraft, où l'humanité fait face à l'insignifiance de son existence face à des forces cosmiques insondables. À travers plusieurs récits emblématiques, dont la nouvelle éponyme, l'auteur explore les frontières poreuses entre la réalité éveillée, le mysticisme des songes et des dimensions extraterrestres terrifiantes. Les protagonistes, souvent des hommes de science ou des esprits curieux, se trouvent confrontés à des découvertes qui ébranlent leur raison et révèlent des vérités occultes sur l'histoire de l'univers.",
+      "categories": [
+        "Fantastique",
+        "Science-fiction",
+        "Horreur",
+        "Littérature américaine",
+        "Nouvelles"
+      ],
+      "themes": [
+        "L'horreur cosmique",
+        "Les frontières du rêve",
+        "La folie et la raison",
+        "L'insignifiance humaine"
+      ],
+      "key_takeaways": [
+        "Une exploration pionnière des thèmes du rêve et de l'interdimensionnalité dans la littérature fantastique.",
+        "L'instauration progressive du mythe de Cthulhu et d'une mythologie cosmique cohérente et terrifiante.",
+        "Un style littéraire riche et évocateur qui privilégie l'atmosphère psychologique et l'effroi suggéré."
+      ],
+      "similar_books": [
+        "Le Necronomicon - Howard Phillips Lovecraft",
+        "Le Roi en jaune - Robert W. Chambers",
+        "Histoires extraordinaires - Edgar Allan Poe"
+      ],
+      "author_bio": "Howard Phillips Lovecraft (1890-1937) est un écrivain américain considéré comme l'un des maîtres de la littérature d'horreur et fantastique moderne. Il a révolutionné le genre en créant le cosmicisme, un courant littéraire où l'humanité est dominée par des entités cosmiques malveillantes et indifférentes."
+    }
   },
   {
     "title": "Au bout du labyrinthe",
@@ -1396,7 +1451,34 @@
       "Fiction"
     ],
     "slug": "je-suis-dailleurs",
-    "cover_local": "/books/je-suis-dailleurs/cover.jpg"
+    "cover_local": "/books/je-suis-dailleurs/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Ce recueil de nouvelles rassemble plusieurs textes emblématiques de Howard Phillips Lovecraft, mettant en avant son style unique mêlant horreur cosmique, fantastique et science-fiction. À travers des récits où des protagonistes ordinaires font face à des vérités terrifiantes sur l'univers et sur leur propre ascendance, l'œuvre explore la fragilité de la raison humaine face au Grand Tout. Le lecteur est ainsi plongé dans des ambiances sombres et oppressantes, caractéristiques du mythe de Cthulhu et des mythes lovecraftiens.\n\nLe titre éponyme, « Je suis d'ailleurs », illustre parfaitement le sentiment d'aliénation et de marginalité qui habite les personnages de Lovecraft, souvent incapables de s'intégrer dans une société qui ignore les menaces indicibles qui rôdent dans l'ombre. Sans révéler de dénouements majeurs, ces histoires maintiennent un suspense psychologique intense, fondé sur la peur de l'inconnu et la découverte graduelle de secrets ancestraux menaçant l'humanité. C'est une porte d'entrée idéale pour appréhender la genèse et la profondeur de l'imaginaire cauchemardesque de l'auteur de Providence.",
+      "categories": [
+        "Fantastique",
+        "Horreur",
+        "Science-fiction",
+        "Littérature américaine"
+      ],
+      "themes": [
+        "L'horreur cosmique",
+        "L'aliénation et la folie",
+        "Le savoir interdit",
+        "L'insignifiance de l'humanité"
+      ],
+      "key_takeaways": [
+        "Une atmosphère psychologique oppressante construite par une gradation subtile de la peur.",
+        "L'exploration récurrente du thème de l'atavisme et des origines monstrueuses.",
+        "Une écriture soignée, au vocabulaire recherché, qui donne une illusion de réalisme aux éléments surnaturels."
+      ],
+      "similar_books": [
+        "Le Roi en jaune - Robert W. Chambers",
+        "Mémoires de par-delà le mur du sommeil - Howard Phillips Lovecraft",
+        "Le Grand Dieu Pan - Arthur Machen"
+      ],
+      "author_bio": "Howard Phillips Lovecraft, né en 1890 à Providence et mort en 1937, est un écrivain américain révolutionnaire dans les genres de l'horreur et du fantastique. Il a fondé le mythe de Cthulhu, un univers partagé qui a profondément influencé la pop culture et la littérature fantastique moderne."
+    }
   },
   {
     "title": "Blade runner",
@@ -1422,6 +1504,35 @@
     "description": "Un blade runner, c'est un tueur chargé d'exterminer les androïdes qui s'infiltrent sur terre. Et Rick est le meilleur blade runner de la côte Ouest. Ce qui ne l'empêche pas d'être un tendre : il rêve de remplacer un jour son simulacre (électrique) de mouton par un vrai ! Hors de prix sur une planète où s'éteint la vie animale ! Aussi quand on lui propose une somme fabuleuse pour éliminer de dangereux Nexus 6 signalés en Californie, il fonce... Mais, face à lui, surgit la très belle Rachel. Femme ou androïde ? L'aime-t-il ? Peut-il l'aimer ?",
     "categories": [
       "Robots"
-    ]
+    ],
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans un San Francisco post-apocalyptique ravangé par la radioactivité de la dernière guerre mondiale, la Terre se vide de ses habitants qui partent coloniser les autres planètes. Rick Deckard, un chasseur de primes désabusé, est chargé d'éliminer un groupe d'androïdes de pointe, les Nexus-6, qui se sont enfuis des colonies spatiales pour se cacher incognito parmi les humains. Alors qu'il traque ses cibles, la frontière morale entre les machines dotées d'empathie artificielle et les humains froids commence dangereusement à s'estomper.\n\nTout au long de sa traque, Deckard remet en question sa propre humanité, notamment en raison de l'utilisation du test Voight-Kampff et de sa fascination croissante pour les produits de la corporation Rosen. Entre la gestion d'animaux artificiels devenus des symboles de statut social et la philosophie sombre du mercerisme, le roman explore une quête existentielle poignante. Le récit offre une réflexion magistrale sur ce qui définit réellement l'âme humaine face à la technologie.",
+      "categories": [
+        "Science-fiction",
+        "Cyberpunk",
+        "Roman",
+        "Philosophie"
+      ],
+      "themes": [
+        "La nature de l'humanité et de l'empathie",
+        "L'intelligence artificielle et les androïdes",
+        "La décadence post-apocalyptique",
+        "Le simulacre et la réalité"
+      ],
+      "key_takeaways": [
+        "Une exploration profonde de l'empathie comme critère ultime de distinction entre l'homme et la machine.",
+        "Une critique saisissante d'une société consumériste obsédée par la possession d'animaux, qu'ils soient réels ou artificiels.",
+        "Une atmosphère sombre et mélancolique qui a contribué à poser les bases esthétiques et philosophiques du mouvement cyberpunk."
+      ],
+      "similar_books": [
+        "Ubik - Philip K. Dick",
+        "Lesアンドroïdes rêvent-ils de moutons électriques ? - Philip K. Dick",
+        "Neuromancien - William Gibson"
+      ],
+      "author_bio": "Philip K. Dick était un auteur américain visionnaire, célèbre pour ses contributions majeures au genre de la science-fiction. Son œuvre explore souvent la nature de la réalité, la paranoïa et l'identité humaine à travers de nombreux romans cultes."
+    },
+    "slug": "blade-runner",
+    "cover_local": "/books/blade-runner/cover.jpg"
   }
 ]

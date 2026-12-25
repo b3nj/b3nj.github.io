@@ -17,11 +17,29 @@ description: 'Au royaume de Trézène, le jeune, beau et brillant Thésée appre
   en pâture au Minotaure au cœur du Labyrinthe. Pour y mettre un terme, Thésée est
   prêt à affronter la redoutable créature. Son plus grand défi l''attend...'
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Bande dessinée
+- Mythologie grecque
+- Jeunesse
+- Fantastique
+themes:
+- Le courage face à l'inconnu
+- Le destin et la destinée
+- L'aide et la trahison
+- Le passage de l'adolescence à l'âge adulte
+key_takeaways:
+- Une adaptation moderne et accessible d'un mythe fondateur classique.
+- Une mise en valeur graphique soignée qui dynamise le récit mythologique.
+- Un équilibre réussi entre l'action héroïque et la complexité des relations entre
+  les dieux et les hommes.
+similar_books:
+- Ulysse - Clotilde Bruneau
+- Persée et la Gorgone Méduse - Clotilde Bruneau
+- Les Travaux d'Héraclès - Luc Ferry
+author_bio: Clotilde Bruneau est une scénariste française de bande dessinée, reconnue
+  pour son travail d'adaptation des grands mythes et figures historiques. Elle insuffle
+  une dynamique moderne et narrative aux récits classiques à travers plusieurs collections
+  à succès.
 isbn: '9782344001707'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45154890b
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344001707-L.jpg

@@ -18,10 +18,25 @@ description: '" C''était le reflet vampirique de la pourriture, des temps dispa
 language: fr
 categories:
 - Fiction
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+themes:
+- L'horreur cosmique
+- L'aliénation et la folie
+- Le savoir interdit
+- L'insignifiance de l'humanité
+key_takeaways:
+- Une atmosphère psychologique oppressante construite par une gradation subtile de
+  la peur.
+- L'exploration récurrente du thème de l'atavisme et des origines monstrueuses.
+- Une écriture soignée, au vocabulaire recherché, qui donne une illusion de réalisme
+  aux éléments surnaturels.
+similar_books:
+- Le Roi en jaune - Robert W. Chambers
+- Mémoires de par-delà le mur du sommeil - Howard Phillips Lovecraft
+- Le Grand Dieu Pan - Arthur Machen
+author_bio: Howard Phillips Lovecraft, né en 1890 à Providence et mort en 1937, est
+  un écrivain américain révolutionnaire dans les genres de l'horreur et du fantastique.
+  Il a fondé le mythe de Cthulhu, un univers partagé qui a profondément influencé
+  la pop culture et la littérature fantastique moderne.
 isbn: '9782070421206'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb37714283s
 thumbnail: https://covers.openlibrary.org/b/isbn/9782070421206-L.jpg
