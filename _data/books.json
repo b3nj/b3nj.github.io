@@ -713,6 +713,8 @@
       }
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb349740613",
-    "lookupSource": "bnf"
+    "lookupSource": "bnf",
+    "slug": "au-bout-du-labyrinthe",
+    "cover_local": "/books/au-bout-du-labyrinthe/cover.jpg"
   }
 ]
