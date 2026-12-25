@@ -18,11 +18,28 @@ description: 'Au commencement, il n''y avait que Chaos. Issus du néant primordi
   ? C''est ce que ce nouvel album de la collection " La Sagesse des mythes " raconte
   en revenant aux origines de la création selon la mythologie grecque.'
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Mythologie
+- Bande dessinée
+- Histoire
+- Jeunesse
+themes:
+- Les origines du monde
+- La lutte pour le pouvoir
+- Le panthéon grec
+- Le destin et la fatalité
+key_takeaways:
+- Une adaptation accessible et visuelle des grands mythes fondateurs de la Grèce antique.
+- Une mise en valeur de la complexité des relations familiales et des rivalités entre
+  divinités primordiales.
+- Un graphisme soigné qui sert de passerelle idéale pour découvrir la mythologie classique.
+similar_books:
+- La Sagesse des mythes - Luc Ferry
+- Les Grands Mythes - Jean-Pierre Vernant
+- Percy Jackson - Rick Riordan
+author_bio: Clotilde Bruneau est une scénariste française de bande dessinée, reconnue
+  pour ses adaptations de classiques littéraires et historiques. Elle participe notamment
+  à la collection 'La Sagesse des mythes' dirigée par Luc Ferry.
 isbn: '9782344001639'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb453933034
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344001639-L.jpg

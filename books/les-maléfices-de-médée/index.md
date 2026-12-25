@@ -18,11 +18,29 @@ description: 'Jason et la toison d''or, troisième partie les maléfices de Méd
   dispose d''une alliée de poids : la sorcière Médée, qui n''est autre que... la fille
   du roi ! (payot.ch)'
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Bande dessinée
+- Mythologie grecque
+- Fantastique
+- Fiction historique
+themes:
+- La vengeance
+- La trahison
+- La magie et le merveilleux
+- La passion amoureuse
+key_takeaways:
+- Une relecture moderne et dynamique du mythe classique de Médée.
+- Une mise en valeur de la psychologie complexe d'une héroïne tiraillée entre amour
+  et vengeance.
+- Un graphisme soigné qui plonge le lecteur dans l'ambiance mystique de la Grèce antique.
+similar_books:
+- La Sagesse de mythes - Jason - Luc Ferry
+- Circé - Madeline Miller
+- Le Chant d'Achille - Madeline Miller
+author_bio: Clotilde Bruneau est une scénariste de bande dessinée française reconnue
+  pour son travail d'adaptation des grands textes classiques et mythologiques. Elle
+  collabore régulièrement avec les éditions Glénat, notamment sur la collection à
+  succès "La Sagesse des mythes" dirigée par Luc Ferry.
 isbn: '9782344023877'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45712711n
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344023877-L.jpg

@@ -22,11 +22,28 @@ description: La mort attend tous ceux qui croisent son regard Acrisios, roi d'Ar
   de Louis Leterrier de 2010), le mythe de Persée trouve enfin en BD l'adaptation
   fidèle qu'il mérite !...
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Jeunesse
+- Bande dessinée
+- Mythologie
+- Fantastique
+themes:
+- Le courage et l'héroïsme
+- L'intervention divine
+- La métamorphose et la monstruosité
+- L'accomplissement d'une quête initiatique
+key_takeaways:
+- Une adaptation moderne et accessible des mythes fondateurs de la Grèce antique.
+- Un graphisme soigné et expressif qui dynamise le récit mythologique.
+- Une mise en avant des objets magiques et des attributs des dieux olympiens.
+similar_books:
+- Ulysse et le Cyclope - Clotilde Bruneau
+- Thésée et le Minotaure - Clotilde Bruneau
+- Hercule, l'intégrale des travaux - Luc Ferry
+author_bio: Clotilde Bruneau est une scénariste française spécialisée dans l'adaptation
+  de récits patrimoniaux, de romans et de mythes en bande dessinée. Elle est notamment
+  connue pour sa collaboration sur la collection à succès « La Sagesse des Mythes
+  » dirigée par Luc Ferry.
 isbn: '9782344001691'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45233525k
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344001691-L.jpg

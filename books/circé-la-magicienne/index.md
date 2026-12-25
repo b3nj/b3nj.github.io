@@ -15,11 +15,31 @@ description: Troie est désormais aux mains des Grecs. La guerre aura duré plus
   et son courage seront sans cesse mis à l'épreuve. Car ainsi en ont décidé les dieux...
   (4e de couverture)
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Bande dessinée
+- Mythologie grecque
+- Fantastique
+- Roman graphique
+themes:
+- Émancipation féminine
+- Sorcellerie et pouvoir
+- Exil et solitude
+- Vengeance et justice
+key_takeaways:
+- Une réhabilitation moderne et nuancée de la figure mythologique de Circé, loin des
+  clichés traditionnels.
+- Une mise en valeur de la résilience féminine face à l'adversité et à l'exclusion
+  imposées par les dieux.
+- Un graphisme soigné et immersif qui sert magnifiquement l'ambiance mystique de la
+  Grèce antique.
+similar_books:
+- Circé - Madeline Miller
+- La Sagesse de Marie - Jean-Pierre Gibrat
+- L'Iliade - Alessandro Baricco
+author_bio: Clotilde Bruneau est une scénariste française de bande dessinée reconnue
+  pour son travail d'adaptation de classiques littéraires et de mythes historiques.
+  Elle insuffle une vision moderne et psychologique aux grandes figures du patrimoine
+  culturel à travers ses récits.
 isbn: '9782344011942'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45796198h
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344011942-L.jpg

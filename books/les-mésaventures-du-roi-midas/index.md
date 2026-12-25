@@ -19,11 +19,28 @@ description: L'argent ne fait pas le bonheur. L'or non plus... Royaume de Phrygi
   de l'hybris et forme une critique contre l'accumulation de richesse, contradictoire
   avec la notion de bonheur dans la philosophie grecque.
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Jeunesse
+- Mythologie
+- Bande dessinée
+- Conte
+themes:
+- La cupidité
+- L'avarice
+- Les conséquences des choix
+- La sagesse
+key_takeaways:
+- Une adaptation accessible et rythmée d'un mythe classique de la mythologie grecque.
+- Des illustrations soignées qui renforcent l'immersion dans l'univers antique.
+- Une fable morale intemporelle sur les dangers du matérialisme excessif.
+similar_books:
+- Le Minotaure - Clothilde Bruneau
+- Ulysse - Clotilde Bruneau
+- Les Douze Travaux d'Hercule - Luc Ferry
+author_bio: Clotilde Bruneau est une scénariste française reconnue pour son travail
+  d'adaptation de classiques littéraires et de mythes en bandes dessinées. Elle collabore
+  régulièrement avec de grands éditeurs pour faire découvrir le patrimoine culturel
+  aux jeunes lecteurs.
 isbn: '9782344010761'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45620856f
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344010761-L.jpg

@@ -19,11 +19,29 @@ description: 'Olympe. La guerre contre les Titans vient de s''achever. Mais l''e
   versions équivalentes chez les autres peuples. Il semblait inévitable qu''il inaugure
   cette collection des grands mythes grecs en bande dessinée.'
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Jeunesse
+- Mythologie
+- Bande dessinée
+- Fantastique
+themes:
+- La transgression et la désobéissance
+- L'origine du mal et de la condition humaine
+- Le progrès et le don du feu
+- La curiosité et ses conséquences
+key_takeaways:
+- Une adaptation fidèle et accessible des grands mythes grecs pour un public contemporain.
+- Des illustrations soignées qui renforcent l'atmosphère épique et dramatique du récit.
+- Une réflexion intemporelle sur la nature humaine, tiraillée entre la souffrance
+  et l'espoir.
+similar_books:
+- Ulysse - Clotilde Bruneau
+- Les Travaux d'Hercule - Luc Ferry
+- Zeus et la Toison d'or - Clotilde Bruneau
+author_bio: Clotilde Bruneau est une scénariste française spécialisée dans l'adaptation
+  de récits patrimoniaux et mythologiques en bande dessinée. Elle est notamment reconnue
+  pour son travail sur les collections à succès retraçant les grands mythes grecs
+  pour tous les publics.
 isbn: '9782344001646'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb451203504
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344001646-L.jpg

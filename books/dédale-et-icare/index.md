@@ -17,11 +17,29 @@ description: 'Voler, à s''en brûler les ailes Quelque temps après avoir été
   cela, il met en garde Icare : ne pas voler trop près du soleil, sous peine de se
   brûler les ailes...'
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Bande dessinée
+- Mythologie grecque
+- Jeunesse
+- Fantastique
+themes:
+- La hubris et l'orgueil démesuré
+- La relation père-fils
+- L'ingéniosité et la création artistique
+- La quête de liberté
+key_takeaways:
+- Une adaptation moderne et accessible d'un des mythes fondateurs de la Grèce antique.
+- Un soin particulier apporté aux illustrations qui subliment l'immensité des paysages
+  et l'ingéniosité des machines de Dédale.
+- Une réflexion poétique sur la transmission, la jeunesse et la désobéissance.
+similar_books:
+- Ulysse - Clotilde Bruneau
+- Thésée et le Minotaure - Yvon Roy
+- Les Travaux d'Hercule - Luc Ferry
+author_bio: Clotilde Bruneau est une scénariste française de bande dessinée, reconnue
+  pour son travail d'adaptation de classiques littéraires et de mythes. Elle est notamment
+  l'autrice principale de la célèbre collection « La Sagesse des Mythes » dirigée
+  par Luc Ferry.
 isbn: '9782344014196'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45580893q
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344014196-L.jpg

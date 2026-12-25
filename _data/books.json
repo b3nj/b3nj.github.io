@@ -22,7 +22,34 @@
     "lookupSource": "bnf",
     "description": "Recueil de mythes relatant les nombreuses infidélités de Zeus, que ce soit avec des nymphes ou des mortelles. Prêt à tout pour profiter des plaisirs charnels, il n'hésite pas à manipuler, ruser voire même se métamorphoser pour obtenir ce qu'il veut. De ses aventures sont nés plusieurs héros comme Héraclès ou Persée.",
     "slug": "les-amours-de-zeus",
-    "cover_local": "/books/les-amours-de-zeus/cover.jpg"
+    "cover_local": "/books/les-amours-de-zeus/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cet ouvrage plonge le lecteur au cœur de la mythologie grecque en revisitant les multiples conquêtes amoureuses et les métamorphoses spectaculaires du roi des dieux, Zeus. À travers les âges et les mythes, le récit explore la passion dévorante de cette divinité suprême, capable de se transformer en cygne, en taureau ou en pluie d'or pour séduire mortelles et immortelles. \n\nL'histoire met également en lumière les répercussions de ces unions tumultueuses, provoquant souvent la colère jalouse d'Héra et scellant le destin de nombreux héros et monstres légendaires. Ce premier tome pose les bases d'une fresque épique et visuelle, capturant toute la complexité et la démesure des légendes antiques sans trahir leur esprit originel.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie",
+        "Fantastique",
+        "Fiction historique"
+      ],
+      "themes": [
+        "Les amours divines",
+        "Les métamorphoses",
+        "La jalousie d'Héra",
+        "Le destin des héros"
+      ],
+      "key_takeaways": [
+        "Une réinterprétation moderne et rythmée des mythes fondateurs de la Grèce antique.",
+        "Une exploration visuelle saisissante des métamorphoses légendaires de Zeus.",
+        "Une mise en perspective de la complexité des relations entre dieux et mortels."
+      ],
+      "similar_books": [
+        "La Sagesse des mythes - Luc Ferry",
+        "Circe - Madeline Miller",
+        "Le Feu de Prométhée - Clotilde Bruneau"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste de bande dessinée française reconnue pour son travail d'adaptation des grandes œuvres classiques et mythologiques. Elle insuffle une dynamique moderne et accessible aux récits anciens à travers de nombreux albums à succès."
+    }
   },
   {
     "title": "La naissance des dieux",
@@ -47,7 +74,34 @@
     "pageCount": 56,
     "description": "Au commencement, il n'y avait que Chaos. Issus du néant primordial, Gaïa, la terre, et Ouranos, le ciel, donnèrent naissance aux premiers êtres de la création. Des monstres d'une violence sans borne qui se soulevèrent contre leurs parents poussés par leur cadet, le plus dangereux des titans : Cronos. C'est pour éviter sa fureur que son fils Zeus fut élevé en secret de ce père capable de dévorer ses propres enfants. C'est pour établir la paix et l'harmonie dans l'univers qu'il se mit en guerre contre lui et permit le règne des Olympiens... Comment Zeus et les autres dieux de l'Olympe sont-ils nés et ont-ils pris le contrôle du monde ? C'est ce que ce nouvel album de la collection \" La Sagesse des mythes \" raconte en revenant aux origines de la création selon la mythologie grecque.",
     "slug": "la-naissance-des-dieux",
-    "cover_local": "/books/la-naissance-des-dieux/cover.jpg"
+    "cover_local": "/books/la-naissance-des-dieux/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "La naissance des dieux propose une immersion fascinante dans les mythes fondateurs de la mythologie grecque, retraçant l'émergence des divinités depuis le chaos originel. Cet ouvrage illustré explore la manière dont les premiers dieux, tels que Gaïa et Ouranos, ont façonné l'univers avant de céder la place à la génération de Zeus et des Olympiens.",
+      "categories": [
+        "Mythologie",
+        "Bande dessinée",
+        "Histoire",
+        "Jeunesse"
+      ],
+      "themes": [
+        "Les origines du monde",
+        "La lutte pour le pouvoir",
+        "Le panthéon grec",
+        "Le destin et la fatalité"
+      ],
+      "key_takeaways": [
+        "Une adaptation accessible et visuelle des grands mythes fondateurs de la Grèce antique.",
+        "Une mise en valeur de la complexité des relations familiales et des rivalités entre divinités primordiales.",
+        "Un graphisme soigné qui sert de passerelle idéale pour découvrir la mythologie classique."
+      ],
+      "similar_books": [
+        "La Sagesse des mythes - Luc Ferry",
+        "Les Grands Mythes - Jean-Pierre Vernant",
+        "Percy Jackson - Rick Riordan"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée, reconnue pour ses adaptations de classiques littéraires et historiques. Elle participe notamment à la collection 'La Sagesse des mythes' dirigée par Luc Ferry."
+    }
   },
   {
     "title": "Les guerres de Zeus",
@@ -72,7 +126,34 @@
     "pageCount": 46,
     "description": "Enfin débarrassés des Titans qui régnaient auparavant sur Terre, Zeus, Poséidon et Hadès s'apprêtent à se partager le monde. L'un héritera du ciel, l'autre des mers et le dernier du royaume sous terre. Mais c'était sans compter sur la velléité des Géants, ces êtres primordiaux bien déterminés à venger leurs frères et à régner sur l'Olympe. Leur victoire semble assurée et d'autant plus lorsque Gaïa décide de leur prodiguer l'invulnérabilité... Épaulé par son fils Héraclès, l'inébranlable Dieu du ciel devra engager sa toute-puissance dans la bataille pour sauvegarder l'équilibre du cosmos. (sanctuary.fr).",
     "slug": "les-guerres-de-zeus",
-    "cover_local": "/books/les-guerres-de-zeus/cover.jpg"
+    "cover_local": "/books/les-guerres-de-zeus/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cet ouvrage captivant, Clotilde Bruneau revisite les mythes fondateurs de la mythologie grecque en se concentrant sur les luttes acharnées pour le pouvoir suprême sur le mont Olympe. Le récit plonge le lecteur au cœur des conflits épiques opposant les divinités, menées par Zeus, aux forces primordiales et aux Titans, déterminés à reprendre le contrôle de l'univers. À travers une narration rythmée et visuelle, l'album explore les alliances fragiles, les trahisons et les stratégies divines qui ont façonné le panthéon grec et établi l'ordre cosmique.\n\nL'histoire met en lumière la psychologie complexe des dieux, loin d'être infaillibles, ainsi que leur rapport tumultueux avec les mortels et les créatures fantastiques de la mythologie. En s'appuyant sur un graphisme soigné et une documentation mythologique rigoureuse, l'autrice insuffle un souffle nouveau à ces récits intemporels. Ce premier tome pose les bases d'une fresque monumentale, invitant les lecteurs de tous âges à redécouvrir la grandeur et la tragédie des légendes de l'Grèce antique.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Fantastique",
+        "Roman graphique"
+      ],
+      "themes": [
+        "La lutte pour le pouvoir",
+        "Les conflits générationnels divins",
+        "Le destin et la fatalité",
+        "L'ordre cosmique contre le chaos"
+      ],
+      "key_takeaways": [
+        "Une reinterpretation moderne et dynamique des mythes fondateurs de la Grèce antique.",
+        "Une mise en valeur de la complexité psychologique des divinités de l'Olympe.",
+        "Une alliance réussie entre rigueur mythologique et esthétique visuelle immersive."
+      ],
+      "similar_books": [
+        "La Sagesse des Mythes - Luc Ferry",
+        "Illiade - Luc Ferry et Clotilde Bruneau",
+        "Odyssée - Luc Ferry et Clotilde Bruneau"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée reconnue pour son travail d'adaptation des grandes œuvres classiques et mythologiques. Elle collabore régulièrement avec de grands éditeurs pour redonner vie aux récits historiques et légendaires à travers le neuvième art."
+    }
   },
   {
     "title": "Dédale et Icare",
@@ -97,7 +178,34 @@
     "lookupSource": "bnf",
     "description": "Voler, à s'en brûler les ailes Quelque temps après avoir été couronné roi de Crète, Minos ordonne à Dédale de construire le Labyrinthe pour y enfermer le monstre à qui sa femme a donné le jour. Mais lorsqu'il apprend que l'architecte l'a trahi en permettant la fuite de sa fille Arianne, il décide de l'enfermer dans sa propre création en compagnie de son fils, Icare, condamnés à errer jusqu'à la mort dans la prison la plus élaborée jamais conçue. L'ingénieux Dédale a pourtant une idée géniale : s'envoler à l'aide de plumes collées sur leur dos. Mais avant cela, il met en garde Icare : ne pas voler trop près du soleil, sous peine de se brûler les ailes...",
     "slug": "dédale-et-icare",
-    "cover_local": "/books/dédale-et-icare/cover.jpg"
+    "cover_local": "/books/dédale-et-icare/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cet album revisite le célèbre mythe grec de Dédale, l'ingénieux artisan et inventeur athénien, et de son fils Icare. Exilé sur l'île de Crète, Dédale met son immense savoir-faire au service du roi Minos en concevant le redoutable labyrinthe destiné à enfermer le Minotaure. Cependant, suite à divers rebondissements et à la disgrâce de l'architecte, le père et le fils se retrouvent prisonniers de leur propre création, surveillés de près par le monarque.\n\nPour échapper à cette captivité insoutenable sur cette terre insulaire, Dédale fait appel à son génie créateur pour imaginer une issue improbable par les airs. Il confectionne des ailes faites de plumes et de cire pour lui et Icare, inaugurant le premier vol de l'histoire humaine. Alors qu'ils s'élancent vers la liberté au-dessus de la mer Égée, Dédale met en garde son fils contre les dangers de l'altitude, préparant le terrain pour la célèbre tragédie de la chute d'Icare.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Jeunesse",
+        "Fantastique"
+      ],
+      "themes": [
+        "La hubris et l'orgueil démesuré",
+        "La relation père-fils",
+        "L'ingéniosité et la création artistique",
+        "La quête de liberté"
+      ],
+      "key_takeaways": [
+        "Une adaptation moderne et accessible d'un des mythes fondateurs de la Grèce antique.",
+        "Un soin particulier apporté aux illustrations qui subliment l'immensité des paysages et l'ingéniosité des machines de Dédale.",
+        "Une réflexion poétique sur la transmission, la jeunesse et la désobéissance."
+      ],
+      "similar_books": [
+        "Ulysse - Clotilde Bruneau",
+        "Thésée et le Minotaure - Yvon Roy",
+        "Les Travaux d'Hercule - Luc Ferry"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée, reconnue pour son travail d'adaptation de classiques littéraires et de mythes. Elle est notamment l'autrice principale de la célèbre collection « La Sagesse des Mythes » dirigée par Luc Ferry."
+    }
   },
   {
     "title": "Tantale",
@@ -123,7 +231,34 @@
     "lookupSource": "bnf",
     "description": "Tantale, roi de Phrygie, est un être humain exceptionnel. A tel point qu'il est régulièrement invité à festoyer sur l'Olympe, un honneur dont peu de mortels peuvent se vanter. Tantale finit par se persuader qu'il est l'égal des dieux, jusqu'à se comporter comme l'un d'entre eux, cédant ainsi à cet orgueil démesuré qui lui attirera la colère de Zeus... Le même péché emportera Ixion, parricide, parjure et même séducteur d'Héra, mais aussi Niobé, la fille de Tantale, qui défia la mère d'Artémis et Apollon, ou encore Phaéton, qui voulut prendre la place de son père, Hélios, aux commandes du char du dieu-Soleil...",
     "slug": "tantale",
-    "cover_local": "/books/tantale/cover.jpg"
+    "cover_local": "/books/tantale/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cet ouvrage, l'histoire revisite le mythe grec de Tantale, roi de Sipyle, qui s'attire la colère des dieux olympiens par son arrogance et ses actes impies. Alors qu'il semble jouir de la faveur divine, il commet l'irréparable en défiant la clairvoyance de Zeus, basculant ainsi dans une hubris destructrice. Le récit explore la psychologie complexe de ce personnage, tiraillé entre sa grandeur royale et sa chute inexorable vers un châtiment éternel.\n\nL'intrigue met en lumière les mécanismes du pouvoir, la tentation de la transgression et la fragilité de la condition humaine face à la justice implacable du panteon grec. Sans dévoiler l'issue tragique du mythe, le texte s'attarde sur la montée en puissance du drame et sur les dilemmes moraux qui précèdent la punition légendaire de Tantale. C'est une plongée envoûtante au cœur de la mythologie, réécrite avec un regard moderne et captivant.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Fantastique",
+        "Fiction historique"
+      ],
+      "themes": [
+        "L'hubris et la démesure",
+        "La colère des dieux",
+        "La transgression et le péché",
+        "Le destin et la fatalité"
+      ],
+      "key_takeaways": [
+        "Une réinterprétation moderne et dynamique d'un mythe fondateur de la Grèce antique.",
+        "Un soin particulier apporté à la psychologie des personnages et à la tragédie de leur condition.",
+        "Une esthétique visuelle et narrative qui plonge le lecteur au cœur de l'Olympe et de ses tourments."
+      ],
+      "similar_books": [
+        "Prométhée - Christophe Bec",
+        "La Sagesse des Mythes : Zeus - Luc Ferry",
+        "Ulysse - Emmanuel Lepage"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée reconnue pour son travail d'adaptation de classiques et de mythes. Elle collabore régulièrement avec les éditions Glénat pour insuffler une nouvelle vie aux grandes histoires du patrimoine littéraire et historique."
+    }
   },
   {
     "title": "Circé la magicienne",
@@ -148,7 +283,34 @@
     "pageCount": 56,
     "description": "Troie est désormais aux mains des Grecs. La guerre aura duré plus de dix ans... Pour Ulysse, roi d'Ithaque, farouche guerrier et subtil stratège, il est à présent temps de retrouver son île natale, pour rejoindre son foyer, sa femme Pénélope et son fils Télémaque. C'est le début d'un long et périlleux voyage. Une errance pleine de dangers où, à chacune de ses escales, sa force, son ingéniosité et son courage seront sans cesse mis à l'épreuve. Car ainsi en ont décidé les dieux... (4e de couverture)",
     "slug": "circé-la-magicienne",
-    "cover_local": "/books/circé-la-magicienne/cover.jpg"
+    "cover_local": "/books/circé-la-magicienne/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cette bande dessinée revisite le mythe captivant de Circé, la célèbre magicienne de la mythologie grecque et fille d'Hélios. L'histoire explore sa jeunesse au sein des divinités olympiennes, où sa différence et ses pouvoirs naissants lui valent le mépris et l'isolement de sa propre famille. Bannie sur l'île isolée d'Aéa, elle apprend à dompter sa sorcellerie, transformant sa solitude en une formidable source d'autonomie et de puissance. L'album met en lumière son évolution d'une nymphe craintive et rejetée à une enchanteresse redoutée, capable de défier les hommes et les dieux.\n\nAu fil de son exil, Circé croise la route de nombreux navigateurs et figures mythologiques, dont le célèbre Ulysse et son équipage. L'intrigue met l'accent sur sa complexité psychologique, loin de la simple figure maléfique traditionnellement dépeinte dans les épopées grecques. À travers des graphismes saisissants et une narration moderne, le récit interroge la condition féminine, la liberté, la vengeance et la quête d'identité face à un patriarcat divin implacable. C'est une immersion poétique et fidèle aux sources classiques dans l'un des personnages les plus énigmatiques de l'Antiquité.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Fantastique",
+        "Roman graphique"
+      ],
+      "themes": [
+        "Émancipation féminine",
+        "Sorcellerie et pouvoir",
+        "Exil et solitude",
+        "Vengeance et justice"
+      ],
+      "key_takeaways": [
+        "Une réhabilitation moderne et nuancée de la figure mythologique de Circé, loin des clichés traditionnels.",
+        "Une mise en valeur de la résilience féminine face à l'adversité et à l'exclusion imposées par les dieux.",
+        "Un graphisme soigné et immersif qui sert magnifiquement l'ambiance mystique de la Grèce antique."
+      ],
+      "similar_books": [
+        "Circé - Madeline Miller",
+        "La Sagesse de Marie - Jean-Pierre Gibrat",
+        "L'Iliade - Alessandro Baricco"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée reconnue pour son travail d'adaptation de classiques littéraires et de mythes historiques. Elle insuffle une vision moderne et psychologique aux grandes figures du patrimoine culturel à travers ses récits."
+    }
   },
   {
     "title": "La ruse de Pénélope",
@@ -172,7 +334,34 @@
     "lookupSource": "bnf",
     "pageCount": 56,
     "slug": "la-ruse-de-pénélope",
-    "cover_local": "/books/la-ruse-de-pénélope/cover.jpg"
+    "cover_local": "/books/la-ruse-de-pénélope/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans ce récit captivant inspiré de la mythologie grecque, l'histoire se focalise sur la célèbre épouse d'Ulysse, Pénélope, alors que son mari tarde à rentrer de la guerre de Troie. Seule dans le royaume d'Ithaque, elle doit faire face à l'arrogance et à la voracité de nombreux prétendants qui exigent qu'elle choisisse un nouveau mari pour régner. Pour gagner du temps et préserver la fidélité due à son époux disparu, elle imagine un stratagème ingénieux en promettant de se remarier une fois qu'elle aura achevé la tissage d'un linceul pour Laërte. \n\nCependant, chaque nuit, Pénélope défait secrètement son ouvrage de la veille, repoussant ainsi indéfiniment l'échéance fatidique dans une lutte psychologique de tous les instants. Cet album met en lumière la ruse, la patience et la force de caractère hors du commun de cette reine qui parvient à tenir tête à des hommes puissants dans un monde régi par la force brute. À travers une narration rythmée et des illustrations soignées, l'œuvre revisite le mythe classique sous un angle résolument féministe, mettant en valeur l'intelligence féminine face à l'adversité.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Fiction historique",
+        "Jeunesse"
+      ],
+      "themes": [
+        "La ruse et l'intelligence",
+        "La fidélité et la patience",
+        "La condition féminine dans l'Antiquité",
+        "Le pouvoir et la politique"
+      ],
+      "key_takeaways": [
+        "Une relecture moderne et féministe du mythe d'Ulysse du point de vue de Pénélope.",
+        "Une mise en valeur de la ruse (la mètis) comme arme suprême face à la violence masculine.",
+        "Un graphisme soigné qui plonge le lecteur dans l'ambiance de la Grèce antique."
+      ],
+      "similar_books": [
+        "Le Chant d'Achille - Madeline Miller",
+        "Circé - Madeline Miller",
+        "Pénélope, la légende - Margaret Atwood"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée reconnue pour son travail d'adaptation de classiques de la littérature et de la mythologie. Elle insuffle une vision moderne et dynamique aux récits intemporels à travers ses nombreux albums jeunesse et grand public."
+    }
   },
   {
     "title": "Persée et la Gorgone Méduse",
@@ -197,7 +386,34 @@
     "pageCount": 56,
     "description": "La mort attend tous ceux qui croisent son regard Acrisios, roi d'Argo, est dans la tourmente. Les oracles lui prédisent que c'est le petit-fils qu'il attend désespérément qui signera sa perte. Après avoir enfermé Danaé, sa propre fille, dans un cachot aux murs de bronze, il décide de la livrer elle et Persée, le fils qu'elle a eu avec Zeus, aux périls de l'océan. Condamnés à une mort certaine, ils sont recueillis sur les rivages de l'île de Sériphos. Ici, le roi Polydecte est subjugué par la beauté de Danaé et, bien qu'elle s'obstine à refuser ses avances, celui-ci multiplie les assauts pour la conquérir. Agacé par son insistance et piqué dans son orgueil, Persée, devenu adulte, décide de le défier lors d'un banquet. Il promet de lui rapporter comme butin la tête de Méduse, la plus redoutable des soeurs Gorgones. Celle qui peut pétrifier quiconque croise son regard... Célèbre pour avoir inspiré au cinéma Le Choc des titans de Desmond Davis (ainsi que le remake de Louis Leterrier de 2010), le mythe de Persée trouve enfin en BD l'adaptation fidèle qu'il mérite !...",
     "slug": "persée-et-la-gorgone-méduse",
-    "cover_local": "/books/persée-et-la-gorgone-méduse/cover.jpg"
+    "cover_local": "/books/persée-et-la-gorgone-méduse/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cet album revisite l'un des mythes les plus célèbres de la mythologie grecque, celui du demi-dieu Persée, fils de Zeus et de Danaé. Missionné par le roi Polydectes pour accomplir une tâche apparemment impossible, Persée doit rapporter la tête de Méduse, la Gorgone dont le regard pétrifie quiconque la croise. Heureusement, le jeune héros n'est pas seul dans cette quête périlleuse et reçoit l'aide précieuse des dieux de l'Olympe, qui le dotent d'objets magiques indispensables à sa survie.\n\nAu fil de son périple, Persée fait preuve de courage et d'astuce, affrontant des créatures fantastiques et surmontant des épreuves redoutables avant d'atteindre l'antre des Gorgones. L'ouvrage met en valeur la dimension épique et initiatique de cette aventure légendaire, tout en offrant un regard neuf sur le destin tragique de Méduse. Les illustrations dynamiques accompagnent un récit haletant qui plonge les lecteurs au cœur de la Grèce antique.",
+      "categories": [
+        "Jeunesse",
+        "Bande dessinée",
+        "Mythologie",
+        "Fantastique"
+      ],
+      "themes": [
+        "Le courage et l'héroïsme",
+        "L'intervention divine",
+        "La métamorphose et la monstruosité",
+        "L'accomplissement d'une quête initiatique"
+      ],
+      "key_takeaways": [
+        "Une adaptation moderne et accessible des mythes fondateurs de la Grèce antique.",
+        "Un graphisme soigné et expressif qui dynamise le récit mythologique.",
+        "Une mise en avant des objets magiques et des attributs des dieux olympiens."
+      ],
+      "similar_books": [
+        "Ulysse et le Cyclope - Clotilde Bruneau",
+        "Thésée et le Minotaure - Clotilde Bruneau",
+        "Hercule, l'intégrale des travaux - Luc Ferry"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française spécialisée dans l'adaptation de récits patrimoniaux, de romans et de mythes en bande dessinée. Elle est notamment connue pour sa collaboration sur la collection à succès « La Sagesse des Mythes » dirigée par Luc Ferry."
+    }
   },
   {
     "title": "La pomme de discorde",
@@ -224,7 +440,34 @@
       "Gods, Greek"
     ],
     "slug": "la-pomme-de-discorde",
-    "cover_local": "/books/la-pomme-de-discorde/cover.jpg"
+    "cover_local": "/books/la-pomme-de-discorde/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cet album, adapté de la mythologie grecque, plonge le lecteur au cœur des origines de la guerre de Troie à travers l'épisode célèbre de la pomme d'or. Tout commence lors du mariage tumultueux de Pélée et Thétis, où Éris, la déesse de la discorde, vexée de n'avoir pas été invité, s'invite à sa manière en jetant une pomme d'or portant l'inscription « À la plus belle ». \n\nCet simple fruit déclenche aussitôt une rivalité féroce entre trois puissantes déesses : Héra, Athéna et Aphrodite. Incapables de se départager, elles s'en remettent au jeune pâtre troyen Pâris pour trancher ce litige divin. En lui promettant amour et gloire, Aphrodite obtient la faveur du prince, scellant ainsi le destin funeste de la cité de Troie.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Jeunesse",
+        "Fantastique"
+      ],
+      "themes": [
+        "La vanité et l'orgueil",
+        "Le destin et la fatalité",
+        "La beauté et la convoitise",
+        "Les influences divines sur les hommes"
+      ],
+      "key_takeaways": [
+        "Une réécriture fluide et accessible des grands mythes grecs pour un large public.",
+        "Un graphisme soigné qui met en valeur la beauté des décors antiques et l'expressivité des dieux.",
+        "Une mise en place narrative efficace qui pose les bases dramatiques de la guerre de Troie."
+      ],
+      "similar_books": [
+        "La Sagesse des mythes : La Naissance de la déesse - Luc Ferry",
+        "Ulysse - Emmanuel Lepage",
+        "Gilgamesh - Dav Guedj"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée, particulièrement reconnue pour son travail d'adaptation littéraire et mythologique. Elle collabore régulièrement avec la collection « La Sagesse des mythes » dirigée par Luc Ferry."
+    }
   },
   {
     "title": "La guerre des dieux",
@@ -251,7 +494,34 @@
       "Mythology, Greek"
     ],
     "slug": "la-guerre-des-dieux",
-    "cover_local": "/books/la-guerre-des-dieux/cover.jpg"
+    "cover_local": "/books/la-guerre-des-dieux/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cet album captivant, le récit plonge les lecteurs dans une lutte mythologique grandiose où les divinités s'affrontent pour le contrôle et la suprématie. L'intrigue met en scène des confrontations épiques, des alliances fragiles et des trahisons au sein du panthéon, le tout mené par des personnages aux motivations complexes et passionnées.\n\nAlors que les tensions s'intensifient entre les différents royaumes célestes et terrestres, le destin des hommes se retrouve inextricablement lié à ces querelles divines. L'histoire explore les répercussions de la hubris des dieux sur le monde mortel, tout en préservant le mystère quant à l'issue de cette guerre titanesque.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie",
+        "Fantasy",
+        "Fiction"
+      ],
+      "themes": [
+        "Le pouvoir et la corruption",
+        "Les conflits divins",
+        "La destinée humaine",
+        "La trahison et les alliances"
+      ],
+      "key_takeaways": [
+        "Une réinterprétation moderne et dynamique des luttes mythologiques traditionnelles.",
+        "Un graphisme soigné qui met en valeur la grandeur et le gigantisme des scènes d'affrontement.",
+        "Une narration rythmée qui maintient le suspense sans dévoiler le dénouement final."
+      ],
+      "similar_books": [
+        "L'Iliade - Homère",
+        "Thor - Stan Lee",
+        "Khaos - Christophe Arleston"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée reconnue pour son travail sur des adaptations mythologiques et historiques. Elle insuffle une énergie moderne et narrative aux grands récits du patrimoine littéraire mondial."
+    }
   },
   {
     "title": "La chute de Troie",
@@ -276,7 +546,34 @@
     "pageCount": 56,
     "description": "Un cheval pour leur royaume ! La Guerre de Troie s'éternise... Achille, aidé des armes forgées par le dieu Héphaïstos, obtient finalement sa vengeance en tuant Hector, le guerrier troyen qui lui avait pris son cousin Patrocle. Mais à peine a-t-il le temps de savourer sa victoire qu'il est à son tour abattu par la flèche de Pâris, guidée par Apollon. Accablés par la mort de leur champion, les Grecs voient leur moral chuter au plus bas face à une cité qu'ils jugent désormais imprenable. Jusqu'au jour où l'ingénieux Ulysse élabore un stratagème : construire un immense cheval de bois qui sera offert aux troyens... et y cacher une garnison de soldats.",
     "slug": "la-chute-de-troie",
-    "cover_local": "/books/la-chute-de-troie/cover.jpg"
+    "cover_local": "/books/la-chute-de-troie/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cet ouvrage propose une adaptation graphique captivante de l'un des épisodes les plus célèbres de la mythologie grecque, le déclenchement et les prémices de la guerre de Troie. L'histoire s'ouvre sur les tensions nées de la pomme de discorde et l'enlèvement d'Hélène par Pâris, un acte qui scelle le destin tragique de la cité prospère. À travers des planches visuellement saisissantes, le récit met en scène la colère des dieux de l'Olympe et la constitution de la redoutable flotte achéenne menée par Agamemnon.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Roman graphique",
+        "Fiction historique"
+      ],
+      "themes": [
+        "La fatalité et le destin",
+        "La guerre et ses conséquences",
+        "L'orgueil et la vengeance divine",
+        "L'amour et la trahison"
+      ],
+      "key_takeaways": [
+        "Une réinterprétation moderne et accessible des textes fondateurs de la littérature classique.",
+        "Un soin particulier apporté à la reconstitution historique et mythologique des décors et des costumes.",
+        "Une narration dynamique qui met en valeur la psychologie complexe des héros grecs et troyens."
+      ],
+      "similar_books": [
+        "Ulysse - Clotilde Bruneau",
+        "L'Iliade - Alessandro Baricco",
+        "Le Feu de Troie - Marion Zimmer Bradley"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée reconnue pour son travail d'adaptation d'œuvres classiques et mythologiques. Elle collabore régulièrement avec de grands éditeurs pour faire découvrir ou redécouvrir les grands mythes universels au public contemporain."
+    }
   },
   {
     "title": "La colère de Poséidon",
@@ -301,7 +598,34 @@
     "lookupSource": "bnf",
     "description": "Troie est désormais aux mains des Grecs. La guerre aura duré plus de dix ans... Pour Ulysse, roi d'Ithaque, farouche guerrier et subtil stratège, il est à présent temps de retrouver son île natale, pour rejoindre son foyer, sa femme Pénélope et son fils Télémaque. C'est le début d'un long et périlleux voyage. Une errance pleine de dangers où, à chacune de ses escales, sa force, son ingéniosité et son courage seront sans cesse mis à l'épreuve. Car ainsi en ont décidé les dieux...",
     "slug": "la-colère-de-poséidon",
-    "cover_local": "/books/la-colère-de-poséidon/cover.jpg"
+    "cover_local": "/books/la-colère-de-poséidon/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cet ouvrage captivant, l'histoire plonge les lecteurs dans les tumultes de la mythologie grecque où la puissance des dieux dicte le destin des mortels. Poséidon, le dieu des océans et des tremblements de terre, manifeste une colère terrible qui menace de détruire les cités côtières et de semer le chaos sur la terre ferme.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Fiction historique",
+        "Fantaisie"
+      ],
+      "themes": [
+        "La colère divine",
+        "Les forces de la nature",
+        "Le destin des héros",
+        "La relation entre dieux et hommes"
+      ],
+      "key_takeaways": [
+        "Une adaptation moderne et dynamique des mythes grecs classiques.",
+        "Un travail graphique soigné qui met en valeur la démesure des éléments naturels.",
+        "Une narration haletante centrée sur la toute-puissance des divinités olympiennes."
+      ],
+      "similar_books": [
+        "La Sagesse d'Athéna - Clotilde Bruneau",
+        "La vengeance de සහ - Luc Ferry",
+        "Le Feu de Prométhée - Clotilde Bruneau"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée reconnue pour son travail d'adaptation des grands mythes et classiques littéraires. Elle insuffle une énergie moderne et narrative aux récits intemporels à travers ses collaborations avec divers illustratrices et illustrateurs."
+    }
   },
   {
     "title": "Thésée et le Minotaure",
@@ -351,7 +675,34 @@
     "pageCount": 56,
     "description": "Olympe. La guerre contre les Titans vient de s'achever. Mais l'euphorie de la victoire laisse vite place à l'ennui, et les dieux ont besoin de se trouver une nouvelle occupation. Aussi Zeus a l'idée d'une source de divertissement infinie, en constante évolution : la vie ! Il charge le Titan Prométhée de sa conception en créant l'harmonie sur ce nouveau monde à sa disposition. Mais très vite, Prométhée imagine une espèce qui dépasserait toutes les autres. Une espèce à qui il donnerait un pouvoir rivalisant avec celui des dieux. Quitte à s'attirer les foudres de Zeus...Symbole de l'apport de la connaissance aux hommes, Prométhée est l'un des mythes fondateurs de la civilisation européenne, et probablement celui dont on retrouve le plus de versions équivalentes chez les autres peuples. Il semblait inévitable qu'il inaugure cette collection des grands mythes grecs en bande dessinée.",
     "slug": "prométhée-et-la-boîte-de-pandore",
-    "cover_local": "/books/prométhée-et-la-boîte-de-pandore/cover.jpg"
+    "cover_local": "/books/prométhée-et-la-boîte-de-pandore/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cet album revisite le mythe fondateur de Prométhée et de la boîte de Pandore, plongeant le lecteur dans la mythologie grecque ancienne. L'histoire met en scène le Titan Prométhée, protecteur des hommes, qui ose défier les dieux en leur volant le feu sacré pour l'offrir à l'humanité, lui permettant ainsi de progresser et de survivre. En représailles, Zeus orchestre la création de Pandore, une femme façonnée avec une beauté irrésistible, à qui l'on confie une mystérieuse jarre en lui interdisant strictement de l'ouvrir.\n\nPortée par la curiosité humaine et les machinations divines, Pandore finit par soulever le couvercle, libérant sur le monde tous les maux, les peines et les souffrances qui accablent désormais les mortels. Seule l'Espérance reste emprisonnée au fond du récipient, offrant une lueur de réconfort face à l'adversité. Cet ouvrage illustre avec brio la tension éternelle entre la soif de savoir de l'homme et la toute-puissance des dieux.",
+      "categories": [
+        "Jeunesse",
+        "Mythologie",
+        "Bande dessinée",
+        "Fantastique"
+      ],
+      "themes": [
+        "La transgression et la désobéissance",
+        "L'origine du mal et de la condition humaine",
+        "Le progrès et le don du feu",
+        "La curiosité et ses conséquences"
+      ],
+      "key_takeaways": [
+        "Une adaptation fidèle et accessible des grands mythes grecs pour un public contemporain.",
+        "Des illustrations soignées qui renforcent l'atmosphère épique et dramatique du récit.",
+        "Une réflexion intemporelle sur la nature humaine, tiraillée entre la souffrance et l'espoir."
+      ],
+      "similar_books": [
+        "Ulysse - Clotilde Bruneau",
+        "Les Travaux d'Hercule - Luc Ferry",
+        "Zeus et la Toison d'or - Clotilde Bruneau"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française spécialisée dans l'adaptation de récits patrimoniaux et mythologiques en bande dessinée. Elle est notamment reconnue pour son travail sur les collections à succès retraçant les grands mythes grecs pour tous les publics."
+    }
   },
   {
     "title": "Oedipe",
@@ -375,7 +726,34 @@
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb45516006r",
     "lookupSource": "bnf",
     "slug": "oedipe",
-    "cover_local": "/books/oedipe/cover.jpg"
+    "cover_local": "/books/oedipe/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cette bande dessinée revisite le célèbre mythe grec d'Œdipe, le roi de Thèbes maudit par les dieux. Dès sa naissance, un oracle funeste prédit qu'il tuera son père et épousera sa mère, ce qui pousse ses parents à l'abandonner pour échapper à cette destinée tragique. Recueilli et élevé loin de ses origines, Œdipe grandit sans connaître la vérité sur sa lignée, ignorant que chacun de ses pas le rapproche inexorablement de l'accomplissement de la prophétie. Devenu adulte, il prend la route et se retrouve confronté à des épreuves qui le mèneront droit au piège tendu par le destin, notamment face à la terrible Sphinx. Cette adaptation met en lumière la tension dramatique et la fatalité qui pèsent sur les épaules du héros, tout en offrant une immersion visuelle saisissante dans la Grèce antique.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Tragédie",
+        "Fiction historique"
+      ],
+      "themes": [
+        "La fatalité et le destin",
+        "La quête de vérité",
+        "L'hubris et la condition humaine",
+        "Le parricide et l'inceste"
+      ],
+      "key_takeaways": [
+        "Une adaptation moderne et accessible du mythe classique de Sophocle en bande dessinée.",
+        "Un graphisme soigné qui plonge le lecteur dans l'ambiance visuelle de la Grèce antique.",
+        "Une réflexion poignante sur l'impossibilité d'échapper à sa destinée malgré tous les efforts fournis."
+      ],
+      "similar_books": [
+        "Antigone - Jean Anouilh",
+        "Le Feu sous la cendre - Luc Ferry",
+        "Troy - Luc Ferry"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée, reconnue pour ses adaptations de classiques littéraires et de mythes historiques. Elle collabore régulièrement avec divers dessinateurs pour donner vie à des récits graphiques ancrés dans le patrimoine culturel."
+    }
   },
   {
     "title": "Antigone",
@@ -400,7 +778,34 @@
     "lookupSource": "bnf",
     "description": "\"Ô malheureuse enfant d'un père malheureux !\" Bravant l'interdit du roi de Thèbes, Antigone, fille d'OEdipe, choisit d'enterrer son frère rebelle, s'exposant ainsi à la peine de mort. Il n'y a pour elle aucune alternative : elle ne fait qu'accomplir son devoir et prouve ainsi sa loyauté envers son parent et les dieux. Mais le roi Créon, son propre oncle, n'a lui pas l'intention de bafouer la loi des hommes, et condamne de fait sa nièce... La collection \"La Sagesse des mythes\" accueille ce texte fondateur de la philosophie qui illustre, selon le mot de Hegel, le conflit inéluctable et tragique de deux personnages \"unilatéraux\", c'est-à-dire légitimes dans leurs vues mais incapables de comprendre, ou en tout cas d'accepter, le point de vue de l'autre.",
     "slug": "antigone",
-    "cover_local": "/books/antigone/cover.jpg"
+    "cover_local": "/books/antigone/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cette adaptation en bande dessinée du célèbre mythe de Sophocle plonge le lecteur dans la cité antique de Thèbes, déchirée par une guerre fratricide. Après la mort des deux fils d'Œdipe, Étéocles et Polynice, s'étant entres-tués pour le trône, le nouveau roi Créon décrète des funérailles nationales pour l'un tout en interdisant sous peine de mort l'inhumation du second, considéré comme un traître. \n\nAntigone, sœur des défunts, refuse cette injustice dictée par la raison d'État et choisit d'obéir aux lois divines et familiales en recouvrant le corps de Polynice. Prise au piège de son propre idéal de piété et de justice, elle s'oppose ouvertement à l'autorité tyrannique de son oncle Créon. Cette tragédie intemporelle met en scène le combat poignant d'une jeune femme insoumise face au pouvoir politique.",
+      "categories": [
+        "Bande dessinée",
+        "Adaptation littéraire",
+        "Tragédie",
+        "Mythologie grecque"
+      ],
+      "themes": [
+        "La désobéissance civile",
+        "Le conflit entre lois humaines et lois divines",
+        "L'autoritarisme politique",
+        "Le devoir familial"
+      ],
+      "key_takeaways": [
+        "Une transposition graphique moderne et accessible d'un classique incontournable de la tragédie grecque antique.",
+        "Un graphisme soigné qui met en valeur la tension dramatique et la force émotionnelle des dialogues.",
+        "Une réflexion toujours d'actualité sur la résistance individuelle face aux abus du pouvoir établi."
+      ],
+      "similar_books": [
+        "Œdipe Roi - Jean Anouilh",
+        "Médée - Clotilde Bruneau",
+        "Antigone - Jean Anouilh"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée, reconnue pour ses adaptations talentueuses de grands textes classiques et mythologiques. Elle collabore régulièrement avec divers dessinateurs pour faire redécouvrir le patrimoine littéraire à un large public."
+    }
   },
   {
     "title": "Les mésaventures du roi Midas",
@@ -425,7 +830,34 @@
     "lookupSource": "bnf",
     "description": "L'argent ne fait pas le bonheur. L'or non plus... Royaume de Phrygie. Perdu dans la forêt, un satyre est mis aux fers à cause de son apparence hideuse. Il est cependant très vite libéré par le roi Midas qui reconnait en lui Silène, le père adoptif de Dionysos. En remerciement pour son geste, le dieu de la vigne et des excès octroie alors au sauveur de son compagnon le voeu de son choix. Naïf et avide de richesses, Midas choisit d'obtenir le toucher d'or, sans imaginer les effets pervers d'un tel pouvoir... En effet, comment boire ou se nourrir si tout ce que l'on touche se transforme instantanément en or ? Personnage emblématique de la mythologie grecque, Midas illustre par ses mésaventures les conséquences néfastes de l'hybris et forme une critique contre l'accumulation de richesse, contradictoire avec la notion de bonheur dans la philosophie grecque.",
     "slug": "les-mésaventures-du-roi-midas",
-    "cover_local": "/books/les-mésaventures-du-roi-midas/cover.jpg"
+    "cover_local": "/books/les-mésaventures-du-roi-midas/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cette réécriture moderne et illustrée du célèbre mythe grec, le roi Midas est un souverain obsédé par la richesse et l'accumulation de l'or. Un jour, suite à un concours de circonstances, il obtient du dieu Dionysos le don magique de transformer en or tout ce qu'il touche, croyant ainsi accéder au bonheur suprême. Malheureusement, il réalise rapidement que ce pouvoir redoutable s'avère être une terrible malédiction qui l'isole des autres et menace de détruire ce qu'il a de plus cher.\n\nAlors que les objets du quotidien, ses repas et même l'eau qu'il boit se solidifient sous ses doigts, Midas doit affronter les conséquences dramatiques de sa propre cupidité. Cet album jeunesse plonge le lecteur dans une aventure captivante où le merveilleux se mêle à une profonde réflexion sur la nature de la vraie richesse. Le récit met en scène la détresse d'un monarque confronté à ses choix, cherchant désespérément une issue pour inverser le sort avant qu'il ne soit trop tard.",
+      "categories": [
+        "Jeunesse",
+        "Mythologie",
+        "Bande dessinée",
+        "Conte"
+      ],
+      "themes": [
+        "La cupidité",
+        "L'avarice",
+        "Les conséquences des choix",
+        "La sagesse"
+      ],
+      "key_takeaways": [
+        "Une adaptation accessible et rythmée d'un mythe classique de la mythologie grecque.",
+        "Des illustrations soignées qui renforcent l'immersion dans l'univers antique.",
+        "Une fable morale intemporelle sur les dangers du matérialisme excessif."
+      ],
+      "similar_books": [
+        "Le Minotaure - Clothilde Bruneau",
+        "Ulysse - Clotilde Bruneau",
+        "Les Douze Travaux d'Hercule - Luc Ferry"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française reconnue pour son travail d'adaptation de classiques littéraires et de mythes en bandes dessinées. Elle collabore régulièrement avec de grands éditeurs pour faire découvrir le patrimoine culturel aux jeunes lecteurs."
+    }
   },
   {
     "title": "Orphée et Eurydice ; précédé de Déméter et Perséphone",
@@ -451,7 +883,34 @@
     "pageCount": 56,
     "description": "L'amour donne des ailes Fils du roi Oagre et de la muse Calliope, Orphée est génie de la musique et de la poésie. Par les accents de sa lyre, cadeau du dieu Apollon, il est capable de charmer n'importe quoi, et même d'attendrir les bêtes les plus sauvages. En revenant d'une expédition aux côtés des argonautes, il fait la rencontré d'Eurydice, une Dryade, dont il tombe éperdument amoureux. Mais peu de temps après leur mariage, la belle se fait mordre par un serpent, meurt instantanément et tombe aux enfers. Fou de chagrin, Orphée devient prêt à tout pour sauver sa bien-aimée. Jusqu'à aller chercher au coeur du royaume d'Hadès s'il le faut... Précédé du mythe de Déméter et Perséphone (à l'origine du phénomène des saisons chez les Grecs), ce nouvel album de la Sagesse des mythes vous conte ni plus ni moins que l'une des plus célèbres histoires d'amour du monde.",
     "slug": "orphée-et-eurydice-précédé-de-déméter-et-perséphone",
-    "cover_local": "/books/orphée-et-eurydice-précédé-de-déméter-et-perséphone/cover.jpg"
+    "cover_local": "/books/orphée-et-eurydice-précédé-de-déméter-et-perséphone/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Cet ouvrage propose une réinterprétation moderne et graphique de deux grands mythes fondateurs de la mythologie grecque : le voyage tragique d'Orphée aux Enfers pour sauver son épouse Eurydice, et le cycle des saisons illustré par le ravissement de Perséphone par Hadès. À travers ces récits intemporels, le lecteur est invité à redécouvrir la richesse des divinités grecques et la profondeur de leurs passions, portées par un découpage narratif fluide et captivant.\n\nL'album met en lumière la fragilité de la condition humaine face aux lois implacables du destin et des dieux, tout en explorant la puissance salvatrice de l'amour, de l'art et du deuil. Sans dévoiler l'issue tragique des aventures souterraines d'Orphée ni les compromis douloureux de Déméter, le récit insiste sur la force de la résilience et l'explication poétique des origines du monde et de la nature.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie",
+        "Jeunesse",
+        "Fantastique"
+      ],
+      "themes": [
+        "L'amour au-delà de la mort",
+        "Le cycle de la nature et des saisons",
+        "La puissance de la musique et de l'art",
+        "La fatalité et le destin"
+      ],
+      "key_takeaways": [
+        "Une adaptation accessible et soignée de mythes grecs classiques pour un public contemporain.",
+        "Une mise en valeur de la dimension graphique pour exprimer la tragédie et la beauté des Enfers.",
+        "Une réflexion profonde sur le deuil, la patience et le respect des interdits divins."
+      ],
+      "similar_books": [
+        "L'Iliade - Luc Ferry",
+        "La Sagesse des mythes : Antigone - Clotilde Bruneau",
+        "Circé - Madeline Miller"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée, reconnue pour son travail d'adaptation d'œuvres patrimoniales et littéraires. Elle coordonne notamment la collection à succès « La Sagesse des mythes » dirigée par Luc Ferry."
+    }
   },
   {
     "title": "Les maléfices de Médée",
@@ -476,7 +935,34 @@
     "lookupSource": "bnf",
     "description": "Jason et la toison d'or, troisième partie les maléfices de Médée. Parvenus en Colchide, Jason et ses compagnons sont désormais tout proches de s'emparer de la Toison d'or... Enfin presque. Car Jason va d'abord devoir triompher des trois épreuves terrifiantes que lui réserve le roi Aiétès : dompter les taureaux d'Héphaïstos, qui crachent du feu par leurs naseaux : puis affronter une horde de 400 guerriers surpuissants ; et finalement se mesurer au gardien de la précieuse relique, un dragon qui ne dort jamais. Un ensemble de tâches qui semblent insurmontables, mais c'est sans compter que Jason. outre sa force, son courage et la bénédiction des dieux, dispose d'une alliée de poids : la sorcière Médée, qui n'est autre que... la fille du roi ! (payot.ch)",
     "slug": "les-maléfices-de-médée",
-    "cover_local": "/books/les-maléfices-de-médée/cover.jpg"
+    "cover_local": "/books/les-maléfices-de-médée/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cet album captivant, l'histoire revisitée de Médée plonge le lecteur au cœur de la mythologie grecque à travers le destin tragique et fascinant de cette redoutable magicienne. Fille du roi Eétès de Colchide, Médée possède de puissants dons magiques et voue un amour inconditionnel au héros Jason, qu'elle aide à s'emparer de la Toison d'or en trahissant sa propre famille. Ensemble, ils s'enfuient pour échapper à la colère royale, bravant de multiples dangers et scellant un pacte amoureux aussi passionné que dangereux.\n\nCependant, l'exil et les épreuves mettent à rude épreuve leur union, révélant la nature sombre et vengeresse de Médée lorsque Jason commence à s'éloigner d'elle pour des raisons politiques. Entre manipulation, sorts maléfiques et sacrifices ultimes, le récit met en lumière la métamorphose d'une femme amoureuse en une figure mythologique terrifiante. Sans dévoiler l'issue fatale de cette tragédie, l'œuvre explore la complexité psychologique d'une héroïne bafouée prête à tout pour défendre son honneur.",
+      "categories": [
+        "Bande dessinée",
+        "Mythologie grecque",
+        "Fantastique",
+        "Fiction historique"
+      ],
+      "themes": [
+        "La vengeance",
+        "La trahison",
+        "La magie et le merveilleux",
+        "La passion amoureuse"
+      ],
+      "key_takeaways": [
+        "Une relecture moderne et dynamique du mythe classique de Médée.",
+        "Une mise en valeur de la psychologie complexe d'une héroïne tiraillée entre amour et vengeance.",
+        "Un graphisme soigné qui plonge le lecteur dans l'ambiance mystique de la Grèce antique."
+      ],
+      "similar_books": [
+        "La Sagesse de mythes - Jason - Luc Ferry",
+        "Circé - Madeline Miller",
+        "Le Chant d'Achille - Madeline Miller"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste de bande dessinée française reconnue pour son travail d'adaptation des grands textes classiques et mythologiques. Elle collabore régulièrement avec les éditions Glénat, notamment sur la collection à succès \"La Sagesse des mythes\" dirigée par Luc Ferry."
+    }
   },
   {
     "title": "Le voyage de l'\"Argo\"",
@@ -500,7 +986,34 @@
     "lookupSource": "bnf",
     "pageCount": 56,
     "slug": "le-voyage-de-largo",
-    "cover_local": "/books/le-voyage-de-largo/cover.jpg"
+    "cover_local": "/books/le-voyage-de-largo/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cet ouvrage, Clotilde Bruneau revisite le mythe fondateur de la Toison d'or et l'épopée mythologique des Argonautes. Le récit suit Jason, héritier légitime du trône de Iolcos, qui rassemble les plus grands héros de la Grèce antique à bord du navire Argo pour accomplir une quête impossible : s'emparer de la Toison d'or gardée par un dragon en Colchide.\n\nTout au long de leur périple maritime, l'équipageaffronte de multiples épreuves, des tempêtes déchaînées aux créatures fantastiques, tout en naviguant à travers les intrigues des dieux de l'Olympe. Cette adaptation met en lumière la bravoure, la solidarité mais aussi les rivalités humaines au sein du groupe, offrant une immersion captivante dans la mythologie grecque classique.",
+      "categories": [
+        "Mythologie",
+        "Bande dessinée",
+        "Aventure",
+        "Fantastique"
+      ],
+      "themes": [
+        "Le voyage initiatique",
+        "Le destin et la volonté des dieux",
+        "L'héroïsme et le courage",
+        "La trahison et la loyauté"
+      ],
+      "key_takeaways": [
+        "Une réécriture moderne et accessible du mythe antique des Argonautes.",
+        "Un graphisme soigné qui met en valeur la grandeur des paysages mythologiques.",
+        "Une exploration psychologique des figures héroïques traditionnelles."
+      ],
+      "similar_books": [
+        "L'Iliade - Homer",
+        "L'Odyssée - Homer",
+        "La Sagesse des Mythes : Jason et la Toison d'or - Luc Ferry"
+      ],
+      "author_bio": "Clotilde Bruneau est une scénariste française de bande dessinée reconnue pour son travail d'adaptation d'œuvres littéraires et mythologiques. Elle collabore régulièrement avec des dessinateurs de renom pour donner vie à de grands classiques à travers des récits graphiques."
+    }
   },
   {
     "title": "Pensées distinguées",
@@ -534,7 +1047,36 @@
     "canonicalVolumeLink": "https://books.google.com/books/about/Pens%C3%A9es_distingu%C3%A9es.html?hl=&id=zLIA0gEACAAJ",
     "lookupSource": "google",
     "slug": "pensées-distinguées",
-    "cover_local": "/books/pensées-distinguées/cover.jpg"
+    "cover_local": "/books/pensées-distinguées/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cet ouvrage incisif et percutant, Julia de Funès décrypte l'absurdité du monde du travail contemporain et la prolifération des concepts managériaux vides de sens. À travers une analyse philosophique accessible, elle met en lumière la novlangue d'entreprise qui infantilise les salariés et nuit à l'efficacité réelle des organisations. L'autrice invite à une prise de recul salutaire pour redonner du sens, de la simplicité et de la responsabilité individuelle au cœur de nos vies professionnelles.\n\nLoin des recettes toutes faites du développement personnel, ce livre manie l'humour et la rigueur intellectuelle pour interroger notre rapport à l'autorité, au temps et à l'effort. En s'appuyant sur les grands philosophes, Julia de Funès démontre que la pensée critique est le meilleur rempart contre l'enfumage corporatiste. Une lecture indispensable pour tous ceux qui cherchent à réconcilier bon sens et performance au bureau.",
+      "categories": [
+        "Essai",
+        "Management",
+        "Philosophie",
+        "Sociologie du travail",
+        "Humor"
+      ],
+      "themes": [
+        "L'absurdité du management moderne",
+        "La perte de sens au travail",
+        "La novlangue d'entreprise",
+        "L'importance de la pensée critique",
+        "L'autonomie et la responsabilité"
+      ],
+      "key_takeaways": [
+        "Le jargon managérial moderne sert souvent à masquer le vide organisationnel et à infantiliser les collaborateurs.",
+        "Il est urgent de réhabiliter le bon sens et la simplicité pour restaurer l'efficacité et le bien-être au travail.",
+        "La philosophie et la réflexion critique constituent des outils puissants pour s'affranchir des diktats de l'entreprise moderne."
+      ],
+      "similar_books": [
+        "La Comédie (in)humaine - Julia de Funès & Nicolas Bouzou",
+        "La novlangue amicale - Alexandre Gefen",
+        "Le management des asiles de fous - Vincent de Gaulejac"
+      ],
+      "author_bio": "Julia de Funès est philosophe, conférencière et essayiste française, spécialisée dans les questions liées au monde du travail et au management. Elle est l'autrice de plusieurs ouvrages remarqués qui questionnent avec esprit les travers de notre société contemporaine."
+    }
   },
   {
     "title": "Révélation",
@@ -558,7 +1100,35 @@
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb47489823t",
     "lookupSource": "bnf",
     "slug": "révélation",
-    "cover_local": "/books/révélation/cover.jpg"
+    "cover_local": "/books/révélation/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans ce thriller de science-fiction haletant, le détective Barry Sutton enquête sur un phénomène mystérieux et terrifiant connu sous le nom de \"False Memory Syndrome\", une affection qui implante chez ses victimes des souvenirs poignants d'une vie qu'elles n'ont jamais vécue. Alors que la société commence à vaciller face à ces vies alternatives qui hantent les esprits, Barry croise la route de Helena Smith, une neuroscientifique brillante qui a consacré son existence à inventer une technologie révolutionnaire capable de préserver la mémoire humaine. Ensemble, ils se retrouvent happés dans une course contre la montre à travers le temps et l'espace pour empêcher une catastrophe absolue qui pourrait détruire la réalité elle-même.\n\nLe récit se développe comme un labyrinthe vertigineux où la science de pointe flirte avec le paranormal, poussant les protagonistes dans leurs derniers retranchements. Alors que la machine de Helena est détournée par des forces obscures, le monde bascule dans une boucle temporelle chaotique où chaque modification du passé engendre des conséquences cataclysmiques dans le présent. Alliant habilement physique quantique, dilemmes moraux et action non-stop, l'intrigue questionne la nature même de l'identité humaine et la valeur de nos souvenirs les plus précieux.",
+      "categories": [
+        "Science-fiction",
+        "Thriller",
+        "Voyage dans le temps",
+        "Roman suspense"
+      ],
+      "themes": [
+        "La mémoire et l'identité",
+        "Les paradoxes temporels",
+        "L'éthique scientifique",
+        "Le libre arbitre",
+        "L'amour et le sacrifice"
+      ],
+      "key_takeaways": [
+        "Une exploration fascinante des conséquences éthiques de la manipulation de la mémoire par la technologie.",
+        "Une structure narrative rythmée qui utilise le voyage dans le temps pour créer un suspense haletant et imprévisible.",
+        "Une réflexion profonde sur la construction de l'identité personnelle à travers le prisme de nos souvenirs vécus et rêvés."
+      ],
+      "similar_books": [
+        "Dark Matter - Blake Crouch",
+        "Recursion - Tom Sweterlitsch",
+        "7 secondes - Tom Sweterlitsch"
+      ],
+      "author_bio": "Blake Crouch est un auteur américain à succès, mondialement connu pour ses thrillers spéculatifs mêlant science-fiction et concepts psychologiques complexes. Ses romans, dont plusieurs ont été adaptés à l'écran, se caractérisent par un rythme effréné et des intrigues conceptuelles novatrices."
+    }
   },
   {
     "title": "Piranèse",
@@ -582,7 +1152,35 @@
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb474419898",
     "lookupSource": "bnf",
     "slug": "piranèse",
-    "cover_local": "/books/piranèse/cover.jpg"
+    "cover_local": "/books/piranèse/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Piranèse vit dans la Maison, un univers labyrinthique immense composé d'innombrables salles remplies de statues et traversées par des océans intérieurs. Pour lui, ce monde est un espace bienveillant et divin qu'il explore quotidiennement en tenant un journal minutieux pour consigner ses observations et rendre hommage à l'Autre, la seule autre personne vivante qu'il côtoie régulièrement.\n\nCependant, la quiétude de son existence est ébranlée par l'arrivée d'un visiteur énigmatique et les révélations fragmentaires d'un journal inconnu. Piranèse commence alors à enquêter sur son propre passé et sur la véritable nature de la Maison, découvrant peu à peu l'existence d'un monde extérieur et d'une sombre machination liée à la quête de savoirs oubliés.",
+      "categories": [
+        "Fantastique",
+        "Roman psychologique",
+        "Mystère",
+        "Fiction spéculative"
+      ],
+      "themes": [
+        "La solitude et l'isolement",
+        "La perception de la réalité",
+        "L'innocence face à la corruption",
+        "L'architecture comme métaphore mentale",
+        "La quête d'identité"
+      ],
+      "key_takeaways": [
+        "Une structure narrative unique basée sur la forme d'un journal intime rédigé par un narrateur naïf et profondément attachant.",
+        "Une réinvention moderne et poétique du mythe du Labyrinthe et de la figure du Minotaure.",
+        "Une exploration subtile de la mémoire, de la folie douce et de la beauté inhérente au monde naturel."
+      ],
+      "similar_books": [
+        "La Route - Cormac McCarthy",
+        "La Vallée des chevaux - Jean M. Auel",
+        "La Bibliothèque de minuit - Matt Haig"
+      ],
+      "author_bio": "Susanna Clarke est une romancière britannique reconnue, mondialement célèbre pour son premier roman à succès 'Jonathan Strange et Mr Norrell'. Elle se distingue par son style littéraire soigné et sa capacité à tisser des univers fantastiques d'une grande richesse imaginative."
+    }
   },
   {
     "title": "La dernière maison avant les bois",
@@ -606,7 +1204,35 @@
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb47433637g",
     "lookupSource": "bnf",
     "slug": "la-dernière-maison-avant-les-bois",
-    "cover_local": "/books/la-dernière-maison-avant-les-bois/cover.jpg"
+    "cover_local": "/books/la-dernière-maison-avant-les-bois/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Ted Barnes vit reclus au cœur d'une forêt isolée avec sa fille et ses chiens recueillis, tentant de mener une existence paisible loin des tourments du monde. Cependant, leur quotidien fragile est bouleversé par l'arrivée d'une jeune fille perturbée, cherchant désespérément refuge et affirmant qu'un terrible secret se cache dans les bois environnants. Tandis que les traumatismes du passé refont surface, la frontière entre la réalité et la folie commence dangereusement à s'estomper, plongeant les habitants de la maison dans une atmosphère de paranoïa.\n\nRoman choral à la structure narrative complexe et labyrinthique, l'histoire se dévoile à travers les points de vue de plusieurs narrateurs, dont l'un n'est autre que l'une des chiennes de Ted. Catriona Ward tisse magistralement une intrigue sombre et étouffante où les apparences sont constamment trompeuses. Le lecteur est ainsi entraîné dans une enquête psychologique troublante qui explore la nature de la mémoire, de la culpabilité et de la monstruosité humaine, sans jamais révéler ses secrets les plus sombres avant le terme.",
+      "categories": [
+        "Thriller psychologique",
+        "Roman policier",
+        "Fiction d'horreur",
+        "Suspense"
+      ],
+      "themes": [
+        "Les traumatismes familiaux",
+        "L'isolement et la nature",
+        "La perception de la réalité et la folie",
+        "Les secrets de famille",
+        "Le lien entre l'humain et l'animal"
+      ],
+      "key_takeaways": [
+        "Une narration originale et déstabilisante utilisant notamment le point de vue d'un chien comme narrateur.",
+        "Une construction en puzzle qui manipule habilement le lecteur grâce à des révélations progressives.",
+        "Une exploration profonde de la psychologie des personnages meurtris par des secrets indicibles."
+      ],
+      "similar_books": [
+        "Le Manoir des illusions - Catriona Ward",
+        "La Fille du train - Paula Hawkins",
+        "Le Silence des agneaux - Thomas Harris"
+      ],
+      "author_bio": "Catriona Ward est une autrice britannique reconnue de thrillers psychologiques et de romans d'horreur, lauréate de plusieurs prix prestigieux du genre. Elle a passé son enfance aux quatre coins du monde, ce qui influence fortement les décors étranges et isolés de ses œuvres."
+    }
   },
   {
     "title": "Galatée ; suivi du Chant d'Achille ; et de Circé",
@@ -663,7 +1289,34 @@
       "thumbnail": "https://books.google.com/books/content?id=7qlTmwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
     },
     "slug": "substance-mort",
-    "cover_local": "/books/substance-mort/cover.jpg"
+    "cover_local": "/books/substance-mort/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans un futur proche ravagé par l'addiction à une substance hallucinogène extrêmement puissante connue sous le nom de « Substance M », un groupe de marginaux vit en marge de la société dans une maison de banlieue en Californie. Parmi eux se trouve Bob Arctor, un agent infiltré de la brigade des stupéfiants qui, pour maintenir sa couverture, sombre lui aussi dans la dépendance et perd peu à peu contact avec la réalité. Au fil du temps, la drogue provoque une dissociation irrémédiable des hémisphères cérébraux, le menant à une double identité où il ne se reconnaît même plus lui-même.\n\nPour protéger les agents secrets, la police utilise des combinaisons brouilleuses qui modifient en permanence l'apparence physique de ceux qui les portent, créant une atmosphère de paranoïa généralisée où personne ne sait qui est réellement qui. Arctor se retrouve ainsi chargé de surveiller ses propres faits et gestes par sa hiérarchie, piégé dans un engrenage kafkaïen. Alors que ses amis commencent à souffrir de troubles mentaux irréversibles, le roman explore la descente aux enfers de ces âmes perdues sans jamais révéler immédiatement le dénouement tragique de cette enquête.",
+      "categories": [
+        "Science-fiction",
+        "Roman psychologique",
+        "Cyberpunk",
+        "Fiction dystopique"
+      ],
+      "themes": [
+        "La toxicomanie et la dépendance",
+        "L'perte de l'identité et la dissociation",
+        "La paranoïa et la surveillance étatique",
+        "La frontière fragile entre la réalité et l'illusion"
+      ],
+      "key_takeaways": [
+        "Une structure narrative profondément ancrée dans l'expérience de la confusion mentale et de la perte de repères.",
+        "Une inspiration largement autobiographique tirée des propres luttes de Philip K. Dick contre la toxicomanie dans les années 1970.",
+        "Une réflexion poignante et désabusée sur la guerre contre la drogue et son impact destructeur sur la jeunesse marginalisée."
+      ],
+      "similar_books": [
+        "Le Maître du Haut Château - Philip K. Dick",
+        "Ubik - Philip K. Dick",
+        "La Fin du tout venant - Thomas Pynchon"
+      ],
+      "author_bio": "Philip K. Dick fut un écrivain américain de science-fiction prolifique, reconnu pour ses explorations novatrices de la nature de la réalité et de l'identité humaine. Son œuvre visionnaire a profondément influencé la culture populaire et a inspiré de nombreuses adaptations cinématographiques majeures telles que Blade Runner et Minority Report."
+    }
   },
   {
     "title": "Par-delà le mur du sommeil",
@@ -741,6 +1394,8 @@
     "description": "\" C'était le reflet vampirique de la pourriture, des temps disparus et de la désolation; le phantasme, putride et gras d'égouttures, d'une révélation pernicieuse dont la terre pitoyable aurait dû pour toujours masquer l'apparence nue. Dieu sait que cette chose n'était pas de ce monde - ou n'était plus de ce monde - et pourtant au sein de mon effroi, je pus reconnaître dans sa matière rongée, rognée, où transparaissaient des os, comme un grotesque et ricanant travesti de la forme humaine. Il y avait, dans cet appareil pourrissant et décomposé, une sorte de qualité innommable qui me glaça encore plus. \"",
     "categories": [
       "Fiction"
-    ]
+    ],
+    "slug": "je-suis-dailleurs",
+    "cover_local": "/books/je-suis-dailleurs/cover.jpg"
   }
 ]

@@ -18,10 +18,24 @@ description: En face de la citadelle imprenable de Troie se tient l'armée grecq
 language: fr
 categories:
 - Gods, Greek
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+themes:
+- La vanité et l'orgueil
+- Le destin et la fatalité
+- La beauté et la convoitise
+- Les influences divines sur les hommes
+key_takeaways:
+- Une réécriture fluide et accessible des grands mythes grecs pour un large public.
+- Un graphisme soigné qui met en valeur la beauté des décors antiques et l'expressivité
+  des dieux.
+- Une mise en place narrative efficace qui pose les bases dramatiques de la guerre
+  de Troie.
+similar_books:
+- 'La Sagesse des mythes : La Naissance de la déesse - Luc Ferry'
+- Ulysse - Emmanuel Lepage
+- Gilgamesh - Dav Guedj
+author_bio: Clotilde Bruneau est une scénariste française de bande dessinée, particulièrement
+  reconnue pour son travail d'adaptation littéraire et mythologique. Elle collabore
+  régulièrement avec la collection « La Sagesse des mythes » dirigée par Luc Ferry.
 isbn: '9782344001660'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45119769m
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344001660-L.jpg

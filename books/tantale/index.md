@@ -16,11 +16,30 @@ description: Tantale, roi de Phrygie, est un être humain exceptionnel. A tel po
   d'Artémis et Apollon, ou encore Phaéton, qui voulut prendre la place de son père,
   Hélios, aux commandes du char du dieu-Soleil...
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Bande dessinée
+- Mythologie grecque
+- Fantastique
+- Fiction historique
+themes:
+- L'hubris et la démesure
+- La colère des dieux
+- La transgression et le péché
+- Le destin et la fatalité
+key_takeaways:
+- Une réinterprétation moderne et dynamique d'un mythe fondateur de la Grèce antique.
+- Un soin particulier apporté à la psychologie des personnages et à la tragédie de
+  leur condition.
+- Une esthétique visuelle et narrative qui plonge le lecteur au cœur de l'Olympe et
+  de ses tourments.
+similar_books:
+- Prométhée - Christophe Bec
+- 'La Sagesse des Mythes : Zeus - Luc Ferry'
+- Ulysse - Emmanuel Lepage
+author_bio: Clotilde Bruneau est une scénariste française de bande dessinée reconnue
+  pour son travail d'adaptation de classiques et de mythes. Elle collabore régulièrement
+  avec les éditions Glénat pour insuffler une nouvelle vie aux grandes histoires du
+  patrimoine littéraire et historique.
 isbn: '9782344014233'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb45712719d
 thumbnail: https://covers.openlibrary.org/b/isbn/9782344014233-L.jpg
