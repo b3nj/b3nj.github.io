@@ -1,0 +1,68 @@
+name: Publish Micro Post
+
+on:
+  repository_dispatch:
+    types: [new_micro]
+
+permissions:
+  contents: write
+
+jobs:
+  build_post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout gh-pages branch
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+
+      - name: Generate Micro Post
+        env:
+          POST_TEXT: ${{ github.event.client_payload.text }}
+          IMAGE_B64: ${{ github.event.client_payload.image_b64 }}
+          IMAGE_EXT: ${{ github.event.client_payload.image_ext }}
+        run: |
+          python3 -c '
+          import os, base64
+          from datetime import datetime, timezone
+
+          now = datetime.now(timezone.utc)
+          slug = now.strftime("%Y-%m-%d-%H%M%S")
+          iso_date = now.strftime("%Y-%m-%d %H:%M:%S +0000")
+
+          text = os.environ.get("POST_TEXT", "").strip()
+          img_b64 = os.environ.get("IMAGE_B64", "").strip()
+          img_ext = os.environ.get("IMAGE_EXT", "jpg").strip() or "jpg"
+
+          category = "note"
+          if any(k in text.lower() for k in ["wordle", "connections", "sudoku", "strands", "🟩", "🟨", "⬛"]):
+              category = "game"
+          elif img_b64 and not text:
+              category = "photo"
+
+          image_path = ""
+          if img_b64:
+              os.makedirs("assets/micro", exist_ok=True)
+              filename = f"{slug}.{img_ext}"
+              full_img_path = f"assets/micro/{filename}"
+              with open(full_img_path, "wb") as f:
+                  f.write(base64.b64decode(img_b64))
+              image_path = f"/{full_img_path}"
+
+          os.makedirs("_micro", exist_ok=True)
+          md_content = f"---\ndate: {iso_date}\ncategory: {category}\n"
+          if image_path:
+              md_content += f"image: {image_path}\n"
+          md_content += f"---\n{text}\n"
+
+          with open(f"_micro/{slug}.md", "w", encoding="utf-8") as f:
+              f.write(md_content)
+          '
+
+      - name: Commit and Push to gh-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add _micro/ assets/micro/
+          git commit -m "New micro post"
+          git push origin gh-pages
