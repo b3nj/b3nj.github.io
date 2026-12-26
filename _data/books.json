@@ -2900,5 +2900,27 @@
     },
     "slug": "le-dieu-venu-du-centaure",
     "cover_local": "/books/le-dieu-venu-du-centaure/cover.jpg"
+  },
+  {
+    "title": "Time corridor",
+    "authors": [
+      "Dahlia Perez"
+    ],
+    "publisher": "Pocket",
+    "publishedDate": "2023",
+    "pageCount": 585,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782266334280"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "226633428X"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb47400055d",
+    "lookupSource": "bnf"
   }
 ]
