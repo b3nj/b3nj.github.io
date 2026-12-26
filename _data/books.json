@@ -2124,6 +2124,8 @@
     "previewLink": "http://books.google.com/books?id=BKU-PgAACAAJ&dq=isbn:9782266121026&hl=&cd=1&source=gbs_api",
     "infoLink": "http://books.google.com/books?id=BKU-PgAACAAJ&dq=isbn:9782266121026&hl=&source=gbs_api",
     "canonicalVolumeLink": "https://books.google.com/books/about/Le_Silmarillion.html?hl=&id=BKU-PgAACAAJ",
-    "lookupSource": "google"
+    "lookupSource": "google",
+    "slug": "le-silmarillion",
+    "cover_local": "/books/le-silmarillion/cover.jpg"
   }
 ]
