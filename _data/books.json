@@ -2127,5 +2127,27 @@
     "lookupSource": "google",
     "slug": "le-silmarillion",
     "cover_local": "/books/le-silmarillion/cover.jpg"
+  },
+  {
+    "title": "Le temps désarticulé",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "Éd. J'ai lu",
+    "publishedDate": "1996",
+    "pageCount": 250,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2277241334"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782277241331"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb35806402p",
+    "lookupSource": "bnf"
   }
 ]
