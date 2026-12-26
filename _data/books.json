@@ -2678,5 +2678,30 @@
     },
     "slug": "les-chaînes-de-lavenir",
     "cover_local": "/books/les-chaînes-de-lavenir/cover.jpg"
+  },
+  {
+    "title": "Loterie solaire",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "Éditions J'ai lu",
+    "publishedDate": "1974",
+    "pageCount": 182,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2277125474"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782277125471"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb345664206",
+    "lookupSource": "bnf",
+    "categories": [
+      "Science fiction"
+    ]
   }
 ]
