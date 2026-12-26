@@ -3036,6 +3036,35 @@
     "previewLink": "http://books.google.com/books?id=r9UePwAACAAJ&dq=isbn:9782290302484&hl=&cd=1&source=gbs_api",
     "infoLink": "http://books.google.com/books?id=r9UePwAACAAJ&dq=isbn:9782290302484&hl=&source=gbs_api",
     "canonicalVolumeLink": "https://books.google.com/books/about/Le_ma%C3%AEtre_du_Haut_Ch%C3%A2teau.html?hl=&id=r9UePwAACAAJ",
-    "lookupSource": "google"
+    "lookupSource": "google",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans une uchronie où les forces de l'Axe ont remporté la Seconde Guerre mondiale, les États-Unis sont divisés entre l'Empire du Japon et le Grand Reich germanique. L'intrigue suit plusieurs personnages ordinaires, dont un antiquaire de San Francisco et une jeune femme pratiquant le judo, qui naviguent dans cette réalité oppressante et divisée. Leurs destins se croisent indirectement autour d'un livre étrange, \"Le poids de la grasshopper\", écrit par un auteur reclus mystérieux, qui décrit un monde où les Alliés ont gagné la guerre.\n\nCe roman explore la nature fragile de la réalité et la perception de la vérité à travers le prisme de la propagande et de la science-fiction. Les protagonistes remettent en question l'ordre établi et cherchent le sens de l'existence dans un univers façonné par le totalitarisme. Alors que la tension monte entre les superpuissances victorieuses, le livre mystérieux devient un catalyseur de doute et d'espoir clandestin, sans jamais révéler totalement ses secrets ni gâcher l'ambiance énigmatique de l'œuvre.",
+      "categories": [
+        "Science-fiction",
+        "Uchronie",
+        "Roman historique alternatif",
+        "Fiction dystopique"
+      ],
+      "themes": [
+        "La fragilité de la réalité et de l'illusion",
+        "Les conséquences du totalitarisme et du fascisme",
+        "Le libre arbitre face au destin",
+        "Le rôle de l'art et de la littérature comme résistance"
+      ],
+      "key_takeaways": [
+        "Une construction narrative polyphonique qui alterne habilement entre les points de vue de plusieurs personnages aux destins croisés.",
+        "L'utilisation magistrale de la technique de la \"mise en abyme\" avec le livre dans le livre, brouillant les frontières de la fiction.",
+        "Une réflexion philosophique profonde inspirée par le Yi Jing (Livre des mutations) sur le hasard et la causalité."
+      ],
+      "similar_books": [
+        "Le complot contre l'Amérique - Philip Roth",
+        "La Brigade de l'arc-en-ciel - Jo Walton",
+        "1984 - George Orwell"
+      ],
+      "author_bio": "Philip K. Dick (1928-1982) est l'un des auteurs américains les plus influents de la science-fiction, reconnu pour ses explorations novatrices de la conscience, de la paranoïa et de la nature de la réalité. Ses œuvres majeures, souvent adaptées au cinéma, incluent \"Blade Runner\", \"Total Recall\" et \"Minority Report\"."
+    },
+    "slug": "le-maître-du-haut-château",
+    "cover_local": "/books/le-maître-du-haut-château/cover.jpg"
   }
 ]
