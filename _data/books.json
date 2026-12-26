@@ -2126,7 +2126,36 @@
     "canonicalVolumeLink": "https://books.google.com/books/about/Le_Silmarillion.html?hl=&id=BKU-PgAACAAJ",
     "lookupSource": "google",
     "slug": "le-silmarillion",
-    "cover_local": "/books/le-silmarillion/cover.jpg"
+    "cover_local": "/books/le-silmarillion/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Le Silmarillion raconte la genèse et les premiers âges d'Eä, l'univers fantastique imaginé par J. R. R. Tolkien, bien avant les événements du Hobbit et du Seigneur des Anneaux. L'œuvre s'ouvre sur la création musicale du monde par les Valar, les puissances angéliques, et relate la chute tragique de Melkor, le premier Seigneur des Ténèbres, qui s'oppose à l'harmonie divine. Le récit se focalise ensuite sur les Elfes, les Premiers-Nés, et en particulier sur le destin maudit des Noldor, provoqués par le vol des Silmarils, des joyaux sacrés façonnés par Fëanor qui contiennent la lumière pure des Arbres Valar.\n\nÀ travers des fresques épiques, le livre retrace les guerres acharnées menées par les Elfes et les Hommes alliés contre les armées de Morgoth en Terre du Milieu. On y découvre des figures légendaires, des trahisons déchirantes et des amours impossibles, comme celui de Beren et Lúthien, dont la quête pour arracher un Silmaril de la couronne du Ténébreux changera le cours du monde. Cet ouvrage fondateur pose les bases mythologiques, linguistiques et géographiques de l'ensemble de l'œuvre ardaïque de Tolkien, offrant une profondeur historique saisissante.",
+      "categories": [
+        "Fantasy",
+        "Mythologie",
+        "Roman fantastique",
+        "Littérature britannique",
+        "Épopée"
+      ],
+      "themes": [
+        "La création et la chute",
+        "La corruption par le pouvoir",
+        "Le destin et le libre-arbitre",
+        "La transmission mémorielle et l'histoire",
+        "L'héroïsme tragique"
+      ],
+      "key_takeaways": [
+        "La création d'un univers fictif d'une cohérence mythologique et historique sans équivalent dans la littérature moderne.",
+        "L'utilisation d'un style noble et archaïque, inspiré des sagas nordiques et des épopées anciennes.",
+        "L'exploration profonde de la dialectique entre la lumière de la création et les ténèbres de la corruption."
+      ],
+      "similar_books": [
+        "Le Seigneur des Anneaux - J. R. R. Tolkien",
+        "Contes et légendes inachevés - J. R. R. Tolkien",
+        "Le cycle d'Elric - Michael Moorcock"
+      ],
+      "author_bio": "John Ronald Reuel Tolkien, né en 1892 et mort en 1973, était un écrivain, poète, philologue et professeur d'université britannique. Il est mondialement reconnu comme le père de la fantasy moderne grâce à ses œuvres magistrales consacrées à la Terre du Milieu."
+    }
   },
   {
     "title": "Le temps désarticulé",
@@ -2148,6 +2177,35 @@
       }
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb35806402p",
-    "lookupSource": "bnf"
+    "lookupSource": "bnf",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans une petite ville apparemment idyllique des années 1950, Ragle Gumm gagne sa vie en réussissant quotidiennement un jeu de concours publié dans un journal local, intitulé \"Où l'homme vert va-t-il se cacher ?\". Cependant, la réalité commence à se fissurer autour de lui de manière subtile mais alarmante : des objets matériels se désintègrent pour laisser place à des étiquettes minimalistes portant leur nom, et des fragments de journaux ou de publicités révèlent un monde complètement différent. Ragle, en proie à une angoisse croissante, se rend compte que son environnement familier n'est qu'une illusion soigneusement construite.\n\nAlors que les certitudes de Ragle s'effondrent, il tente de fuir cette banlieue artificielle pour découvrir la véritable nature de sa situation. Il soupçonne qu'une guerre dévaste le monde extérieur et que son existence paisible est orchestrée pour le dissimuler. Ce roman explore magistralement la paranoïa et la construction de la réalité, posant les bases des thèmes phares qui feront la renommée de l'auteur dans la science-fiction moderne.",
+      "categories": [
+        "Science-fiction",
+        "Roman psychologique",
+        "Fiction spéculative",
+        "Cyberpunk (précurseur)"
+      ],
+      "themes": [
+        "La nature de la réalité et l'illusion",
+        "La paranoïa et l'aliénation mentale",
+        "La manipulation psychologique et gouvernementale",
+        "La nostalgie d'une époque révolue"
+      ],
+      "key_takeaways": [
+        "Une exploration pionnière de la perception altérée de la réalité qui anticipe des œuvres comme The Truman Show.",
+        "L'utilisation magistrale du doute paranoïaque pour créer un climat d'angoisse psychologique profond chez le protagoniste.",
+        "Une critique subtile de l'idéalisation de la banlieue américaine des années 1950 à travers le prisme de la science-fiction."
+      ],
+      "similar_books": [
+        "Ubik - Philip K. Dick",
+        "Le Maître du Haut Château - Philip K. Dick",
+        "Simulacres - Philip K. Dick"
+      ],
+      "author_bio": "Philip K. Dick était un auteur américain visionnaire de science-fiction, reconnu pour ses explorations philosophiques de la conscience et de l'identité. Son œuvre prolifique a profondément influencé la culture populaire moderne et a inspiré de nombreuses adaptations cinématographiques majeures."
+    },
+    "slug": "le-temps-désarticulé",
+    "cover_local": "/books/le-temps-désarticulé/cover.jpg"
   }
 ]
