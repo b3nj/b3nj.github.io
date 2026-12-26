@@ -2793,5 +2793,30 @@
     },
     "slug": "minority-report",
     "cover_local": "/books/minority-report/cover.jpg"
+  },
+  {
+    "title": "La couleur tombée du ciel",
+    "authors": [
+      "Howard Phillips Lovecraft"
+    ],
+    "publisher": "A. Michel",
+    "publishedDate": "2003",
+    "pageCount": 89,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2226137254"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782226137258"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb38991687p",
+    "lookupSource": "bnf",
+    "categories": [
+      "Fantasy fiction"
+    ]
   }
 ]
