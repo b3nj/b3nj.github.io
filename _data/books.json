@@ -2446,5 +2446,28 @@
     "lookupSource": "bnf",
     "slug": "en-attendant-lannée-dernière",
     "cover_local": "/books/en-attendant-lannée-dernière/cover.jpg"
+  },
+  {
+    "title": "Dans l'abîme du temps",
+    "authors": [
+      "Howard Phillips Lovecraft"
+    ],
+    "publisher": "Points",
+    "publishedDate": "2015",
+    "pageCount": 141,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782757851395"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "275785139X"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb44321549x",
+    "lookupSource": "bnf",
+    "description": "Alors nous y voilà : Un monde où toutes les peurs peuvent surgir du contexte le plus ordinaire et qui nous livre en même temps te plus étrange quotidien de l'Amérique début de siècle. Des monstres dans tes replis de ta mer ou tes fonds reculés de la terre, ta possibilité de traversées du temps, l'étonnement de mondes précédant le nôtre. François Ban"
   }
 ]
