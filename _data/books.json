@@ -2229,6 +2229,8 @@
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb369764582",
     "lookupSource": "bnf",
-    "subtitle": "nouvelles"
+    "subtitle": "nouvelles",
+    "slug": "le-crâne",
+    "cover_local": "/books/le-crâne/cover.jpg"
   }
 ]
