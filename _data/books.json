@@ -2951,5 +2951,27 @@
     },
     "slug": "time-corridor",
     "cover_local": "/books/time-corridor/cover.jpg"
+  },
+  {
+    "title": "Ce que les morts nous disent",
+    "authors": [
+      "Reynald Roussel"
+    ],
+    "publisher": "Éd. France loisirs",
+    "publishedDate": "2005",
+    "pageCount": 254,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2744187461"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782744187469"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb400941535",
+    "lookupSource": "bnf"
   }
 ]
