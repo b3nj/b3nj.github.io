@@ -2092,5 +2092,38 @@
     },
     "slug": "labyrinthes",
     "cover_local": "/books/labyrinthes/cover.jpg"
+  },
+  {
+    "title": "Le Silmarillion",
+    "authors": [
+      "J. R. R. Tolkien"
+    ],
+    "publisher": "Distribooks",
+    "publishedDate": "2002-03-01",
+    "description": "Les Premiers jours du Monde étaient à peine passés quand Fëanor, le plus doué des elfes, créa les trois Silmarils. Ces bijoux renfermaient la Lumière des Deux Arbres de Valinor. Morgoth, le premier Prince de la Nuit, était encore sur la Terre du Milieu, et il fut fâché d'apprendre que la Lumière allait se perpétuer. Alors il enleva les Silmarils, les fit sertir dans son diadème et garder dans la forteresse d'Angband. Les elfes prirent les armes pour reprendre les joyaux et ce fut la première de toutes les guerres. Longtemps, longtemps après, lors de la Guerre de l'Anneau, Elrond et Galadriel en parlaient encore.",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2266121022"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782266121026"
+      }
+    ],
+    "readingModes": {
+      "text": false,
+      "image": false
+    },
+    "pageCount": 478,
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "language": "fr",
+    "previewLink": "http://books.google.com/books?id=BKU-PgAACAAJ&dq=isbn:9782266121026&hl=&cd=1&source=gbs_api",
+    "infoLink": "http://books.google.com/books?id=BKU-PgAACAAJ&dq=isbn:9782266121026&hl=&source=gbs_api",
+    "canonicalVolumeLink": "https://books.google.com/books/about/Le_Silmarillion.html?hl=&id=BKU-PgAACAAJ",
+    "lookupSource": "google"
   }
 ]
