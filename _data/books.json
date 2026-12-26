@@ -2820,5 +2820,28 @@
     ],
     "slug": "la-couleur-tombée-du-ciel",
     "cover_local": "/books/la-couleur-tombée-du-ciel/cover.jpg"
+  },
+  {
+    "title": "Le dieu venu du Centaure",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "J'ai lu",
+    "publishedDate": "2013",
+    "pageCount": 280,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782290068922"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2290068926"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb436225277",
+    "lookupSource": "bnf",
+    "description": "Qui est palmer Eldritch ? Un aventurier parti dix ans plus tôt découvrir les richesses de Proxima du Centaure, aujourd'hui de retour dans le Système solaire. Un nabab de l'industrie qui s'apprête à lancer le K - Priss, une drogue destinée à remplacer le D - Liss, et à lui assurer le monopole du juteux marché des colons martiens. Un dieu omniprésent qui s'incarne dans chacun de vos trips. Un organisme extraterrestre venu prendre le contrôle de la Terre. Oui, tout cela, et peut-être plus encore."
   }
 ]
