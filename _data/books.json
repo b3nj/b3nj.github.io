@@ -2445,7 +2445,34 @@
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb34968490j",
     "lookupSource": "bnf",
     "slug": "en-attendant-lannée-dernière",
-    "cover_local": "/books/en-attendant-lannée-dernière/cover.jpg"
+    "cover_local": "/books/en-attendant-lannée-dernière/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans le futur, la Terre est politiquement dominée par une alliance entre l'hégémonie de Bleekmen et le Protectorat de Lilister, tandis qu'une guerre dévastatrice fait rage sur Mars. Le docteur Eric Sweet sculpte des organismes vivants pour survivre psychologiquement dans un monde en décomposition, tout en vivant un mariage toxique avec Kathy, une femme profondément dépressive et dépendante d'une drogue hallucinogène appelée le JJ-180. Lorsque Kathy fait l'expérience du JJ-180, elle découvre non seulement des visions du futur mais aussi la capacité d'y voyager, déclenchant une série d'événements temporels chaotiques qui menacent de modifier irrémédiablement la trame de la réalité.",
+      "categories": [
+        "Science-fiction",
+        "Roman",
+        "Littérature américaine",
+        "Dystopie"
+      ],
+      "themes": [
+        "Voyage dans le temps et altération de la réalité",
+        "Dépendance et fuite de la conscience",
+        "Relations conjugales toxiques et aliénation",
+        "Guerre interplanétaire et géopolitique"
+      ],
+      "key_takeaways": [
+        "Exploration magistrale des conséquences psychologiques de la perception altérée du temps et de l'espace.",
+        "Utilisation caractéristique d'une substance chimique fictive (le JJ-180) comme catalyseur pour révéler les failles de la condition humaine.",
+        "Peinture sombre et réaliste d'un mariage brisé au cœur d'un univers géopolitique oppressant."
+      ],
+      "similar_books": [
+        "Ubik - Philip K. Dick",
+        "Le Dieu venu du Centaure - Philip K. Dick",
+        "Les Dépossédés - Ursula K. Le Guin"
+      ],
+      "author_bio": "Philip K. Dick (1928-1982) est l'un des auteurs les plus influents de la science-fiction moderne, célèbre pour ses explorations de la paranoïa, de la nature de la réalité et de l'identité humaine. Ses œuvres majeures ont inspiré de nombreux films cultes, dont Blade Runner, Total Recall et Minority Report."
+    }
   },
   {
     "title": "Dans l'abîme du temps",
@@ -2468,6 +2495,35 @@
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb44321549x",
     "lookupSource": "bnf",
-    "description": "Alors nous y voilà : Un monde où toutes les peurs peuvent surgir du contexte le plus ordinaire et qui nous livre en même temps te plus étrange quotidien de l'Amérique début de siècle. Des monstres dans tes replis de ta mer ou tes fonds reculés de la terre, ta possibilité de traversées du temps, l'étonnement de mondes précédant le nôtre. François Ban"
+    "description": "Alors nous y voilà : Un monde où toutes les peurs peuvent surgir du contexte le plus ordinaire et qui nous livre en même temps te plus étrange quotidien de l'Amérique début de siècle. Des monstres dans tes replis de ta mer ou tes fonds reculés de la terre, ta possibilité de traversées du temps, l'étonnement de mondes précédant le nôtre. François Ban",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans \"Dans l'abîme du temps\", le professeur Nathaniel Wingate Peaslee subit une amnésie soudaine de cinq ans durant laquelle sa personnalité est supplantée par celle d'une conscience extraterrestre issue d'une civilisation millénaire, la Grande Race de Yith. À son réveil, il lutte pour retrouver une vie normale tout en étant hanté par des visions cauchemardesques et des souvenirs troublants d'autres époques et mondes.\n\nDes années plus tard, tourmenté par la nature de ces visions, il organise une expédition archéologique dans le désert australien pour exhaler les ruines cyclopéennes de cette race préhistorique. Ce voyage aux confins de la terre le confrontera à la terrifiante réalité de l'histoire cosmique et à la place insignifiante de l'humanité dans l'univers.",
+      "categories": [
+        "Science-fiction",
+        "Fantastique",
+        "Horreur cosmique",
+        "Littérature américaine"
+      ],
+      "themes": [
+        "L'insignifiance de l'humanité face au cosmos",
+        "Le voyage temporel et le transfert de conscience",
+        "La mémoire et la folie",
+        "Les civilisations préhumaines"
+      ],
+      "key_takeaways": [
+        "Une exploration magistrale du concept de l'horreur cosmique où le temps et l'espace se dilatent pour écraser l'importance de l'homme.",
+        "L'utilisation brillante de l'archéologie et de la science pour ancrer le fantastique dans une fausse réalité scientifique.",
+        "Un chef-d'œuvre de la maturité de Lovecraft qui s'éloigne du pur fantastique gothique pour intégrer des éléments de science-fiction spéculative."
+      ],
+      "similar_books": [
+        "Les Montagnes hallucinées - Howard Phillips Lovecraft",
+        "L'Appel de Cthulhu - Howard Phillips Lovecraft",
+        "La Chute de la Maison Usher - Edgar Allan Poe"
+      ],
+      "author_bio": "Howard Phillips Lovecraft (1890-1937) est un écrivain américain considéré comme l'un des maîtres incontestés de la littérature d'horreur et fantastique. Il est le créateur du mythe de Cthulhu, un panthéon de divinités cosmiques qui a profondément influencé la culture populaire moderne."
+    },
+    "slug": "dans-labîme-du-temps",
+    "cover_local": "/books/dans-labîme-du-temps/cover.jpg"
   }
 ]
