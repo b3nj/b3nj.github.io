@@ -2576,5 +2576,27 @@
     },
     "slug": "lœil-dans-le-ciel",
     "cover_local": "/books/lœil-dans-le-ciel/cover.jpg"
+  },
+  {
+    "title": "Dedalusman",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "Librairie des Champs-Élysées",
+    "publishedDate": "1974",
+    "pageCount": 253,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2702403077"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782702403075"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb345730526",
+    "lookupSource": "bnf"
   }
 ]
