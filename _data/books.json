@@ -2732,5 +2732,35 @@
     },
     "slug": "loterie-solaire",
     "cover_local": "/books/loterie-solaire/cover.jpg"
+  },
+  {
+    "title": "Minority report",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "Gollancz",
+    "publishedDate": "2002",
+    "pageCount": 290,
+    "language": "en",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "1857987381"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9781857987386"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb38853773r",
+    "lookupSource": "bnf",
+    "description": "Imagine a future where crimes can be detected before they are committed, and criminals are convicted and sentenced for crimes before committing them. This is the scenario of Philip K. Dick's classic story, now filmed by Steven Spielberg, starring Tom Cruise. In addition to 'Minority Report' this exclusive collection includes nine other outstanding short stories by the twentieth century's outstanding sf master, three of which have been made into feature films.",
+    "categories": [
+      "Crime prevention"
+    ],
+    "imageLinks": {
+      "smallThumbnail": "https://books.google.com/books/content?id=tzU9PgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "thumbnail": "https://books.google.com/books/content?id=tzU9PgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    }
   }
 ]
