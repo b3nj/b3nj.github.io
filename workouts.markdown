@@ -4,7 +4,7 @@ title: "Workouts"
 permalink: /workouts/
 ---
 
-3048 sessions over 2178 days, 3150 h 53 in total, from 2020-11-18 to 2026-12-25.
+3049 sessions over 2179 days, 3151 h 57 in total, from 2020-11-18 to 2026-12-26.
 
 ## By sport
 
@@ -15,7 +15,7 @@ permalink: /workouts/
 | Elliptical | 671 | 272 h 01 | – | 186011 |
 | Walking | 185 | 240 h 03 | 666.1 | 70002 |
 | Cycling | 253 | 146 h 56 | 2473.2 | 71221 |
-| Tennis | 34 | 41 h 12 | 72.0 | 16859 |
+| Tennis | 35 | 42 h 16 | 74.1 | 17265 |
 | Squash | 35 | 35 h 15 | 72.2 | 26878 |
 | Cooldown | 36 | 32 h 11 | – | 13762 |
 | Downhill Skiing | 10 | 26 h 49 | 145.7 | 16691 |
@@ -34,15 +34,15 @@ permalink: /workouts/
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| Last 28 days | 39 | 51 h 32 | 58.1 | 22836 |
-| Previous 28 days | 45 | 50 h 39 | 54.9 | 22007 |
+| Last 28 days | 38 | 50 h 59 | 59.4 | 22722 |
+| Previous 28 days | 45 | 50 h 48 | 54.7 | 22018 |
 
 ## Year to date
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| 2026 | 501 | 689 h 48 | 980.0 | 307089 |
-| 2025 | 539 | 667 h 34 | 1003.5 | 309170 |
+| 2026 | 502 | 690 h 52 | 982.2 | 307495 |
+| 2025 | 540 | 669 h 01 | 1005.4 | 309653 |
 
 ## Intensity
 
@@ -62,7 +62,7 @@ permalink: /workouts/
 | Soccer | 35 min | 94 | 116 |
 | Squash | 1 h 00 | 139 | 210 |
 | Swimming | 19 min | 105 | 149 |
-| Tennis | 1 h 13 | 108 | 194 |
+| Tennis | 1 h 12 | 108 | 194 |
 | Traditional Strength Training | 30 min | 70 | 72 |
 | Underwater Diving | 3 min | 99 | 108 |
 | Walking | 1 h 18 | 98 | 192 |
@@ -77,14 +77,14 @@ permalink: /workouts/
 | Wednesday | 386 | 331 h 13 | 662.1 | 154614 |
 | Thursday | 411 | 520 h 28 | 877.2 | 259952 |
 | Friday | 419 | 435 h 56 | 781.2 | 214164 |
-| Saturday | 529 | 367 h 22 | 1104.8 | 170919 |
+| Saturday | 530 | 368 h 26 | 1107.0 | 171325 |
 | Sunday | 498 | 517 h 21 | 1310.4 | 273529 |
 
 ## By year
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| 2026 | 501 | 689 h 48 | 980.0 | 307089 |
+| 2026 | 502 | 690 h 52 | 982.2 | 307495 |
 | 2025 | 549 | 678 h 37 | 1030.3 | 313618 |
 | 2024 | 523 | 534 h 29 | 1153.7 | 248264 |
 | 2023 | 483 | 450 h 43 | 966.2 | 260628 |
@@ -96,7 +96,7 @@ permalink: /workouts/
 
 | Month | Time |  |
 |---|---|---|
-| 2026-12 | 45 h 55 | █████████████ |
+| 2026-12 | 46 h 59 | █████████████ |
 | 2026-11 | 54 h 48 | ████████████████ |
 | 2026-10 | 68 h 50 | ████████████████████ |
 | 2026-09 | 54 h 44 | ████████████████ |
@@ -179,6 +179,7 @@ permalink: /workouts/
 
 ## Daily log
 
+- [2026-12-26](/workouts/2026-12-26/): Tennis
 - [2026-12-25](/workouts/2026-12-25/): Cardio Mixte
 - [2026-12-24](/workouts/2026-12-24/): Tennis
 - [2026-12-23](/workouts/2026-12-23/): Mixed Cardio
