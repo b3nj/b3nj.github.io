@@ -2394,7 +2394,34 @@
       "Fiction"
     ],
     "slug": "deus-irae",
-    "cover_local": "/books/deus-irae/cover.jpg"
+    "cover_local": "/books/deus-irae/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans un monde post-apocalyptique ravagé par une guerre nucléaire, la surface de la Terre est devenue un enfer inhabitable peuplé de mutants et de monstruosités. L'humanité survivante, cloîtrée dans des abris, subit la tyrannie théologique de sectes et voue un culte haineux à l'artiste androphobe Carleton Lufkin, qu'elle tient pour le principal responsable du cataclysme. \n\nPour exorciser cette haine et donner un visage à leur divinité courroucée, un groupe de survivants charge Tibor McHoad, un homme aux capacités uniques, de retrouver Lufkin et de peindre son portrait. Au cours de cette quête picaresque et philosophique à travers des paysages désolés, le voyage se transforme en une exploration de la culpabilité, de la divinité et de la nature de la création artistique.",
+      "categories": [
+        "Science-fiction",
+        "Roman post-apocalyptique",
+        "Fiction spéculative",
+        "Cyberpunk"
+      ],
+      "themes": [
+        "La religion et le fanatisme",
+        "La culpabilité et la rédemption",
+        "La nature de la divinité",
+        "L'art et la création"
+      ],
+      "key_takeaways": [
+        "Une collaboration unique entre deux maîtres de la science-fiction américaine, fusionnant les visions paranoïaques de Dick et le lyrisme mythologique de Zelazny.",
+        "Une exploration satirique et sombre du besoin de l'humanité de se créer des dieux, même s'ils sont malveillants.",
+        "Un monde richement texturé mêlant technologie obsolète, mutations biologiques et théologie aberrante."
+      ],
+      "similar_books": [
+        "Le Maître du Haut Château - Philip K. Dick",
+        "Les Seigneurs de l'Instrumentalité - Cordwainer Smith",
+        "Créatures de lumière et des ténèbres - Roger Zelazny"
+      ],
+      "author_bio": "Philip K. Dick (1928-1982) était un écrivain américain visionnaire, célèbre pour ses explorations de la paranoïa et de la nature de la réalité. Roger Zelazny (1937-1995) était un auteur américain majeur de science-fiction et de fantasy, réputé pour son style poétique et sa réinvention des mythes."
+    }
   },
   {
     "title": "En attendant l'année dernière",
@@ -2416,6 +2443,8 @@
       }
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb34968490j",
-    "lookupSource": "bnf"
+    "lookupSource": "bnf",
+    "slug": "en-attendant-lannée-dernière",
+    "cover_local": "/books/en-attendant-lannée-dernière/cover.jpg"
   }
 ]

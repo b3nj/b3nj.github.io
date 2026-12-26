@@ -21,10 +21,26 @@ description: 'Après l''holocauste qui a mis fin à la Troisième Guerre mondial
 language: fr
 categories:
 - Fiction
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+themes:
+- La religion et le fanatisme
+- La culpabilité et la rédemption
+- La nature de la divinité
+- L'art et la création
+key_takeaways:
+- Une collaboration unique entre deux maîtres de la science-fiction américaine, fusionnant
+  les visions paranoïaques de Dick et le lyrisme mythologique de Zelazny.
+- Une exploration satirique et sombre du besoin de l'humanité de se créer des dieux,
+  même s'ils sont malveillants.
+- Un monde richement texturé mêlant technologie obsolète, mutations biologiques et
+  théologie aberrante.
+similar_books:
+- Le Maître du Haut Château - Philip K. Dick
+- Les Seigneurs de l'Instrumentalité - Cordwainer Smith
+- Créatures de lumière et des ténèbres - Roger Zelazny
+author_bio: Philip K. Dick (1928-1982) était un écrivain américain visionnaire, célèbre
+  pour ses explorations de la paranoïa et de la nature de la réalité. Roger Zelazny
+  (1937-1995) était un auteur américain majeur de science-fiction et de fantasy, réputé
+  pour son style poétique et sa réinvention des mythes.
 isbn: '9782070417704'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb372058619
 thumbnail: https://covers.openlibrary.org/b/isbn/9782070417704-L.jpg
