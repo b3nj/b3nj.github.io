@@ -3002,5 +3002,40 @@
     },
     "slug": "ce-que-les-morts-nous-disent",
     "cover_local": "/books/ce-que-les-morts-nous-disent/cover.jpg"
+  },
+  {
+    "title": "Le maître du Haut Château",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "J'Ai Lu",
+    "publishedDate": "2001-04-01",
+    "description": "En 1947 avait eu lieu la capitulation des alliés devant les forces de l'axe. Cependant que Hitler avait imposé la tyrannie nazie à l'est des Etats-Unis, l'ouest avait été attribué aux japonais. Quelques années plus tard, la vie avait repris son cours normal dans la zone occupée par les nippons. Ils avaient apporté avec eux l'usage du Yi-King, le livre des transformations du célèbre oracle chinois, dont l'origine se perd dans la nuit des temps. Pourtant, dans cette nouvelle civilisation, une rumeur étrange vint à circuler. Un homme vivant dans un Haut Château, un écrivain de science-fiction, aurait écrit un ouvrage racontant la victoire des alliés en 1945...",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2290302481"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782290302484"
+      }
+    ],
+    "readingModes": {
+      "text": false,
+      "image": false
+    },
+    "pageCount": 317,
+    "printType": "BOOK",
+    "averageRating": 4,
+    "ratingsCount": 1,
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "language": "fr",
+    "previewLink": "http://books.google.com/books?id=r9UePwAACAAJ&dq=isbn:9782290302484&hl=&cd=1&source=gbs_api",
+    "infoLink": "http://books.google.com/books?id=r9UePwAACAAJ&dq=isbn:9782290302484&hl=&source=gbs_api",
+    "canonicalVolumeLink": "https://books.google.com/books/about/Le_ma%C3%AEtre_du_Haut_Ch%C3%A2teau.html?hl=&id=r9UePwAACAAJ",
+    "lookupSource": "google"
   }
 ]
