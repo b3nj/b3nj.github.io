@@ -2395,5 +2395,27 @@
     ],
     "slug": "deus-irae",
     "cover_local": "/books/deus-irae/cover.jpg"
+  },
+  {
+    "title": "En attendant l'année dernière",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "Librairie générale française",
+    "publishedDate": "1987",
+    "pageCount": 340,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2253015547"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782253015543"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb34968490j",
+    "lookupSource": "bnf"
   }
 ]
