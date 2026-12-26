@@ -2761,6 +2761,37 @@
     "imageLinks": {
       "smallThumbnail": "https://books.google.com/books/content?id=tzU9PgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
       "thumbnail": "https://books.google.com/books/content?id=tzU9PgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
-    }
+    },
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Set in a future society governed by Precrime, a law enforcement agency that arrests criminals before they have even committed their crimes, the story follows John Anderton, the ambitious founder of this preventative system. Precrime relies on the precognitive visions of three mutants known as precogs, whose disjointed prophesies are analyzed to predict murders and apprehend would-be perpetrators. However, Anderton's world is upended when the system generates a startling report naming him as the future murderer of a man he has not yet even met.\n\nFaced with imminent arrest by his own organization, Anderton goes on the run, desperately trying to understand the flaw in a system he helped build. As he delves deeper into the mechanics of the minority report—the dissenting prediction of one precog that deviates from the majority consensus—he uncovers a web of political corruption and conspiracy. The narrative explores whether an individual can truly change a predetermined future once they are made aware of it, raising profound questions about free will and predetermination.",
+      "categories": [
+        "Science Fiction",
+        "Dystopian Fiction",
+        "Cyberpunk",
+        "Short Stories",
+        "Psychological Fiction"
+      ],
+      "themes": [
+        "Free will versus determinism",
+        "Pre-crime and justice",
+        "Technological surveillance",
+        "Corruption and power",
+        "Identity and paranoia"
+      ],
+      "key_takeaways": [
+        "Explores the philosophical paradox of punishing individuals for crimes they are merely predicted to commit.",
+        "Showcases Philip K. Dick's signature paranoid atmosphere where reality and institutional control are constantly questioned.",
+        "Introduces the concept of the 'minority report,' highlighting how dissenting perspectives can disrupt seemingly infallible systems."
+      ],
+      "similar_books": [
+        "Do Androids Dream of Electric Sheep? - Philip K. Dick",
+        "Ubik - Philip K. Dick",
+        "The Man in the High Castle - Philip K. Dick"
+      ],
+      "author_bio": "Philip K. Dick was an American writer renowned for his influential science fiction works that frequently explored themes of alternate realities, artificial intelligence, and fractured identities. His visionary stories have left a lasting impact on popular culture and inspired numerous major cinematic adaptations."
+    },
+    "slug": "minority-report",
+    "cover_local": "/books/minority-report/cover.jpg"
   }
 ]
