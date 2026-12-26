@@ -2819,7 +2819,34 @@
       "Fantasy fiction"
     ],
     "slug": "la-couleur-tombée-du-ciel",
-    "cover_local": "/books/la-couleur-tombée-du-ciel/cover.jpg"
+    "cover_local": "/books/la-couleur-tombée-du-ciel/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans une région reculée de la Nouvelle-Angleterre, près de la ville fictive d'Arkham, une météorite étrange s'écrase sur les terres de la famille Gardner. Ce corps céleste, doté de propriétés physiques inexplicables et d'une couleur incongrue que l'esprit humain peine à concevoir, commence rapidement à se désintégrer en dégageant une lueur vespérale troublante. \n\nAu fil des semaines, l'influence mystérieuse de cette entité extraterrestre se propage, altérant profondément la flore, la faune et la santé mentale des habitants. Les fruits deviennent immangeables, l'eau est contaminée, et les Gardner sombrent un à un dans une folie cauchemardesque, transformant leur ferme isolée en un territoire stérile et maudit.",
+      "categories": [
+        "Science-fiction",
+        "Fantastique",
+        "Horreur",
+        "Littérature américaine"
+      ],
+      "themes": [
+        "Cosmologie et horreur cosmique",
+        "Folie et aliénation",
+        "Dégénérescence de la nature",
+        "Inconnu et indicible"
+      ],
+      "key_takeaways": [
+        "Une œuvre fondatrice du mythe de l'horreur cosmique où l'humanité est insignifiante face à l'univers.",
+        "L'utilisation d'une couleur indescriptible comme vecteur de la terreur et de la contamination.",
+        "Une atmosphère de lente et inexorable dégradation psychologique et environnementale."
+      ],
+      "similar_books": [
+        "L'Appel de Cthulhu - Howard Phillips Lovecraft",
+        "Le Maître de Dunwich - Howard Phillips Lovecraft",
+        "La Chose d'un autre monde - John W. Campbell"
+      ],
+      "author_bio": "Howard Phillips Lovecraft, né en 1890 et mort en 1937, est un écrivain américain révolutionnaire reconnu comme le maître de la littérature d'horreur et de fantastique moderne. Ses récits ont fondé le mythe de Cthulhu, explorant la peur panique de l'inconnu et l'insignifiance de l'humanité face à des forces cosmiques insondables."
+    }
   },
   {
     "title": "Le dieu venu du Centaure",
@@ -2842,6 +2869,36 @@
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb436225277",
     "lookupSource": "bnf",
-    "description": "Qui est palmer Eldritch ? Un aventurier parti dix ans plus tôt découvrir les richesses de Proxima du Centaure, aujourd'hui de retour dans le Système solaire. Un nabab de l'industrie qui s'apprête à lancer le K - Priss, une drogue destinée à remplacer le D - Liss, et à lui assurer le monopole du juteux marché des colons martiens. Un dieu omniprésent qui s'incarne dans chacun de vos trips. Un organisme extraterrestre venu prendre le contrôle de la Terre. Oui, tout cela, et peut-être plus encore."
+    "description": "Qui est palmer Eldritch ? Un aventurier parti dix ans plus tôt découvrir les richesses de Proxima du Centaure, aujourd'hui de retour dans le Système solaire. Un nabab de l'industrie qui s'apprête à lancer le K - Priss, une drogue destinée à remplacer le D - Liss, et à lui assurer le monopole du juteux marché des colons martiens. Un dieu omniprésent qui s'incarne dans chacun de vos trips. Un organisme extraterrestre venu prendre le contrôle de la Terre. Oui, tout cela, et peut-être plus encore.",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans ce roman captivant, la Terre se trouve sous la menace d'une mystérieuse invasion extraterrestre en provenance du système stellaire d'Alpha du Centaure. Les envahisseurs n'utilisent pas la force brute, mais plutôt une arme psychologique insidieuse : un jeu de simulation de réalité appelé Perky Pat, qui crée une dépendance maladive chez les colons terriens sur Mars et ronge peu à peu la conscience humaine. Face à cette emprise mentale grandissante, les survivants tentent tant bien que mal de comprendre la nature de cette entité alien et de préserver ce qui reste de leur humanité.\n\nLe récit explore avec brio les frontières floues entre la réalité objective et les illusions soigneusement façonnées par une technologie aliénante. Alors que le désespoir gagne les personnages, un groupe hétéroclite de résistants s'efforce de déjouer les plans de ces créatures invisibles tout en luttant contre leurs propres névroses. C'est une plongée vertigineuse dans l'univers paranoïaque et visionnaire de l'auteur, où l'identité et la perception sont constamment mises à l'épreuve.",
+      "categories": [
+        "Science-fiction",
+        "Roman",
+        "Cyberpunk",
+        "Fiction psychologique"
+      ],
+      "themes": [
+        "La perception de la réalité",
+        "La dépendance technologique",
+        "L'invasion extraterrestre",
+        "La paranoïa",
+        "La survie humaine"
+      ],
+      "key_takeaways": [
+        "Une exploration magistrale du thème de la réalité artificielle et de l'illusion par rapport à la vie vécue.",
+        "La mise en avant de la psychologie des personnages face à l'isolement et à l'aliénation martienne.",
+        "Une critique subtile de la société de consommation à travers l'objet de collection et de culte qu'est Perky Pat."
+      ],
+      "similar_books": [
+        "Ubik - Philip K. Dick",
+        "Les Clans de la lune alphane - Philip K. Dick",
+        "Le Maître du Haut Château - Philip K. Dick"
+      ],
+      "author_bio": "Philip K. Dick était un auteur américain de science-fiction reconnu pour ses explorations novatrices de la conscience, de la paranoïa et de la nature de la réalité. Ses œuvres visionnaires ont profondément marqué la littérature et ont inspiré de nombreuses adaptations cinématographiques majeures."
+    },
+    "slug": "le-dieu-venu-du-centaure",
+    "cover_local": "/books/le-dieu-venu-du-centaure/cover.jpg"
   }
 ]
