@@ -2207,5 +2207,28 @@
     },
     "slug": "le-temps-désarticulé",
     "cover_local": "/books/le-temps-désarticulé/cover.jpg"
+  },
+  {
+    "title": "Le crâne",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "Denoël",
+    "publishedDate": "1999",
+    "pageCount": 238,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2207248984"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782207248980"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb369764582",
+    "lookupSource": "bnf",
+    "subtitle": "nouvelles"
   }
 ]
