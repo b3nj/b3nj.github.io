@@ -2,7 +2,7 @@
 """
 Daily Hacker News digest:
   - writes a Jekyll collection document to _hackers/YYYY-MM-DD-hackers-digest.md
-  - optionally summarizes linked articles using Gemini
+  - optionally summarizes linked articles using Gemini's native URL context tool
   - optionally sends the digest to Telegram (if credentials are set)
 
 Env vars:
@@ -21,10 +21,10 @@ import sys
 import time
 import requests
 from google import genai
+from google.genai import types
 
 HN_API = "https://hacker-news.firebaseio.com/v0"
 TELEGRAM_API = "https://api.telegram.org/bot{token}/sendMessage"
-JINA_READER = "https://r.jina.ai/{url}"
 
 def get_item(item_id):
     r = requests.get(f"{HN_API}/item/{item_id}.json", timeout=10)
@@ -47,38 +47,28 @@ def fetch_stories(count, min_score):
         stories = [get_item(sid) for sid in ids[:count]]
     return stories
 
-def fetch_article_text(url):
-    """Fetches clean markdown text from a URL via Jina Reader."""
-    r = requests.get(
-        JINA_READER.format(url=url),
-        headers={"Accept": "text/plain"},
-        timeout=15,
-    )
-    r.raise_for_status()
-    return r.text[:12000]
-
 def summarize_story(client, story):
-    """Fetches the story URL and generates a short summary via Gemini."""
+    """Uses Gemini's built-in URL context tool to read and summarize the story."""
     url = story.get("url")
     if not url:
         return None  # Skip self-posts like Ask HN / Show HN without external URLs
 
     try:
-        article_text = fetch_article_text(url)
-        if len(article_text.strip()) < 200:
-            return None
-
         prompt = (
-            "Summarize the following article in 2 concise, objective sentences "
-            "for a daily tech digest. Focus on the core announcement, finding, or argument. "
-            "Do not use introductory phrases like 'This article discusses'.\n\n"
-            f"Title: {story.get('title', '')}\n\n"
-            f"Content:\n{article_text}"
+            f"Read and summarize the article or document at {url} (Title: {story.get('title', '')}) "
+            "in 2 concise, objective sentences for a daily tech digest. "
+            "Focus on the core announcement, finding, or argument. "
+            "Do not use introductory phrases like 'This article discusses'."
         )
         response = client.models.generate_content(
             model="gemini-3.5-flash-lite",
             contents=prompt,
+            config=types.GenerateContentConfig(
+                tools=[{"url_context": {}}],
+            ),
         )
+        if not response.text:
+            return None
         return response.text.strip()
     except Exception as e:
         print(f"Skipping summary for {url}: {e}", file=sys.stderr)
