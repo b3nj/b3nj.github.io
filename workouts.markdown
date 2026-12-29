@@ -4,13 +4,13 @@ title: "Workouts"
 permalink: /workouts/
 ---
 
-3051 sessions over 2180 days, 3154 h 37 in total, from 2020-11-18 to 2026-12-27.
+3052 sessions over 2181 days, 3157 h 12 in total, from 2020-11-18 to 2026-12-28.
 
 ## By sport
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| Badminton | 1241 | 1877 h 01 | 2687.4 | 983762 |
+| Badminton | 1242 | 1879 h 37 | 2690.9 | 984986 |
 | Mixed Cardio | 433 | 431 h 38 | 327.0 | 148051 |
 | Elliptical | 671 | 272 h 01 | – | 186011 |
 | Walking | 185 | 240 h 03 | 666.1 | 70002 |
@@ -34,15 +34,15 @@ permalink: /workouts/
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| Last 28 days | 39 | 51 h 45 | 60.1 | 22817 |
-| Previous 28 days | 41 | 50 h 46 | 54.9 | 21767 |
+| Last 28 days | 38 | 50 h 20 | 57.4 | 21869 |
+| Previous 28 days | 41 | 49 h 56 | 55.5 | 21797 |
 
 ## Year to date
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| 2026 | 504 | 693 h 32 | 985.7 | 308748 |
-| 2025 | 543 | 670 h 23 | 1018.4 | 310228 |
+| 2026 | 505 | 696 h 08 | 989.2 | 309973 |
+| 2025 | 545 | 675 h 17 | 1025.0 | 312522 |
 
 ## Intensity
 
@@ -72,7 +72,7 @@ permalink: /workouts/
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| Monday | 386 | 412 h 01 | 898.5 | 215873 |
+| Monday | 387 | 414 h 37 | 902.0 | 217097 |
 | Tuesday | 419 | 566 h 31 | 902.3 | 265273 |
 | Wednesday | 386 | 331 h 13 | 662.1 | 154614 |
 | Thursday | 411 | 520 h 28 | 877.2 | 259952 |
@@ -84,7 +84,7 @@ permalink: /workouts/
 
 |  | Sessions | Time | km | kcal |
 |---|---|---|---|---|
-| 2026 | 504 | 693 h 32 | 985.7 | 308748 |
+| 2026 | 505 | 696 h 08 | 989.2 | 309973 |
 | 2025 | 549 | 678 h 37 | 1030.3 | 313618 |
 | 2024 | 523 | 534 h 29 | 1153.7 | 248264 |
 | 2023 | 483 | 450 h 43 | 966.2 | 260628 |
@@ -96,7 +96,7 @@ permalink: /workouts/
 
 | Month | Time |  |
 |---|---|---|
-| 2026-12 | 49 h 39 | ██████████████ |
+| 2026-12 | 52 h 15 | ███████████████ |
 | 2026-11 | 54 h 48 | ████████████████ |
 | 2026-10 | 68 h 50 | ████████████████████ |
 | 2026-09 | 54 h 44 | ████████████████ |
@@ -175,10 +175,11 @@ permalink: /workouts/
 
 - Longest session: Downhill Skiing, 7 h 24, [2025-02-12](/workouts/2025-02-12/)
 - Longest distance: Cycling, 50.0 km, [2022-10-10](/workouts/2022-10-10/)
-- Longest streak: 298 consecutive active weeks
+- Longest streak: 299 consecutive active weeks
 
 ## Daily log
 
+- [2026-12-28](/workouts/2026-12-28/): Badminton
 - [2026-12-27](/workouts/2026-12-27/): Badminton, Badminton
 - [2026-12-26](/workouts/2026-12-26/): Tennis
 - [2026-12-25](/workouts/2026-12-25/): Cardio Mixte
