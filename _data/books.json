@@ -3194,6 +3194,35 @@
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb42400903z",
     "lookupSource": "bnf",
-    "description": "Dans ce troisième volume, les tensions se nouent et s'accentuent. Graffe prétend plus que jamais régenter le groupe et se heurte à la révolte de Thymara, qui n'accepte pas qu'on lui dicte sa conduite ; Sédric, après avoir volé le sang du petit dragon cuivré, tombe malade et constate avec effroi d'étranges modifications chez lui ; Leftrin découvre enfin l'agent de son maître-chanteur et se trouve désormais face à un choix terrible ; et Mise doit, elle aussi, décider entre son amour pour le capitaine et sa vie de femme mariée. Et chacun suit la migration des dragons vers Kelsingra, une cité qui n'existe peut-être pas. Mais, alors que la situation paraît bloquée pour tous, un événement imprévu et catastrophique vient redistribuer toutes les cartes..."
+    "description": "Dans ce troisième volume, les tensions se nouent et s'accentuent. Graffe prétend plus que jamais régenter le groupe et se heurte à la révolte de Thymara, qui n'accepte pas qu'on lui dicte sa conduite ; Sédric, après avoir volé le sang du petit dragon cuivré, tombe malade et constate avec effroi d'étranges modifications chez lui ; Leftrin découvre enfin l'agent de son maître-chanteur et se trouve désormais face à un choix terrible ; et Mise doit, elle aussi, décider entre son amour pour le capitaine et sa vie de femme mariée. Et chacun suit la migration des dragons vers Kelsingra, une cité qui n'existe peut-être pas. Mais, alors que la situation paraît bloquée pour tous, un événement imprévu et catastrophique vient redistribuer toutes les cartes...",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans ce deuxième tome du cycle des Soldats chamans, le jeune Nevare Burville poursuit son apprentissage à l'Académie militaire de Ideaz, où il est tiraillé entre les exigences strictes de sa caste noble et l'influence grandissante de la magie des Specks qui coule dans ses veines. Alors que la menace d'une épidémie mortelle, la peste des taches, pèse sur le royaume de Gernia, Nevare doit faire face à des brimades croissantes, à des choix moraux corrupteurs et à une transformation corporelle terrifiante qui le pousse inexorablement vers sa nature sauvage. \n\nParallèlement, les tensions politiques s'intensifient et l'armée se prépare à une campagne militaire d'envergure pour coloniser de nouvelles terres, plongeant Nevare et ses camarades au cœur du danger. Le roman explore la lutte intérieure d'un protagoniste brisé qui tente de préserver son humanité et son honneur alors que son corps et son esprit sont gagnés par une altérité sauvage. L'auteur dépeint avec finesse la lente descente aux enfers d'un héros complexe, pris au piège entre deux mondes irréconciliables.",
+      "categories": [
+        "Fantasy",
+        "Roman fantastique",
+        "Fiction",
+        "Littérature imaginaire"
+      ],
+      "themes": [
+        "Identité et métamorphose",
+        "Colonisation et choc des cultures",
+        "Magie et nature",
+        "Loyauté et honneur militaire"
+      ],
+      "key_takeaways": [
+        "Une exploration profonde de la dualité entre civilisation et nature à travers la lente transformation du protagoniste.",
+        "Une critique subtile de l'imperialisme et du colonialisme mené par une société rigide et expansionniste.",
+        "Un développement psychologique remarquable d'un personnage principal luttant contre l'aliénation et le rejet social."
+      ],
+      "similar_books": [
+        "Le Pacte des douze - Robin Hobb",
+        "La quête de l'assassin - Robin Hobb",
+        "L'Apprenti assassin - Robin Hobb"
+      ],
+      "author_bio": "Robin Hobb, de son vrai nom Margaret Astrid Lindholm Ogden, est une autrice américaine renommée de fantasy, mondialement célèbre pour ses cycles des Loinfils et des Soldats chamans. Elle est particulièrement appréciée pour la profondeur psychologique de ses personnages et la richesse immersive de ses univers."
+    },
+    "slug": "la-fureur-du-fleuve",
+    "cover_local": "/books/la-fureur-du-fleuve/cover.jpg"
   }
 ]
