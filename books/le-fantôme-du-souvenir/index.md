@@ -22,10 +22,23 @@ description: Depuis qu'elle a tout oublié de sa vie et de son identité, Kahlan
 language: fr
 categories:
 - Amnesiacs
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+themes:
+- La mémoire et l'oubli
+- Les secrets du passé
+- La rédemption
+- Le destin face au libre arbitre
+key_takeaways:
+- Une construction narrative habile qui maintient un suspense constant.
+- Des personnages aux motivations psychologiques profondes et nuancées.
+- Une exploration thématique percutante sur l'impact indélébile du passé.
+similar_books:
+- La Lame de vérité - Terry Goodkind
+- Le Puits des mémoires - Gabriel Katz
+- L'Assassin royal - Robin Hobb
+author_bio: Terry Goodkind était un auteur américain de renommée internationale, principalement
+  célèbre pour sa grande saga de fantasy épique 'La Lame de vérité'. Ses œuvres se
+  distinguent par l'intégration de réflexions philosophiques et politiques au cœur
+  d'intrigues haletantes.
 isbn: '9782352943839'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb42192137w
 thumbnail: https://covers.openlibrary.org/b/isbn/9782352943839-L.jpg
