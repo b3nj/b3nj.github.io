@@ -3353,6 +3353,36 @@
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb42780021k",
     "lookupSource": "bnf",
-    "description": "Dans la fabuleuse cité de Kelsingra, Alise consigne pour la postérité toutes les merveilles qu'elle découvre, car elle sait qu'une fois le monde informé des trésors que la cité recèle, plus rien ne sera comme avant. Déjà des rumeurs sur sa découverte courent dans le désert des Pluies et atteignent des oreilles cupides à Terrilville et au-delà ; aventuriers, pirates et chasseurs de fortune accourent pour piller le lieu, y compris Hest Finbok, le mari d'Alise... Au même moment, Selden est prisonnier du duc de Chalcède, qui le voit comme un homme-dragon dont la chair et le sang peuvent guérir miraculeusement sa santé défaillante. Qu'est devenue Tintaglia, la grande dragonne bleue, à l'heure où sa présence est le plus nécessaire ? A-t-elle abandonné son bien-aimé Selden et les dragons mal nés ? Ou reviendra-t-elle elle aussi s'approprier les merveilles de Kelsingra ?"
+    "description": "Dans la fabuleuse cité de Kelsingra, Alise consigne pour la postérité toutes les merveilles qu'elle découvre, car elle sait qu'une fois le monde informé des trésors que la cité recèle, plus rien ne sera comme avant. Déjà des rumeurs sur sa découverte courent dans le désert des Pluies et atteignent des oreilles cupides à Terrilville et au-delà ; aventuriers, pirates et chasseurs de fortune accourent pour piller le lieu, y compris Hest Finbok, le mari d'Alise... Au même moment, Selden est prisonnier du duc de Chalcède, qui le voit comme un homme-dragon dont la chair et le sang peuvent guérir miraculeusement sa santé défaillante. Qu'est devenue Tintaglia, la grande dragonne bleue, à l'heure où sa présence est le plus nécessaire ? A-t-elle abandonné son bien-aimé Selden et les dragons mal nés ? Ou reviendra-t-elle elle aussi s'approprier les merveilles de Kelsingra ?",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans ce roman captivant, le royaume des Six-Duchés est menacé par de mystérieux pillards venus de la mer, les galériens rouges, qui sèment la terreur et laissent leurs victimes dans un état catatonique. Fitz, le bâtard royal et assassin formé en secret, se retrouve au cœur des intrigues politiques alors qu'il tente de maîtriser son art magique particulier, l'Art, tout en cachant sa liaison avec les arts obscurs de la Vif. Alors que le roi Shrio se meurt et que la cour se déchire pour le pouvoir, Fitz doit naviguer entre loyauté envers sa famille et survie personnelle.\n\nTandis que la menace extérieure s'intensifie, Fitz est envoyé dans une mission périlleuse pour contrer les assauts des pillards et découvrir l'origine de leur magie destructrice. Aux côtés de compagnons inoubliables comme Burrich et l'énigmatique Umbre, il apprend à ses dépens le coût élevé du devoir et des sacrifices inhérents à son sang royal. Ce récit, premier tome du cycle des Aventuriers de la mer ou plutôt de la suite du cycle de L'Assassin royal selon les éditions, pose les bases d'une épopée de fantasy riche en émotions et en complexité humaine.",
+      "categories": [
+        "Fantasy",
+        "Roman fantastique",
+        "Fiction",
+        "Littérature de l'imaginaire"
+      ],
+      "themes": [
+        "Le sacrifice et le devoir",
+        "L'exclusion et l'identité",
+        "La manipulation politique",
+        "Le lien entre l'homme et l'animal",
+        "La trahison"
+      ],
+      "key_takeaways": [
+        "Une construction psychologique profonde et nuancée du protagoniste principal, Fitz.",
+        "Un système de magie original et exigeant, divisé entre l'Art et le Vif.",
+        "Une atmosphère sombre et réaliste où les héros paient un lourd tribut pour leurs choix."
+      ],
+      "similar_books": [
+        "Le Trône de fer - George R. R. Martin",
+        "La Belgariad - David Eddings",
+        "L'Empire Final - Brandon Sanderson"
+      ],
+      "author_bio": "Robin Hobb, de son vrai nom Margaret Astrid Lindholm Ogden, est une auteure américaine reconnue mondialement pour ses cycles de fantasy à succès. Ses œuvres se distinguent par la profondeur psychologique de leurs personnages et la finesse de leur univers narratif."
+    },
+    "slug": "les-pillards",
+    "cover_local": "/books/les-pillards/cover.jpg"
   }
 ]
