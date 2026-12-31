@@ -36,11 +36,10 @@ minima:
   skin: auto
   show_excerpts: true
   social_links:
-    - { platform: github, user_url: "https://github.com/b3nj"}
-    - { platform: twitter, user_url: "https://twitter.com/b3nj"}
-    - { platform: instagram, user_url: "https://www.instagram.com/tabasselejambon/"}
-    - { platform: telegram, user_url: "https://t.me/krabe"}
-    - { platform: linkedin, user_url: "https://www.linkedin.com/in/bkraft/"}
+    - { platform: github, icon: github, user_url: "https://github.com/b3nj"}
+    - { platform: instagram, icon:instagram, user_url: "https://www.instagram.com/tabasselejambon/"}
+    - { platform: telegram, icon: telegram, user_url: "https://t.me/krabe"}
+    - { platform: linkedin, icon: linkedin, user_url: "https://www.linkedin.com/in/bkraft/"}
 plugins:
   - jekyll-feed
   - jekyll-remote-theme
