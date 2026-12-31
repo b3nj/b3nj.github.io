@@ -3384,5 +3384,28 @@
     },
     "slug": "les-pillards",
     "cover_local": "/books/les-pillards/cover.jpg"
+  },
+  {
+    "title": "La première leçon du sorcier",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2003",
+    "pageCount": 532,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2914370334"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782914370332"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb389438641",
+    "lookupSource": "bnf",
+    "description": "Jusqu'à ce que Richard Cypher sauve cette belle inconnue des griffes de ses poursuivants, il vivait paisiblement dans la forêt. Elle ne consent à lui dire que son nom : Kahlan. Mais lui sait déjà, au premier regard, qu'il ne pourra plus la quitter. Car désormais, le danger rôde en Hartland. Des créatures monstrueuses suivent les pas de l'étrangère. Seul Zedd, son ami le vieil ermite, peut lui venir en aide... en bouleversant son destin. Richard devra porter l'Epée de Vérité et s'opposer aux forces de Darken Rahl, le mage dictateur. Ainsi commence une extraordinaire quête à travers les ténèbres. Au nom de l'amour. A n'importe quel prix. «Ce roman va tout balayer sur son passage, comme le firent ceux de Tolkien dans les années 60.» Marion Zimmer Bradley."
   }
 ]
