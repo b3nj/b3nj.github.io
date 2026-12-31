@@ -9,14 +9,11 @@ layout: base
 
   {{ content }}
 
-  {%- assign main_posts = site.posts | where_exp: "post", "post.categories != 'micro'" -%}
-  {%- assign micro_posts = site.posts | where: "categories", "micro" -%}
-
-  {%- if main_posts.size > 0 -%}
+  {%- if site.posts.size > 0 -%}
     <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
     <ul class="post-list">
       {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-      {%- for post in main_posts -%}
+      {%- for post in site.posts -%}
       <li>
         <span class="post-meta">{{ post.date | date: date_format }}</span>
         <h3>
@@ -32,14 +29,15 @@ layout: base
     </ul>
   {%- endif -%}
 
-  {%- if micro_posts.size > 0 -%}
+  {%- if site.micro.size > 0 -%}
     <section class="micro-posts-section">
-      <h2 class="post-list-heading">Micro Updates</h2>
+      <h2 class="post-list-heading">Micro Notes</h2>
       <ul class="micro-post-list">
-        {%- for post in micro_posts limit: 5 -%}
+        {%- assign sorted_micro = site.micro | sort: "date" | reverse -%}
+        {%- for item in sorted_micro limit: 5 -%}
         <li>
-          <span class="post-meta">{{ post.date | date: date_format }}</span> — 
-          <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          <span class="post-meta">{{ item.date | date: "%b %-d, %H:%M" }}</span>
+          <div class="micro-content">{{ item.content | markdownify }}</div>
         </li>
         {%- endfor -%}
       </ul>
