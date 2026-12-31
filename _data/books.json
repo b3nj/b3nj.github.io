@@ -3541,5 +3541,28 @@
     },
     "slug": "le-sang-de-la-déchirure",
     "cover_local": "/books/le-sang-de-la-déchirure/cover.jpg"
+  },
+  {
+    "title": "Le temple des vents",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2005",
+    "pageCount": 604,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "291554929X"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782915549294"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb40019883k",
+    "lookupSource": "bnf",
+    "description": "\" L'incendie viendra avec la lune rouge. Celui qui est lié à l'épée verra mourir les siens. \" Ainsi commence la prophétie qui se referme, tel un piège mortel, sur Richard et Kahlan. L'Epée de Vérité en main, Richard Rahl a combattu la mort en personne et secouru le peuple de D'Hara. Mais à présent l'empereur Jagang, puissant jusqu'à la démence, lui oppose un ennemi insaisissable : une horrible maladie, un fléau qui déferle inexorablement sur le pays et frappe des milliers de victimes innocentes, à commencer par les enfants. Pour étouffer les flammes de l'enfer, Richard doit chercher un remède dans le vent... mais il est pris entre deux feux, car selon la fatale prophétie, il devra perdre la femme qu'il voulait épouser, ou sa propre vie. Dans ce combat, Richard et Kahlan vont tout risquer, y compris leur amour, pour mettre au jour la source du fléau : une magie enfermée depuis trois mille ans dans le Temple des Vents... Mais sur ce chemin, la foudre le frappera, car sa bien-aimée le trahira dans son sang. Ainsi parle la prophétie."
   }
 ]
