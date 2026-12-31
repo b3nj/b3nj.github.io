@@ -5,3 +5,52 @@ img, pre, code {
   border-top: none;
   border-bottom: 1px solid rgba(128, 128, 128, 0.2);
 }
+
+/* Fix mobile navigation layout in Minima v3 */
+@media screen and (max-width: 600px) {
+  .site-nav {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background-color: var(--minima-background-color, #1e1e1e);
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    border-radius: 8px;
+    text-align: right;
+    z-index: 100;
+
+    label[for="nav-trigger"] {
+      display: block;
+      float: right;
+      width: 36px;
+      height: 36px;
+      z-index: 2;
+      cursor: pointer;
+    }
+
+    .menu-icon {
+      display: block;
+      float: right;
+      width: 36px;
+      height: 26px;
+      line-height: 0;
+      padding-top: 10px;
+      text-align: center;
+    }
+
+    input ~ .trigger {
+      clear: both;
+      display: none;
+    }
+
+    input:checked ~ .trigger {
+      display: block;
+      padding: 8px 12px;
+    }
+
+    .page-link {
+      display: block;
+      padding: 8px 10px;
+      margin-left: 0;
+    }
+  }
+}
