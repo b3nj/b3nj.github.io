@@ -1,0 +1,106 @@
+---
+layout: null
+permalink: /wifi/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wi‑Fi invités : vous êtes en ligne</title>
+<style>
+  :root {
+    --bg: #f2f6f5;
+    --ink: #12263a;
+    --muted: #4b6070;
+    --accent: #17707f;
+    --rule: #c9dedb;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1b26;
+      --ink: #e6eef0;
+      --muted: #9fb3bf;
+      --accent: #5cc3d0;
+      --rule: #25394a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    align-items: center;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    width: 100%;
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+  }
+  .signal {
+    width: 5.5rem;
+    height: auto;
+    color: var(--accent);
+    margin-bottom: 1.75rem;
+  }
+  .signal path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 8;
+    stroke-linecap: round;
+  }
+  .signal circle { fill: currentColor; }
+  .arc { animation: appear 0.45s ease both; }
+  .arc.a1 { animation-delay: 0.1s; }
+  .arc.a2 { animation-delay: 0.3s; }
+  .arc.a3 { animation-delay: 0.5s; }
+  @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    .arc { animation: none; }
+  }
+  h1 {
+    margin: 0 0 0.75rem;
+    font-family: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(2.2rem, 9vw, 3.4rem);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+  .lead {
+    margin: 0 0 2rem;
+    font-size: 1.25rem;
+  }
+  .details {
+    margin: 0;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .details + .details { border-top: 0; padding-top: 0.5rem; }
+</style>
+</head>
+<body>
+<main>
+  <svg class="signal" viewBox="0 0 120 100" role="img" aria-label="Connexion Wi‑Fi établie">
+    <circle cx="60" cy="90" r="6"/>
+    <path class="arc a1" d="M46 74 Q60 62 74 74"/>
+    <path class="arc a2" d="M30 58 Q60 32 90 58"/>
+    <path class="arc a3" d="M10 40 Q60 -5 110 40"/>
+  </svg>
+  <h1>Bien connecté!</h1>
+  <p class="lead">Vous avez maintenant accès à Internet, gratuitement. Bonne visite&nbsp;!</p>
+  <p class="details">Ce réseau invités donne accès à Internet uniquement&nbsp;: il est séparé du réseau de la maison. Les publicités et certains contenus pour adultes sont filtrés.</p>
+</main>
+</body>
+</html>
