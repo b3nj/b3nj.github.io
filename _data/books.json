@@ -3752,5 +3752,32 @@
     },
     "slug": "les-piliers-de-la-création",
     "cover_local": "/books/les-piliers-de-la-création/cover.jpg"
+  },
+  {
+    "title": "Le fantôme du souvenir",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2010",
+    "pageCount": 567,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782352943839"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2352943833"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb42192137w",
+    "lookupSource": "bnf",
+    "subtitle": "L'Epée de vérité",
+    "description": "Depuis qu'elle a tout oublié de sa vie et de son identité, Kahlan est potentiellement la femme la plus dangereuse de l'univers. Et pour tous ceux qui ne se souviennent plus d'elle, la fin du monde a déjà commencé, même s'ils ne s'en doutent pas... Seul contre tous, Richard garde en mémoire l'image de la femme qu'il aime. Refusant de capituler face à une extraordinaire machination, il a réussi à convaincre ses plus fidèles amis que sa quête n'est pas une pure folie. Mais les choses se compliquent encore, puisque Kahlan, si elle découvre la vérité à son sujet, deviendra à son corps défendant la plus sûre alliée des forces démoniaques qu'elle a passé sa vie à combattre. Si elle veut survivre dans un monde où la trahison et la manipulation sont la règle, l'épouse du Sourcier doit absolument savoir pourquoi elle est un des personnages centraux du conflit qui oppose deux civilisations, deux philosophies et... deux hommes aussi différents qu'il est possible de l'être.",
+    "categories": [
+      "Amnesiacs"
+    ]
   }
 ]
