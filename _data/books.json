@@ -3066,5 +3066,28 @@
     },
     "slug": "le-maître-du-haut-château",
     "cover_local": "/books/le-maître-du-haut-château/cover.jpg"
+  },
+  {
+    "title": "Dragons et serpents",
+    "authors": [
+      "Robin Hobb"
+    ],
+    "publisher": "Pygmalion",
+    "publishedDate": "2010",
+    "pageCount": 325,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782756402871"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2756402877"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb42303595w",
+    "lookupSource": "bnf",
+    "description": "Dans le Désert des Pluies, les serpents géants se sont enfermés dans leurs cocons, sous la supervision de la dragonne Tintaglia, pour en émerger, transformés à leur tour en dragons, et assurer la pérennité de leur race. Mais, trop vieux, trop affaiblis, ils ne donnent que des créatures difformes, inachevées, incapables de survivre seules sans l'aide des humains, qu'ils mettent tant à contribution pour les nourrir que les Marchands du Désert des Pluies décident de s'en débarrasser... Autour d'eux gravitent Thymara, jeune fille aux mains et aux pieds griffus et palmés, que ses parents n'auraient jamais dû laisser vivre ; Alise, prise entre un époux, riche Marchand qui la délaisse et la méprise, et sa passion des dragons ; et Leftrin, capitaine de vivenef à l'honnêteté élastique qui tombe sur une bille de bois-sorcier et choisit de la vendre au plus offrant malgré l'interdiction formelle qui pèse sur ce genre de commerce. En plongeant à nouveau dans un univers qu'elle connaît bien, Robin Hobb enrichit la galerie de ses personnages si attachants par d'inoubliables héros, en butte à des situations qui révèlent leurs forces autant que leurs faiblesses. A travers des aventures où se côtoient êtres humains et créatures fantastiques, tels les dragons, nul écrivain ne maîtrise comme elle, aujourd'hui, une palette aussi large et dense d'émotions."
   }
 ]
