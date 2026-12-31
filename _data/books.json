@@ -3406,6 +3406,36 @@
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb389438641",
     "lookupSource": "bnf",
-    "description": "Jusqu'à ce que Richard Cypher sauve cette belle inconnue des griffes de ses poursuivants, il vivait paisiblement dans la forêt. Elle ne consent à lui dire que son nom : Kahlan. Mais lui sait déjà, au premier regard, qu'il ne pourra plus la quitter. Car désormais, le danger rôde en Hartland. Des créatures monstrueuses suivent les pas de l'étrangère. Seul Zedd, son ami le vieil ermite, peut lui venir en aide... en bouleversant son destin. Richard devra porter l'Epée de Vérité et s'opposer aux forces de Darken Rahl, le mage dictateur. Ainsi commence une extraordinaire quête à travers les ténèbres. Au nom de l'amour. A n'importe quel prix. «Ce roman va tout balayer sur son passage, comme le firent ceux de Tolkien dans les années 60.» Marion Zimmer Bradley."
+    "description": "Jusqu'à ce que Richard Cypher sauve cette belle inconnue des griffes de ses poursuivants, il vivait paisiblement dans la forêt. Elle ne consent à lui dire que son nom : Kahlan. Mais lui sait déjà, au premier regard, qu'il ne pourra plus la quitter. Car désormais, le danger rôde en Hartland. Des créatures monstrueuses suivent les pas de l'étrangère. Seul Zedd, son ami le vieil ermite, peut lui venir en aide... en bouleversant son destin. Richard devra porter l'Epée de Vérité et s'opposer aux forces de Darken Rahl, le mage dictateur. Ainsi commence une extraordinaire quête à travers les ténèbres. Au nom de l'amour. A n'importe quel prix. «Ce roman va tout balayer sur son passage, comme le firent ceux de Tolkien dans les années 60.» Marion Zimmer Bradley.",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "La première leçon du sorcier suit Richard Cypher, un jeune guide des forêts de Westland dont la vie bascule lorsque son père est mystérieusement assassiné. Alors qu'il cherche à comprendre ce crime, il sauve une mystérieuse jeune femme nommée Kahlan Amnell, fuyant des assassins redoutables venus de l'autre côté de la frontière magique. Richard se retrouve propulsé dans une quête épique pour sauver les Terres du Milieu d'un tyran assoiffé de pouvoir nommé Darken Rahl, qui cherche à s'emparer des boîtes de Orden pour dominer le monde.\n\nGuidé par le vieux sorcier Zeddicus Zu'l Zorander, Richard découvre qu'il est bien plus qu'un simple guide et qu'il possède un destin extraordinaire lié à la magie ancienne. Tout au long de leur périple, Richard et Kahlan doivent faire face à des trahisons, des créatures fantastiques et des épreuves psychologiques redoutables. Alors que l'emprise de Darken Rahl se resserre sur le royaume, Richard doit apprendre à accepter ses responsabilités et à maîtriser sa propre force, sans pour autant dévoiler la conclusion de cette lutte acharnée pour la liberté.",
+      "categories": [
+        "Fantasy",
+        "Roman fantastique",
+        "Heroic Fantasy",
+        "Aventure"
+      ],
+      "themes": [
+        "Le pouvoir et la corruption",
+        "L'apprentissage et la destinée",
+        "L'amour et le sacrifice",
+        "La lutte entre le bien et le mal",
+        "La liberté face à la tyrannie"
+      ],
+      "key_takeaways": [
+        "La construction d'un univers de fantasy riche et complexe, divisé par des barrières magiques et politiques.",
+        "L'exploration psychologique des choix moraux à travers le concept central de la première leçon du sorcier.",
+        "Une dynamique relationnelle forte et complexe entre les protagonistes principaux, mêlant romance et devoir."
+      ],
+      "similar_books": [
+        "Le Trône de fer - George R.R. Martin",
+        "La Roue du temps - Robert Jordan",
+        "Magician - Raymond E. Feist"
+      ],
+      "author_bio": "Terry Goodkind était un écrivain américain de fantasy, né en 1948 et décédé en 2020, mondialement connu pour sa célèbre série de l'Épée de vérité. Avant de se consacrer à l'écriture, il a exercé divers métiers manuels, ce qui a influencé le réalisme pratique de ses personnages principaux."
+    },
+    "slug": "la-première-leçon-du-sorcier",
+    "cover_local": "/books/la-première-leçon-du-sorcier/cover.jpg"
   }
 ]
