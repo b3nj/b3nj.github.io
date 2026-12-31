@@ -3172,5 +3172,28 @@
     },
     "slug": "les-eaux-acides",
     "cover_local": "/books/les-eaux-acides/cover.jpg"
+  },
+  {
+    "title": "La fureur du fleuve",
+    "authors": [
+      "Robin Hobb"
+    ],
+    "publisher": "Pygmalion",
+    "publishedDate": "2011",
+    "pageCount": 357,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782756404196"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2756404195"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb42400903z",
+    "lookupSource": "bnf",
+    "description": "Dans ce troisième volume, les tensions se nouent et s'accentuent. Graffe prétend plus que jamais régenter le groupe et se heurte à la révolte de Thymara, qui n'accepte pas qu'on lui dicte sa conduite ; Sédric, après avoir volé le sang du petit dragon cuivré, tombe malade et constate avec effroi d'étranges modifications chez lui ; Leftrin découvre enfin l'agent de son maître-chanteur et se trouve désormais face à un choix terrible ; et Mise doit, elle aussi, décider entre son amour pour le capitaine et sa vie de femme mariée. Et chacun suit la migration des dragons vers Kelsingra, une cité qui n'existe peut-être pas. Mais, alors que la situation paraît bloquée pour tous, un événement imprévu et catastrophique vient redistribuer toutes les cartes..."
   }
 ]
