@@ -3593,5 +3593,28 @@
     },
     "slug": "le-temple-des-vents",
     "cover_local": "/books/le-temple-des-vents/cover.jpg"
+  },
+  {
+    "title": "L'âme du feu",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2006",
+    "pageCount": 606,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2915549621"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782915549621"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb40209168w",
+    "lookupSource": "bnf",
+    "description": "Pour sauver sa vie et son amour, il faut parfois faire d'énormes sacrifices. Richard et Kahlan le savent mieux que personne, mais peut-être pas encore à quel point... Car, pour arracher à la mort l'homme qu'elle aime, la Mère Inquisitrice a prononcé le nom des trois Carillons. Sans le vouloir, elle a ainsi invoqué des êtres de l'au-delà et libéré une puissance destructrice inimaginable. On raconte que les trois Carillons volent les âmes des vivants et absorbent toue la magie du monde ! Richard, Kahlan et Zedd se lancent dès lors dans une effrayante course contre la montre. S'ils perdaient leurs pouvoirs magiques, comment pourraient-ils s'opposer à l'invasion des hordes du terrible empereur Jagang ?"
   }
 ]
