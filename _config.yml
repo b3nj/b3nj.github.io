@@ -37,7 +37,7 @@ minima:
   show_excerpts: true
   social_links:
     - { platform: github, icon: github, url: "https://github.com/b3nj"}
-    - { platform: instagram, icon:instagram, url: "https://www.instagram.com/tabasselejambon/"}
+    - { platform: instagram, icon: instagram, url: "https://www.instagram.com/tabasselejambon/"}
     - { platform: telegram, icon: telegram, url: "https://t.me/krabe"}
     - { platform: linkedin, icon: linkedin, url: "https://www.linkedin.com/in/bkraft/"}
 plugins:
