@@ -18,10 +18,25 @@ description: A la suite de la crue catastrophique qui a frappé l'expédition ve
 language: fr
 categories:
 - Dragons
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+themes:
+- La survie et l'adaptation
+- Le lien entre l'humain et l'animal
+- La politique et les alliances
+- La quête d'identité
+key_takeaways:
+- Une exploration approfondie de la psychologie des personnages à travers des épreuves
+  difficiles.
+- La richesse et la complexité d'un monde imaginaire où la magie et la nature sont
+  intimement liées.
+- Une intrigue chorale qui entremêle habilement les points de vue de multiples protagonistes.
+similar_books:
+- Les Dragons de Kaelan - Michelle West
+- L'Assassin royal - Robin Hobb
+- La Roue du temps - Robert Jordan
+author_bio: Robin Hobb, de son vrai nom Margaret Astrid Lindholm Ogden, est une autrice
+  américaine de fantasy renommée mondialement pour la profondeur psychologique de
+  ses personnages. Elle est particulièrement célèbre pour ses cycles littéraires se
+  déroulant dans l'univers des Neuf-Duchés et des Cités des Anciens.
 isbn: '9782756404288'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb425506814
 thumbnail: https://covers.openlibrary.org/b/isbn/9782756404288-L.jpg
