@@ -226,7 +226,21 @@ def main():
     a = p.parse_args()
     data = []
     for item in a.inputs:
-        data += (parse if item.endswith(".zip") else parse_json)(item, a.since)
+        p = Path(item)
+        # Skip missing or 0-byte files
+        if not p.exists() or p.stat().st_size == 0:
+            print(f"Skipping empty or missing file: {item}")
+            continue
+        try:
+            data += (parse if item.endswith(".zip") else parse_json)(item, a.since)
+        except (json.JSONDecodeError, zipfile.BadZipFile) as e:
+            print(f"Skipping invalid file {item}: {e}")
+
+    # Stop early with exit code 0 if the new commit contained no workouts
+    if not data:
+        print("No new workouts in this commit. Skipping rebuild and AI summary.")
+        return
+    
     store = Path(a.store).expanduser()
     store.parent.mkdir(parents=True, exist_ok=True)
     merged = {}
