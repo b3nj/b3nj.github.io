@@ -1,1 +1,5 @@
-{% include micro-widget.html %}
+---
+layout: home
+title: Home
+permalink: /
+---
