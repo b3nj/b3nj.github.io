@@ -3489,5 +3489,28 @@
     },
     "slug": "la-pierre-des-larmes",
     "cover_local": "/books/la-pierre-des-larmes/cover.jpg"
+  },
+  {
+    "title": "Le sang de la déchirure",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2004",
+    "pageCount": 544,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2914370881"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782914370882"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb39256413w",
+    "lookupSource": "bnf",
+    "description": "La barrière qui séparait l'Ancien et le Nouveau Monde a été brisée. Des forces anciennes viennent assiéger les Contrées du Milieu. Des forces si terrifiantes que, la dernière fois qu'elles ont frappé, il y a 3000 ans, on n'a pu les repousser qu'en murant l'Ancien Monde à l'aide d'une barrière magique infranchissable. A présent celle-ci n'est plus, et Richard Rahl et Kahlan Amnell sont les seuls à pouvoir faire face aux puissances maléfiques qui vont déferler. Richard est le Sourcier de Vérité, mais il est aussi un sorcier de guerre, le premier depuis des millénaires. Quant à Kahlan, sa bien-aimée, elle se cache loin de lui, traquée par des fanatiques qui ont entrepris d'assassiner tous les possesseurs de magie. Ils se font appeler le Sang de la Déchirure, ils torturent et tuent des innocents en prétendant lutter contre le Mal. Alors que règnent la manipulation et la guerre, Richard devra tout faire pour empêcher une apocalypse d'une sauvagerie inimaginable : accepter le pouvoir qu'il a hérité de son père et utiliser toutes ses ressources magiques pour vaincre l'ennemi, sauver Kahlan et refermer le portail."
   }
 ]
