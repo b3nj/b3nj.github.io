@@ -79,8 +79,16 @@ ALIASES = {"Outdoor Cycling": "Cycling", "Indoor Cycling": "Cycling", "Outdoor R
 
 def parse_json(path, since):
     """Health Auto Export JSON. Route and raw series are ignored."""
-    doc = json.loads(Path(path).read_text(encoding="utf-8-sig"))
+    raw = Path(path).read_text(encoding="utf-8-sig").strip()
+    if not raw:
+        return []
+    try:
+        doc = json.loads(raw)
+    except json.JSONDecodeError:
+        print(f"Skipping invalid JSON: {path}")
+        return []
     doc = doc.get("data", doc)
+    # ... keep the rest of parse_json unchanged
     out = []
     for w in doc.get("workouts", []):
         if since and w["start"][:10] < since:
