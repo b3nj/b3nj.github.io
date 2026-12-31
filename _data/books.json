@@ -3331,5 +3331,28 @@
     },
     "slug": "les-gardiens-des-souvenirs",
     "cover_local": "/books/les-gardiens-des-souvenirs/cover.jpg"
+  },
+  {
+    "title": "Les pillards",
+    "authors": [
+      "Robin Hobb"
+    ],
+    "publisher": "Pygmalion",
+    "publishedDate": "2012",
+    "pageCount": 260,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782756405926"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2756405922"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb42780021k",
+    "lookupSource": "bnf",
+    "description": "Dans la fabuleuse cité de Kelsingra, Alise consigne pour la postérité toutes les merveilles qu'elle découvre, car elle sait qu'une fois le monde informé des trésors que la cité recèle, plus rien ne sera comme avant. Déjà des rumeurs sur sa découverte courent dans le désert des Pluies et atteignent des oreilles cupides à Terrilville et au-delà ; aventuriers, pirates et chasseurs de fortune accourent pour piller le lieu, y compris Hest Finbok, le mari d'Alise... Au même moment, Selden est prisonnier du duc de Chalcède, qui le voit comme un homme-dragon dont la chair et le sang peuvent guérir miraculeusement sa santé défaillante. Qu'est devenue Tintaglia, la grande dragonne bleue, à l'heure où sa présence est le plus nécessaire ? A-t-elle abandonné son bien-aimé Selden et les dragons mal nés ? Ou reviendra-t-elle elle aussi s'approprier les merveilles de Kelsingra ?"
   }
 ]
