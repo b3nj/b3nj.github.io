@@ -3437,5 +3437,28 @@
     },
     "slug": "la-première-leçon-du-sorcier",
     "cover_local": "/books/la-première-leçon-du-sorcier/cover.jpg"
+  },
+  {
+    "title": "La pierre des larmes",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2003",
+    "pageCount": 755,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "291437058X"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782914370585"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb39092801h",
+    "lookupSource": "bnf",
+    "description": "Richard, Zedd et Kahlan croyaient en avoir fini avec les ténèbres. Mais leur victoire sur le tyran Darken Rahl a des conséquences terribles qu'ils ne pouvaient l'imaginer. Le voile qui sépare le monde des vivants et le royaume des morts s'est déchiré. Le Gardien des enfers sera bientôt en mesure de le traverser... Il a déjà réveillé ses serviteurs. Leurs manigances sèment le feu et le sang. Désormais, le danger est partout, il rôde et nul ne peut lui échapper. Pour Zedd le sorcier, l'unique espoir réside en une certaine pierre, la petite fille qui la porte... et le Sourcier de Vérité. Richard est face à son destin. Car, s'il refuse d'être un magicien, il n'en subit pas moins les atroces souffrances liées à ce don. S'il n'apprend pas la magie, il mourra. Les Sœurs de la Lumière la lui enseigneront, à condition qu'il se soumette. Or pour rien au monde Richard ne veut revivre le cauchemar d'être esclave. Mais s'il renie son héritage, il condamne l'avenir du monde. Une seule personne détient le pouvoir de faire accepter à Richard ce qu'il abhorre : Kahlan, la Mère Inquisitrice. Pour sauver Richard et son peuple, elle devra tout sacrifier et déclencher une guerre qui emportera tous ceux quelle aime. Malheur à celui qui néglige la Deuxième Leçon du sorcier..."
   }
 ]
