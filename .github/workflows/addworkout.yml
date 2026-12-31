@@ -18,20 +18,50 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: gh-pages
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Merge and generate pages
+
+      - name: Check inbox for valid workouts
+        id: check
         run: |
           shopt -s nullglob
           files=(_data/workouts_inbox/*.json)
-          if [ ${#files[@]} -eq 0 ]; then exit 0; fi
-          python3 scripts/process_workouts.py "${files[@]}"
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "has_files=false" >> $GITHUB_OUTPUT
+            exit 0
+          fi
+          echo "has_files=true" >> $GITHUB_OUTPUT
+
+          if grep -q '"workouts"[[:space:]]*:[[:space:]]*\[[^]]' "${files[@]}"; then
+            echo "has_workouts=true" >> $GITHUB_OUTPUT
+          else
+            echo "has_workouts=false" >> $GITHUB_OUTPUT
+            echo "Inbox files contain no workouts; cleaning up."
+          fi
+
+      - name: Install Gemini SDK
+        if: steps.check.outputs.has_workouts == 'true'
+        run: pip install --quiet google-genai
+
+      - name: Merge and generate pages
+        if: steps.check.outputs.has_files == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          shopt -s nullglob
+          files=(_data/workouts_inbox/*.json)
+          if [ "${{ steps.check.outputs.has_workouts }}" == "true" ]; then
+            python3 scripts/process_workouts.py "${files[@]}"
+          fi
           rm "${files[@]}"
+
       - name: Commit
+        if: steps.check.outputs.has_files == 'true'
         run: |
           git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config user.email '41898282+github-actions[bot]@https://github.com'
           git add -A _data _workouts workouts.markdown
           git diff --cached --quiet && exit 0
           git commit -m 'Automatically added workouts'
