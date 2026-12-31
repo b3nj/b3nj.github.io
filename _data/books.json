@@ -3781,5 +3781,28 @@
     ],
     "slug": "le-fantôme-du-souvenir",
     "cover_local": "/books/le-fantôme-du-souvenir/cover.jpg"
+  },
+  {
+    "title": "La chaîne des flammes",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2009",
+    "pageCount": 639,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782352943006"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2352943000"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb42062917p",
+    "lookupSource": "bnf",
+    "description": "Grièvement blessé lors d'un combat contre les soudards de l'Ordre Impérial, Richard serait sans doute mort sans l'intervention de Nicci. Un sauvetage miraculeux qui laisse le Sourcier très faible, désorienté... et peut-être victime d'une formidable hallucination. En effet, quand il s'enquiert du sort de Kahlan... il découvre que personne, parmi ses compagnons, ne semble la connaître. Même Cara, sa fidèle garde du corps, ne se souvient pas qu'il ait un jour été marié à la Mère Inquisitrice. Alors que la guerre contre Jagang continue de faire rage, Richard part en quête de son passé et de sa mémoire. Il en est persuadé : cette disparition fait courir à l'univers un danger mortel !"
   }
 ]
