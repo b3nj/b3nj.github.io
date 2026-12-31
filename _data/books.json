@@ -3118,5 +3118,28 @@
     },
     "slug": "dragons-et-serpents",
     "cover_local": "/books/dragons-et-serpents/cover.jpg"
+  },
+  {
+    "title": "Les eaux acides",
+    "authors": [
+      "Robin Hobb"
+    ],
+    "publisher": "Pygmalion",
+    "publishedDate": "2010",
+    "pageCount": 349,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782756402888"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2756402885"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb423304182",
+    "lookupSource": "bnf",
+    "description": "Le grand jour se profile : Alise comme Thymara vont enfin se trouver face aux dragons, l'une pour assouvir sa soif de connaissances, l'autre pour les conduire, avec un groupe de jeunes gens comme elle, jusqu'à la légendaire cité des Anciens, Kelsingra. Ce qu'elles ignorent, c'est que cette rencontre changera leur existence. Alise, passagère à bord du Mataf dont le rugueux capitaine, Leftrin, ne la laisse pas insensible, va faire un choix qui met en péril sa réputation et son mariage, et détourne son ami et chaperon, Sédric, d'autres plans, bien arrêtés et beaucoup plus profitables. Thymara, elle, par sa fréquentation des autres jeunes gardiens, porteurs des stigmates du désert des Pluies, devra peu à peu remettre en cause les règles qui régissent sa vie depuis sa naissance. Tous affrontent un trajet long et pénible avec les dragons, où ils découvrent leur vraie nature et apprennent à se connaître face à des adversaires qui habitent parfois au fond d'eux-mêmes."
   }
 ]
