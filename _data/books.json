@@ -3697,5 +3697,31 @@
     },
     "slug": "la-foi-des-réprouvés",
     "cover_local": "/books/la-foi-des-réprouvés/cover.jpg"
+  },
+  {
+    "title": "Les piliers de la création",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2007",
+    "pageCount": 636,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782352940784"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2352940788"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb412244682",
+    "lookupSource": "bnf",
+    "description": "La jeune Jennsen, harcelée depuis sa plus tendre enfance par ses démons intérieurs, a trouvé le moyen de les réduire au silence. Mais la fin de son épreuve est le début d'un calvaire pour le reste du monde : impliquée contre son gré dans un combat dont l'enjeu est la vengeance et la conquête, Jennsen tombe sous la domination de forces obscures plus atroces que tout ce qu'elle aurait pu imaginer. Et si les voix de ses démons avaient toujours été réelles ?... Pendant ce temps, Richard et Kahlan à nouveau réunis doivent toujours compter avec la menace des troupes de l'Ordre Impérial. Contraints de s'aventurer dans un pays étrange et désolé, ils voient leur quête se transformer en cauchemar lorsqu'un chasseur infatigable se met à les traquer. Affaiblis et de plus en plus seuls, Richard et Kahlan combattent désespérément pour survivre. S'ils veulent un avenir, il leur faudra repousser la menace surnaturelle qui vient d'émerger des plus sombres profondeurs de l'âme humaine. Pour cela, le Sourcier devra lutter contre les démons assoiffés de sang qui rôdent parmi les Piliers de la Création...",
+    "categories": [
+      "French language materials"
+    ]
   }
 ]
