@@ -3964,5 +3964,33 @@
     },
     "slug": "la-machine-à-présages",
     "cover_local": "/books/la-machine-à-présages/cover.jpg"
+  },
+  {
+    "title": "Dette d'os",
+    "subtitle": "une préquelle à \"L'épée de vérité\"",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2008",
+    "pageCount": 116,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782352942429"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "235294242X"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb41470183j",
+    "lookupSource": "bnf",
+    "description": "Il y a tres longtemps, avant la creation de la Frontiere, la guerre faisait rage entre D'Hara et les Contrees du Milieu. Dans ce climat inquietant, une jeune femme se rendit dans la cite d'Aydindril pour obtenir une audience avec le Premier Sorcier. Elle s'appelait Abby et venait lui demander de sauver les habitants de son village. Il s'appelait Zeddicus Zu'l Zorander et sa lutte contre la dangereuse magie de Panis Rahl allait prendre un nouveau tournant... Cette prequelle a L'Epee de Verite est une edition a tirage limite et comprend une introduction de l'auteur et des illustrations de Keith Parkinson, l'artiste dont les magnifiques peintures ornent les couvertures de toute la serie.",
+    "imageLinks": {
+      "smallThumbnail": "https://books.google.com/books/content?id=YDVYPgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+      "thumbnail": "https://books.google.com/books/content?id=YDVYPgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+    }
   }
 ]
