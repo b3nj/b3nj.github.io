@@ -3991,6 +3991,35 @@
     "imageLinks": {
       "smallThumbnail": "https://books.google.com/books/content?id=YDVYPgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
       "thumbnail": "https://books.google.com/books/content?id=YDVYPgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
-    }
+    },
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans ce préquel de la célèbre saga de fantasy « L'Épée de Vérité », l'histoire se déroule avant les événements de « La Première Leçon du Sorcier ». Une jeune femme nommée Abbey, originaire du Pays d'Hinlar, se retrouve mêlée aux machinations des impitoyables sœurs de la Lumière et des sœurs des Ténèbres, qui recherchent désespérément une redoutable boîte d'Ordem. Désespérée de sauver sa famille menacée, elle sollicite l'aide de Nathan Rahl, un sorcier excentrique et puissant dont les motivations restent souvent impénétrables.\n\nAlors que le monde bascule dans le chaos, Abbey découvre que ses choix auront des répercussions cosmiques, l'obligeant à comprendre le véritable sens du sacrifice et de la dette magique qu'elle a contractée. À travers un voyage initiatique semé d'embûches et de révélations, le roman explore les origines de la magie et la complexité morale des décisions prises par ceux qui détiennent le pouvoir. C'est une introduction captivante à l'univers riche et complexe imaginé par Terry Goodkind.",
+      "categories": [
+        "Fantasy",
+        "Roman fantastique",
+        "Heroic fantasy",
+        "Littérature américaine"
+      ],
+      "themes": [
+        "Le prix de la magie et les dettes",
+        "La manipulation et le pouvoir",
+        "Le sacrifice et le devoir familial",
+        "La lutte entre le bien et le mal"
+      ],
+      "key_takeaways": [
+        "Une exploration approfondie du système de magie de l'univers de « L'Épée de Vérité ».",
+        "La mise en avant de personnages féminins forts et moralement nuancés, notamment à travers le parcours d'Abbey.",
+        "Une intrigue habilement construite qui sert à la fois de préquel et de récit indépendant."
+      ],
+      "similar_books": [
+        "La Première Leçon du Sorcier - Terry Goodkind",
+        "Magician - Raymond E. Feist",
+        "La Belgariade - David Eddings"
+      ],
+      "author_bio": "Terry Goodkind était un écrivain américain de fantasy, mondialement reconnu pour sa série à succès « L'Épée de Vérité » vendue à des millions d'exemplaires. Son écriture se caractérise par l'intégration de philosophies morales et politiques au cœur d'univers épiques et imaginaires."
+    },
+    "slug": "dette-dos",
+    "cover_local": "/books/dette-dos/cover.jpg"
   }
 ]
