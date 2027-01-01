@@ -3912,5 +3912,28 @@
     },
     "slug": "lombre-dune-inquisitrice",
     "cover_local": "/books/lombre-dune-inquisitrice/cover.jpg"
+  },
+  {
+    "title": "La machine à présages",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2012",
+    "pageCount": 497,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782352945680"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2352945682"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb42674650d",
+    "lookupSource": "bnf",
+    "description": "Après de longues années de guerre menée contre Jagang et ses hordes, Richard et Kahlan se réjouissent du retour de la paix. Mais le destin n’en a pas fini avec eux... Et cette fois, la menace ne vient plus de l’extérieur, mais de l’intérieur même du palais où une mystérieuse machine, découverte par hasard, produit en série de sinistres présages... Il est déjà temps de reprendre les armes : heureusement, le Sourcier et la Mère Inquisitrice n’ont jamais été du genre à baisser les bras !"
   }
 ]
