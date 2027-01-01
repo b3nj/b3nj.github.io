@@ -3860,5 +3860,28 @@
     },
     "slug": "la-chaîne-des-flammes",
     "cover_local": "/books/la-chaîne-des-flammes/cover.jpg"
+  },
+  {
+    "title": "L'ombre d'une inquisitrice",
+    "authors": [
+      "Terry Goodkind"
+    ],
+    "publisher": "Bragelonne",
+    "publishedDate": "2011",
+    "pageCount": 570,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782352944614"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2352944619"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb423935932",
+    "lookupSource": "bnf",
+    "description": "Les hommes et les femmes libres sombrent peu à peu dans les ténèbres. Presque submergés par les forces de la destruction, ils ne sont plus assez forts pour empêcher l'avènement d'un nouveau monde de cruauté. Bien qu'il soit à la tête des forces de la liberté, Richard sait qu'il ne doit pas empêcher le destin de s'accomplir. Après un très long périple commencé sous l'étendard de la Première Leçon du Sorcier, il est sur le point de découvrir la Onzième, celle qui, depuis l'aube des temps, ne fut jamais écrite ni prononcée à haute voix. Celle qui changera à jamais le monde... Et qui rendra peut-être au Sourcier la femme aimée dont l'ombre le poursuit où qu'il aille."
   }
 ]
