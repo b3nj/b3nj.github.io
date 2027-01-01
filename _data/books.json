@@ -3934,6 +3934,35 @@
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb42674650d",
     "lookupSource": "bnf",
-    "description": "Après de longues années de guerre menée contre Jagang et ses hordes, Richard et Kahlan se réjouissent du retour de la paix. Mais le destin n’en a pas fini avec eux... Et cette fois, la menace ne vient plus de l’extérieur, mais de l’intérieur même du palais où une mystérieuse machine, découverte par hasard, produit en série de sinistres présages... Il est déjà temps de reprendre les armes : heureusement, le Sourcier et la Mère Inquisitrice n’ont jamais été du genre à baisser les bras !"
+    "description": "Après de longues années de guerre menée contre Jagang et ses hordes, Richard et Kahlan se réjouissent du retour de la paix. Mais le destin n’en a pas fini avec eux... Et cette fois, la menace ne vient plus de l’extérieur, mais de l’intérieur même du palais où une mystérieuse machine, découverte par hasard, produit en série de sinistres présages... Il est déjà temps de reprendre les armes : heureusement, le Sourcier et la Mère Inquisitrice n’ont jamais été du genre à baisser les bras !",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans ce roman palpitant, Richard Rahl et sa compagne Kahlan Amnell font face à une nouvelle menace terrifiante qui pèse sur le monde du Nouveau Monde et les Contrées du Milieu. Alors que Richard tente de comprendre les visions et les avertissements d'une mystérieuse machine à présages, il découvre que les choix qu'il fait pourraient bien mener à la destruction de tout ce qu'il chérit. Une prophétie énigmatique le pousse à douter de ses propres convictions, mettant à rude épreuve sa relation avec Kahlan et sa détermination à protéger la liberté des peuples.\n\nAlors que les forces ennemies se rassemblent et que la magie sombre s'étend, Richard doit naviguer à travers des trahisons politiques et des pièges mortels pour découvrir la vérité derrière la machine. Le livre tisse habilement suspense, action et réflexions philosophiques sur le libre arbitre et le destin. Tandis que le temps presse, les héros devront faire des sacrifices bouleversants pour empêcher un avenir apocalyptique de se réaliser, tout en tenant en haleine les lecteurs du début à la fin.",
+      "categories": [
+        "Fantasy",
+        "Roman fantastique",
+        "Heroic fantasy",
+        "Fiction"
+      ],
+      "themes": [
+        "Le libre arbitre face à la fatalité",
+        "Le pouvoir et la corruption",
+        "L'amour et le sacrifice",
+        "La manipulation et la vérité"
+      ],
+      "key_takeaways": [
+        "Une exploration approfondie de la lutte entre le destin prédéterminé et le libre arbitre de l'individu.",
+        "Un développement complexe des personnages principaux, notamment la dynamique de couple entre Richard et Kahlan.",
+        "Une intrigue riche en rebondissements qui combine habilement mystère magique et enjeux politiques à grande échelle."
+      ],
+      "similar_books": [
+        "Le Pacte des des ombres - Terry Goodkind",
+        "Le Sorceleur - Andrzej Sapkowski",
+        "La Roue du temps - Robert Jordan"
+      ],
+      "author_bio": "Terry Goodkind était un auteur américain de fantasy de renommée internationale, principalement célèbre pour sa série à succès 'L'épée de vérité'. Ses romans se distinguent par leur mélange unique d'action épique et de profondeurs philosophiques."
+    },
+    "slug": "la-machine-à-présages",
+    "cover_local": "/books/la-machine-à-présages/cover.jpg"
   }
 ]
