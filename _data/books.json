@@ -4437,5 +4437,27 @@
     },
     "slug": "le-prisme-du-néant",
     "cover_local": "/books/le-prisme-du-néant/cover.jpg"
+  },
+  {
+    "title": "A touch of malice",
+    "authors": [
+      "Scarlett St. Clair"
+    ],
+    "publisher": "Hugo poche",
+    "publishedDate": "2023",
+    "pageCount": 619,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9782755664591"
+      },
+      {
+        "type": "ISBN_10",
+        "identifier": "2755664592"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb47262629w",
+    "lookupSource": "bnf"
   }
 ]
