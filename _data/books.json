@@ -4247,5 +4247,32 @@
     "categories": [
       "Fiction"
     ]
+  },
+  {
+    "title": "Tragédies",
+    "subtitle": "les suppliantes, les Perses, les sept contre Thèbes, Prométhée enchainé, Orestie",
+    "authors": [
+      "Eschyle"
+    ],
+    "publisher": "Gallimard",
+    "publishedDate": "1982",
+    "pageCount": 469,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2070373649"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782070373642"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb34725604s",
+    "lookupSource": "bnf",
+    "description": "Une sorte d'épouvante emplit Eschyle d'un bout à l'autre; une méduse profonde s'y dessine vaguement derrière les figures qui se meuvent dans la lumière. Eschyle est magnifique et formidable, comme si l'on voyait un froncement de sourcil au-dessus du soleil.",
+    "categories": [
+      "Fiction"
+    ]
   }
 ]
