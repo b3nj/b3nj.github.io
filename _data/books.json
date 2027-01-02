@@ -4043,6 +4043,8 @@
       }
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb47414149x",
-    "lookupSource": "bnf"
+    "lookupSource": "bnf",
+    "slug": "apprendre-à-vivre",
+    "cover_local": "/books/apprendre-à-vivre/cover.jpg"
   }
 ]
