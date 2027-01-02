@@ -4216,7 +4216,36 @@
       "thumbnail": "https://books.google.com/books/content?id=QZKYSQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
     },
     "slug": "le-salut",
-    "cover_local": "/books/le-salut/cover.jpg"
+    "cover_local": "/books/le-salut/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Le troisième tome des « Mémoires d'espoir » de Charles de Gaulle, intitulé « Le salut », couvre la période cruciale allant de mai 1958 à 1962. L'ouvrage relate le retour au pouvoir du Général lors de la crise de mai 1958, la fondation de la Cinquième République et la résolution des défis majeurs de la nation, notamment la guerre d'Algérie. Avec le style ample et solennel qui le caractérise, l'auteur expose sa vision de l'État, la restauration de l'autorité républicaine et la relance de la grandeur de la France sur la scène internationale.\n\nDans ces pages, de Gaulle détaille les manœuvres politiques, les réformes constitutionnelles et les négociations âpres qui ont permis de stabiliser le pays et de le doter d'institutions solides. Il met en lumière les tensions de la décadence politique précédente et les choix stratégiques audacieux qu'il a fallu opérer, en particulier l'autodétermination de l'Algérie. C'est le témoignage historique unique d'un homme d'État façonnant le destin moderne de la France.",
+      "categories": [
+        "Mémoires",
+        "Histoire de France",
+        "Politique",
+        "XXe siècle",
+        "Biographies et autobiographies"
+      ],
+      "themes": [
+        "La légitimité du pouvoir",
+        "La souveraineté nationale",
+        "La résolution de la crise algérienne",
+        "L'incarnation de l'État",
+        "La grandeur de la France"
+      ],
+      "key_takeaways": [
+        "Une analyse approfondie du retour de Charles de Gaulle au pouvoir en mai 1958 et de la genèse de la Cinquième République.",
+        "Un témoignage direct sur la gestion de la crise algérienne et le difficile processus menant aux accords d'Évian.",
+        "Une réflexion politique fondamentale sur l'autorité de l'État, la stabilité institutionnelle et la place de la France dans le monde."
+      ],
+      "similar_books": [
+        "Mémoires de guerre - Charles de Gaulle",
+        "C'était de Gaulle - Alain Peyrefitte",
+        "De Gaulle : Le souverain - Eric Branca"
+      ],
+      "author_bio": "Charles de Gaulle (1890-1970) fut un chef militaire, un homme d'État français et le principal artisan de la Résistance extérieure pendant la Seconde Guerre mondiale. Il a fondé la Cinquième République en 1958 et a exercé les fonctions de président de la République de 1959 à 1969."
+    }
   },
   {
     "title": "Tragédies complètes",
@@ -4246,7 +4275,37 @@
     "description": "Dans ce livre nous rencontrerons dix tragédies complètes de Euripide - 'Le cyclope'; 'Alceste'; 'Médée'; Hippolyte'; Lês héraclides'; 'Andromaque'; 'Hécube'; 'La folie d' Héraclides'; 'Les suppliantes'; et 'Ion'.",
     "categories": [
       "Fiction"
-    ]
+    ],
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Ce recueil réunit l'ensemble des tragédies conservées d'Euripide, l'un des trois grands dramaturges de la Grèce antique aux côtés de Sophocle et d'Eschyle. Ses pièces plongent le lecteur au cœur de la mythologie grecque, revisitant les mythes de figures légendaires telles que Médée, Hécube ou Oreste à travers une lentille profondément humaniste et psychologique. \n\nL'œuvre se distingue par sa remise en question audacieuse des traditions et des dieux olympiens, mettant en lumière la souffrance humaine et la complexité des passions, notamment la colère, la jalousie et la vengeance. Euripide y donne une voix sans précédent aux marginaux et aux femmes, tout en intégrant des innovations dramatiques majeures qui continuent d'influencer le théâtre moderne.",
+      "categories": [
+        "Théâtre",
+        "Tragédie",
+        "Littérature classique",
+        "Mythologie grecque",
+        "Poésie"
+      ],
+      "themes": [
+        "La condition humaine et la souffrance",
+        "La vengeance et la passion destructrice",
+        "La place des femmes dans la société antique",
+        "Le doute religieux et la critique des dieux"
+      ],
+      "key_takeaways": [
+        "Une exploration pionnière et nuancée de la psychologie des personnages, particulièrement des figures féminines complexes.",
+        "Une remise en cause audacieuse du rôle du destin et de la justice divine dans les affaires humaines.",
+        "Un style dramatique novateur qui privilégie le réalisme émotionnel et l'actualisation des mythes traditionnels."
+      ],
+      "similar_books": [
+        "Tragédies - Sophocle",
+        "Orestie - Eschyle",
+        "Médée et autres tragédies - Sénèque"
+      ],
+      "author_bio": "Euripide (vers 480 av. J.-C. - 406 av. J.-C.) fut l'un des dramaturges les plus célèbres de la Grèce antique à Athènes, reconnu pour son esprit novateur et critique. Ses pièces ont révolutionné la tragédie en humanisant les héros mythologiques et en donnant une résonance philosophique profonde aux tourments humains."
+    },
+    "slug": "tragédies-complètes",
+    "cover_local": "/books/tragédies-complètes/cover.jpg"
   },
   {
     "title": "Tragédies",
@@ -4273,7 +4332,36 @@
     "description": "Une sorte d'épouvante emplit Eschyle d'un bout à l'autre; une méduse profonde s'y dessine vaguement derrière les figures qui se meuvent dans la lumière. Eschyle est magnifique et formidable, comme si l'on voyait un froncement de sourcil au-dessus du soleil.",
     "categories": [
       "Fiction"
-    ]
+    ],
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Ce volume rassemble les tragédies majeures d'Eschyle, considéré comme le père fondateur du genre dramatique grec. Les pièces explorent des conflits profonds entre la volonté des dieux et la liberté des hommes, mettant en scène des figures mythologiques légendaires aux prises avec des dilemmes moraux insurmontables.",
+      "categories": [
+        "Théâtre",
+        "Classiques",
+        "Littérature ancienne",
+        "Poésie"
+      ],
+      "themes": [
+        "La justice divine",
+        "La fatalité et le destin",
+        "L'hybris (la démesure)",
+        "La transmission de la faute"
+      ],
+      "key_takeaways": [
+        "L'utilisation pionnière du dialogue entre deux acteurs, révolutionnant l'art dramatique de l'époque.",
+        "La mise en valeur du chœur comme personnage à part entière, porteur de la voix morale et collective.",
+        "L'exploration monumentale de la transition d'une justice archaïque de vengeance vers une justice civique et institutionnelle."
+      ],
+      "similar_books": [
+        "Œdipe roi - Sophocle",
+        "Médée - Euripide",
+        "Les Oiseaux - Aristophane"
+      ],
+      "author_bio": "Eschyle est un dramaturge grec antique né vers 525 av. J.-C. à Éleusis et mort vers 456 av. J.-C. Il est l'auteur de plus de soixante-dix pièces, dont seulement sept nous sont parvenues, transformant à jamais la tragédie grecque par l'introduction d'un second acteur."
+    },
+    "slug": "tragédies",
+    "cover_local": "/books/tragédies/cover.jpg"
   },
   {
     "title": "La Brèche dans l'espace",
@@ -4295,6 +4383,8 @@
       }
     ],
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb350868591",
-    "lookupSource": "bnf"
+    "lookupSource": "bnf",
+    "slug": "la-brèche-dans-lespace",
+    "cover_local": "/books/la-brèche-dans-lespace/cover.jpg"
   }
 ]

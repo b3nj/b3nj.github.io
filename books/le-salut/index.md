@@ -21,10 +21,27 @@ description: 'Paris libéré, la guerre n''est pas finie pour autant. Alors que 
 language: fr
 categories:
 - Presidents
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+themes:
+- La légitimité du pouvoir
+- La souveraineté nationale
+- La résolution de la crise algérienne
+- L'incarnation de l'État
+- La grandeur de la France
+key_takeaways:
+- Une analyse approfondie du retour de Charles de Gaulle au pouvoir en mai 1958 et
+  de la genèse de la Cinquième République.
+- Un témoignage direct sur la gestion de la crise algérienne et le difficile processus
+  menant aux accords d'Évian.
+- Une réflexion politique fondamentale sur l'autorité de l'État, la stabilité institutionnelle
+  et la place de la France dans le monde.
+similar_books:
+- Mémoires de guerre - Charles de Gaulle
+- C'était de Gaulle - Alain Peyrefitte
+- 'De Gaulle : Le souverain - Eric Branca'
+author_bio: Charles de Gaulle (1890-1970) fut un chef militaire, un homme d'État français
+  et le principal artisan de la Résistance extérieure pendant la Seconde Guerre mondiale.
+  Il a fondé la Cinquième République en 1958 et a exercé les fonctions de président
+  de la République de 1959 à 1969.
 isbn: '9782266206013'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb42217194f
 thumbnail: https://books.google.com/books/content?id=QZKYSQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api
