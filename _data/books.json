@@ -4217,5 +4217,35 @@
     },
     "slug": "le-salut",
     "cover_local": "/books/le-salut/cover.jpg"
+  },
+  {
+    "title": "Tragédies complètes",
+    "authors": [
+      "Euripide"
+    ],
+    "publisher": "Gallimard",
+    "publishedDate": "1988",
+    "pageCount": 1421,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2070381919"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782070381913"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782070381920"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb349993021",
+    "lookupSource": "bnf",
+    "description": "Dans ce livre nous rencontrerons dix tragédies complètes de Euripide - 'Le cyclope'; 'Alceste'; 'Médée'; Hippolyte'; Lês héraclides'; 'Andromaque'; 'Hécube'; 'La folie d' Héraclides'; 'Les suppliantes'; et 'Ion'.",
+    "categories": [
+      "Fiction"
+    ]
   }
 ]
