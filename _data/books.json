@@ -4045,7 +4045,35 @@
     "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb47414149x",
     "lookupSource": "bnf",
     "slug": "apprendre-à-vivre",
-    "cover_local": "/books/apprendre-à-vivre/cover.jpg"
+    "cover_local": "/books/apprendre-à-vivre/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Dans cet ouvrage accessible et captivant, le philosophe Luc Ferry propose une vaste fresque de l'histoire de la philosophie occidentale, conçue comme un véritable guide pour s'orienter dans l'existence. Il démontre comment les grandes écoles de pensée de l'Antiquité jusqu'à nos jours ont cherché à répondre à la question fondamentale qui nous hante tous : comment surmonter la peur de la mort et réussir sa vie ? Loin des jargons universitaires obscurs, l'auteur revisite les doctrines des stoïciens, d'Épicure, de Kant ou encore de Nietzsche pour en extraire des sagesses pratiques applicables au quotidien.\n\nLe livre met en lumière la transition progressive d'une philosophie centrée sur le cosmos et le salut de l'âme vers une quête moderne de l'épanouissement personnel et du sens, ancrée dans la sécularisation du monde. En analysant la manière dont les penseurs successifs ont redéfini le bien, la liberté et l'amour, Ferry offre aux lecteurs les clés intellectuelles nécessaires pour forger leur propre autonomie spirituelle. C'est une invitation stimulante à réconcilier la haute culture philosophique avec les préoccupations intimes et existentielles de notre époque.",
+      "categories": [
+        "Philosophie",
+        "Développement personnel",
+        "Essai",
+        "Histoire des idées"
+      ],
+      "themes": [
+        "La quête du sens de la vie",
+        "La sagesse et la sérénité",
+        "Le rapport à la mort",
+        "L'histoire de la pensée occidentale",
+        "L'émancipation individuelle"
+      ],
+      "key_takeaways": [
+        "La philosophie ne doit pas seulement être une discipline théorique, mais un art de vivre pratique pour apaiser nos angoisses existentielles.",
+        "L'histoire de la philosophie montre une évolution vers la sécularisation, remplaçant le salut religieux par la recherche du bonheur terrestre et relationnel.",
+        "La compréhension des grands auteurs du passé offre des outils indispensables pour cultiver notre autonomie de pensée et notre liberté intérieure."
+      ],
+      "similar_books": [
+        "Le Monde de Sophie - Jostein Gaarder",
+        "Petite philosophie des grandes énigmes - François Garibal",
+        "L'Art de la joie - Goliarda Sapienza"
+      ],
+      "author_bio": "Luc Ferry est un philosophe français né en 1951, ancien ministre de la Jeunesse, de l'Éducation nationale et de la Recherche. Il est reconnu pour son engagement en faveur d'une philosophie accessible au grand public et pour ses nombreux essais à succès sur l'éthique et la politique."
+    }
   },
   {
     "title": "L'appel",
@@ -4073,6 +4101,35 @@
     "imageLinks": {
       "smallThumbnail": "https://books.google.com/books/content?id=6evASQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
       "thumbnail": "https://books.google.com/books/content?id=6evASQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
-    }
+    },
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Le premier tome des « Mémoires de guerre » de Charles de Gaulle, intitulé « L'appel », couvre la période cruciale de mai 1940 à la fin de 1942. L'ouvrage s'ouvre sur la tragédie de la défaite française face à l'Allemagne nazie, décrivant la débâcle militaire et l'effondrement politique qui mènent à l'armistice demandé par le maréchal Pétain. C'est dans ce contexte de désespoir national que le général de Gaulle choisit la voie de la résistance, s'exilant à Londres pour lancer son célèbre appel du 18 juin 1940.\n\nLe livre détaille ensuite la mise en place difficile et solitaire de la France Libre. De Gaulle y narre son combat acharné pour faire reconnaître la légitimité de la résistance française auprès des Alliés, notamment Winston Churchill et Franklin D. Roosevelt, tout en unifiant les territoires coloniaux et les combattants dispersés. À travers une prose magistrale et solennelle, l'auteur expose sa vision de la grandeur de la France et pose les bases politiques de la reconquêtes des libertés.",
+      "categories": [
+        "Mémoires",
+        "Histoire",
+        "Seconde Guerre mondiale",
+        "Politique"
+      ],
+      "themes": [
+        "La résistance et le refus de la défaite",
+        "La légitimité et la souveraineté de l'État",
+        "Le destin et la grandeur de la France",
+        "La stratégie géopolitique en temps de guerre"
+      ],
+      "key_takeaways": [
+        "Une perspective historique unique sur les coulisses de la France Libre par son principal architecte.",
+        "Une analyse lucide et critique des erreurs militaires et politiques ayant conduit à la chute de la IIIe République.",
+        "Un style littéraire remarquable qui élève le témoignage historique au rang de grand classique de la littérature française."
+      ],
+      "similar_books": [
+        "Mémoires de guerre - Tome 2 : L'unité - Charles de Gaulle",
+        "Mémoires de guerre - Tome 3 : Le salut - Charles de Gaulle",
+        "Mémoires de guerre - Winston Churchill"
+      ],
+      "author_bio": "Charles de Gaulle (1890-1970) fut un chef militaire, un homme d'État français et l'artisan majeur de la Résistance extérieure pendant la Seconde Guerre mondiale. Il a également été le fondateur de la Cinquième République et le premier président de cette dernière de 1959 à 1969."
+    },
+    "slug": "lappel",
+    "cover_local": "/books/lappel/cover.jpg"
   }
 ]
