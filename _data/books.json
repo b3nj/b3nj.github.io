@@ -4274,5 +4274,27 @@
     "categories": [
       "Fiction"
     ]
+  },
+  {
+    "title": "La Brèche dans l'espace",
+    "authors": [
+      "Philip K. Dick"
+    ],
+    "publisher": "Librairie générale française",
+    "publishedDate": "1990",
+    "pageCount": 248,
+    "language": "fr",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "2253052973"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9782253052975"
+      }
+    ],
+    "canonicalVolumeLink": "http://catalogue.bnf.fr/ark:/12148/cb350868591",
+    "lookupSource": "bnf"
   }
 ]
