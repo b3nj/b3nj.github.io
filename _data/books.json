@@ -4156,7 +4156,34 @@
     "lookupSource": "bnf",
     "description": "Tout recommencer, depuis l'Afrique du Nord: de Gaulle sait que le sort de son pays se joue ici, aux portes de la Méditerranée. Mais diriger les troupes de la France combattante n'est pas tout, il lui faut aussi composer avec les Alliés, assumer la double casquette de soldat et d'homme politique. Pour faire respecter, au sein même des forces démocratiques, l'intégrité et la souveraineté de la France. Les motifs de désaccords avec Churchill se multiplient, les Américains lui préfèrent Darlan, puis Giraud : on le somme de s'effacer. Pas question. Ici comme ailleurs, de Gaulle résiste, se bat, gagne peu à peu du terrain, militairement et diplomatiquement. L'opinion publique lui est acquise, les chefs de la résistance s'unissent, sous son impulsion. Enfin, l'unité de la France libre se range sous la croix de Lorraine. Et bientôt, à Paris...",
     "slug": "lunité",
-    "cover_local": "/books/lunité/cover.jpg"
+    "cover_local": "/books/lunité/cover.jpg",
+    "gemini_enriched": true,
+    "gemini_data": {
+      "summary": "Le volume \"L'unité\" couvre la période cruciale de la Seconde Guerre mondiale, de 1942 à 1944, durant laquelle le général de Gaulle s'attache à rassembler les Français libres et la Résistance intérieure autour d'une même légitimité. L'ouvrage détaille les efforts acharnés de l'auteur pour restaurer la souveraineté de la France, affirmer sa place de grande puissance face aux Alliés et préparer la libération du territoire national. \n\nÀ travers une prose rigoureuse et stratégique, de Gaulle raconte la complexité des relations diplomatiques avec Churchill et Roosevelt, ainsi que la lente et méthodique construction du Comité français de la Libération nationale. Le livre met en lumière les luttes de pouvoir et les défis politiques menant au triomphe final de la République rétablie, sans toutefois dévoiler les ultimes manœuvres de la Libération qui concluent cette fresque historique.",
+      "categories": [
+        "Mémoires",
+        "Histoire de France",
+        "Seconde Guerre mondiale",
+        "Politique"
+      ],
+      "themes": [
+        "La souveraineté nationale",
+        "La légitimité du pouvoir",
+        "La diplomatie en temps de guerre",
+        "La résilience patriotique"
+      ],
+      "key_takeaways": [
+        "L'importance vitale de fédérer les forces résistantes de l'intérieur et de l'extérieur sous une seule bannière étatique.",
+        "La lutte permanente pour faire respecter la souveraineté de la France face aux ambitions des superpuissances alliées.",
+        "Une analyse géopolitique approfondie des relations internationales et des compromis diplomatiques en période de crise."
+      ],
+      "similar_books": [
+        "Mémoires de guerre (Le Salut) - Charles de Gaulle",
+        "Mémoires de guerre (L'Appel) - Charles de Gaulle",
+        "Mémoires d'espoir - Charles de Gaulle"
+      ],
+      "author_bio": "Charles de Gaulle (1890-1970) fut un chef militaire, un homme d'état français et le principal leader de la France libre durant la Seconde Guerre mondiale. Il a également fondé la Cinquième République et en a été le premier président de 1959 à 1969."
+    }
   },
   {
     "title": "Le salut",
@@ -4187,6 +4214,8 @@
     "imageLinks": {
       "smallThumbnail": "https://books.google.com/books/content?id=QZKYSQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
       "thumbnail": "https://books.google.com/books/content?id=QZKYSQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
-    }
+    },
+    "slug": "le-salut",
+    "cover_local": "/books/le-salut/cover.jpg"
   }
 ]

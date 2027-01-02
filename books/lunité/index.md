@@ -19,11 +19,31 @@ description: 'Tout recommencer, depuis l''Afrique du Nord: de Gaulle sait que le
   son impulsion. Enfin, l''unité de la France libre se range sous la croix de Lorraine.
   Et bientôt, à Paris...'
 language: fr
-categories: []
-themes: []
-key_takeaways: []
-similar_books: []
-author_bio: ''
+categories:
+- Mémoires
+- Histoire de France
+- Seconde Guerre mondiale
+- Politique
+themes:
+- La souveraineté nationale
+- La légitimité du pouvoir
+- La diplomatie en temps de guerre
+- La résilience patriotique
+key_takeaways:
+- L'importance vitale de fédérer les forces résistantes de l'intérieur et de l'extérieur
+  sous une seule bannière étatique.
+- La lutte permanente pour faire respecter la souveraineté de la France face aux ambitions
+  des superpuissances alliées.
+- Une analyse géopolitique approfondie des relations internationales et des compromis
+  diplomatiques en période de crise.
+similar_books:
+- Mémoires de guerre (Le Salut) - Charles de Gaulle
+- Mémoires de guerre (L'Appel) - Charles de Gaulle
+- Mémoires d'espoir - Charles de Gaulle
+author_bio: Charles de Gaulle (1890-1970) fut un chef militaire, un homme d'état français
+  et le principal leader de la France libre durant la Seconde Guerre mondiale. Il
+  a également fondé la Cinquième République et en a été le premier président de 1959
+  à 1969.
 isbn: '9782266206006'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb42218062s
 thumbnail: https://covers.openlibrary.org/b/isbn/9782266206006-L.jpg
