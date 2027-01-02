@@ -37,6 +37,7 @@ isbn: '9782070381913'
 canonical: http://catalogue.bnf.fr/ark:/12148/cb349993021
 thumbnail: https://covers.openlibrary.org/b/isbn/9782070381913-L.jpg
 slug: tragédies-complètes
+cover_local: /books/tragédies-complètes/cover.jpg
 ---
 
 Dans ce livre nous rencontrerons dix tragédies complètes de Euripide - 'Le cyclope'; 'Alceste'; 'Médée'; Hippolyte'; Lês héraclides'; 'Andromaque'; 'Hécube'; 'La folie d' Héraclides'; 'Les suppliantes'; et 'Ion'.
